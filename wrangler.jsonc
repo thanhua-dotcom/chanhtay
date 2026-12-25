@@ -2,5 +2,7 @@
   "name": "chanhtay",
   "compatibility_date": "2026-10-19",
   "observability": { "enabled": true },
+  // Mỗi lần deploy đều build và kiểm tra trước; có lỗi thì dừng, site đang chạy không đổi
+  "build": { "command": "npm run build && npm test" },
   "assets": { "directory": "./dist", "not_found_handling": "404-page" }
 }

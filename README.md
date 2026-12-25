@@ -6,7 +6,7 @@ Site tĩnh dựng bằng [Astro](https://astro.build), chạy trên Cloudflare W
 
 ## Chạy trên máy
 
-Cần Node 22.12 trở lên.
+Cần Node 22.23.4 trở lên.
 
 ```sh
 npm install
