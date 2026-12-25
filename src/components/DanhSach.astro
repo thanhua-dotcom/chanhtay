@@ -1,0 +1,18 @@
+---
+import The from './The.astro';
+import { linkTrang, type BaiViet } from '../lib/bai-viet';
+import { TAGS } from '../lib/site';
+interface Props { tieuDe: string; moTa?: string; goc: string; so: number; tong: number; bai: BaiViet[]; loc?: string | null }
+const { tieuDe, moTa, goc, so, tong, bai, loc = null } = Astro.props;
+const CHU_DE = [['', 'Tất cả', '/bai-viet/'], ...Object.entries(TAGS).map(([k, t]) => [k, t.ngan, `/tag/${k}/`])];
+---
+<section class="wr">
+<div class="lh"><h1 class="sf">{tieuDe}</h1>{moTa && <p>{moTa}</p>}</div>
+<nav class="ch" aria-label="Lọc theo chủ đề">{CHU_DE.map(([k, ten, link]) => <a class="cb" href={link} aria-current={k === loc ? 'true' : undefined}>{ten}</a>)}</nav>
+<div class="cs ls">{bai.map((b) => <The bai={b} chiTiet cap="h2" />)}</div>
+{tong > 1 && <nav class="pn" aria-label="Phân trang">
+{so > 1 ? <a class="cb" rel="prev" href={linkTrang(goc, so - 1)}>Trước</a> : <span class="cb off">Trước</span>}
+{Array.from({ length: tong }, (_, i) => <a class="cb" href={linkTrang(goc, i + 1)} aria-label={`Trang ${i + 1}`} aria-current={i + 1 === so ? 'page' : undefined}>{i + 1}</a>)}
+{so < tong ? <a class="cb" rel="next" href={linkTrang(goc, so + 1)}>Sau</a> : <span class="cb off">Sau</span>}
+</nav>}
+</section>

@@ -1,0 +1,22 @@
+---
+import Khung from '../../layouts/Khung.astro';
+import DanhSach from '../../components/DanhSach.astro';
+import { chiaTrang, linkTrang, tatCa } from '../../lib/bai-viet';
+import { schema } from '../../lib/schema';
+import { TAGS } from '../../lib/site';
+export async function getStaticPaths() {
+  const ds = await tatCa();
+  return Object.keys(TAGS).flatMap((tag) =>
+    chiaTrang(ds.filter((b) => b.data.tags.includes(tag))).map(({ path, ...props }) => ({
+      params: { path: path ? `${tag}/${path}` : tag }, props: { tag, ...props },
+    })));
+}
+const { tag, so, tong, bai } = Astro.props;
+const t = TAGS[tag];
+const goc = `/tag/${tag}/`;
+const url = linkTrang(goc, so);
+const tieuDe = so > 1 ? t.seoTitle.replace(' - Chanh Tây', ` - Trang ${so} - Chanh Tây`) : t.seoTitle;
+---
+<Khung {tieuDe} moTa={t.moTa} {url} schema={schema({ loai: 'CollectionPage', url, ten: tieuDe })} truoc={so > 1 ? linkTrang(goc, so - 1) : undefined} sau={so < tong ? linkTrang(goc, so + 1) : undefined}>
+<DanhSach tieuDe={t.ten} moTa={t.moTa} {goc} {so} {tong} {bai} loc={tag} />
+</Khung>

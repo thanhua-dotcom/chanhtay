@@ -1,0 +1,9 @@
+---
+const HINH: Record<string, string> = {
+  'du-hoc-dinh-cu': '<path d="M12 5 1.6 10 12 15l10.4-5L12 5Z"/><path d="M5.6 12.2v4.3c1.6 1.7 3.8 2.5 6.4 2.5s4.8-.8 6.4-2.500v-4.300M22.4 10v5.5"/>',
+  'viec-lam': '<rect x="1.8" y="7" width="20.4" height="13.5" rx="2"/><path d="M8 7V4.800C8 3.8 8.8 3 9.8 3h4.400c1 0 1.8.8 1.8 1.800V7M1.8 12.500h7.700m5 0h7.7"/><rect x="9.5" y="11" width="5" height="3.5" rx="1"/>',
+  'loi-song': '<path d="M1.8 11.8 12 2.800l10.2 9M4.7 9.500v11.200h4.800v-6h5v6h4.800V9.5"/>',
+  'tai-lieu': '<path d="M15.5 2.300H5.300a2 2 0 0 0-2 2v15.400a2 2 0 0 0 2 2h13.400a2 2 0 0 0 2-2V7.500l-5.2-5.200Z"/><path d="M15.3 2.500v5.200h5.200M7.5 9h4M7.5 13h9M7.5 17h9"/>',
+};
+---
+<svg class="tic" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#ffcf56" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" set:html={HINH[Astro.props.tag]} />

@@ -1,0 +1,7 @@
+{
+  // Worker riêng cho site mới, chưa gắn tên miền. Worker "chanhtay" vẫn đang chạy site cũ.
+  "name": "chanhtay-moi",
+  "compatibility_date": "2026-10-19",
+  "observability": { "enabled": true },
+  "assets": { "directory": "./dist", "not_found_handling": "404-page" }
+}

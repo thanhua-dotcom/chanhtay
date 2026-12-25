@@ -1,0 +1,15 @@
+---
+import Khung from '../../../layouts/Khung.astro';
+import DanhSach from '../../../components/DanhSach.astro';
+import { chiaTrang, linkTrang, tatCa } from '../../../lib/bai-viet';
+import { TAC_GIA, schema } from '../../../lib/schema';
+export const getStaticPaths = async () => chiaTrang(await tatCa()).map(({ path, ...props }) => ({ params: { path }, props }));
+const { so, tong, bai } = Astro.props;
+const goc = '/author/admin/';
+const url = linkTrang(goc, so);
+const tieuDe = so > 1 ? `Bài viết của Thanh - Trang ${so} - Chanh Tây` : 'Bài viết của Thanh - Chanh Tây';
+const sd = schema({ loai: 'ProfilePage', url, ten: tieuDe, them: { mainEntity: { '@id': TAC_GIA['@id'] } } }, [TAC_GIA]);
+---
+<Khung {tieuDe} moTa={TAC_GIA.description} {url} loai="profile" schema={sd} truoc={so > 1 ? linkTrang(goc, so - 1) : undefined} sau={so < tong ? linkTrang(goc, so + 1) : undefined}>
+<DanhSach tieuDe="Bài viết của Thanh" moTa={TAC_GIA.description} {goc} {so} {tong} {bai} />
+</Khung>

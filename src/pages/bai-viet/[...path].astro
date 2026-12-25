@@ -1,0 +1,15 @@
+---
+import Khung from '../../layouts/Khung.astro';
+import DanhSach from '../../components/DanhSach.astro';
+import { chiaTrang, linkTrang, tatCa } from '../../lib/bai-viet';
+import { schema } from '../../lib/schema';
+export const getStaticPaths = async () => chiaTrang(await tatCa()).map(({ path, ...props }) => ({ params: { path }, props }));
+const { so, tong, bai } = Astro.props;
+const goc = '/bai-viet/';
+const url = linkTrang(goc, so);
+const tieuDe = so > 1 ? `Bài viết - Trang ${so} - Chanh Tây` : 'Bài viết - Chanh Tây';
+const moTa = 'Tất cả bài viết của Chanh Tây về du học, định cư, việc làm, giấy tờ và cuộc sống thường ngày của người Việt tại Phần Lan.';
+---
+<Khung {tieuDe} {moTa} {url} schema={schema({ loai: 'CollectionPage', url, ten: tieuDe })} truoc={so > 1 ? linkTrang(goc, so - 1) : undefined} sau={so < tong ? linkTrang(goc, so + 1) : undefined}>
+<DanhSach tieuDe="Bài viết" {goc} {so} {tong} {bai} loc="" />
+</Khung>
