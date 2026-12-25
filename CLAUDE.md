@@ -8,7 +8,8 @@ Trả lời chủ site bằng tiếng Việt. Repo này công khai: không commi
 - Ảnh giữ địa chỉ `/wp-content/uploads/NĂM/THÁNG/ten-anh.webp`. Ảnh mới cũng đặt theo cách này.
 - Trước khi push: `npm run build && npm test`, cả hai phải qua.
 - Đổi giao diện: cho chủ site xem trước rồi mới đưa lên `main`.
-- Bài lên trang chủ ở khung lớn luôn là bài mới nhất, tự động theo `date`.
+- Trang chủ `/` đang tạm chuyển (302) sang `/bai-viet/`, và mục Video, Dự án trên menu đang tắt bấm, theo ý chủ site ngày 2026-12-25. Trang `/du-an/` vẫn mở được bằng link.
+- Khi trang chủ bật lại: khung lớn luôn là bài mới nhất, tự động theo `date`.
 
 ## Đăng bài mới
 

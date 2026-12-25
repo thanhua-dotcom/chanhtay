@@ -4,7 +4,7 @@ export const GET = () => new Response(JSON.stringify({
   short_name: 'Chanh Tây',
   description: 'Du học, định cư, việc làm và cuộc sống ở Phần Lan',
   lang: 'vi',
-  start_url: '/',
+  start_url: '/bai-viet/',
   scope: '/',
   display: 'standalone',
   background_color: '#f9fbfa',
@@ -14,5 +14,5 @@ export const GET = () => new Response(JSON.stringify({
     { src: '/icon-512.png', sizes: '512x512', type: 'image/png' },
     { src: '/icon-maskable-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
   ],
-  shortcuts: [{ name: 'Bài viết', url: '/bai-viet/' }, { name: 'Dự án', url: '/du-an/' }],
+  shortcuts: [{ name: 'Bài viết', url: '/bai-viet/' }],
 }), { headers: { 'Content-Type': 'application/manifest+json' } });

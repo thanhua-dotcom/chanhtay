@@ -1,15 +1,18 @@
 ---
 import Logo from './Logo.astro';
-import { KENH } from '../lib/site';
 const { url } = Astro.props;
-const MENU = [['Bài viết', '/bai-viet/'], ['Video', KENH.YouTube], ['Dự án', '/du-an/'], ['Về mình', '/gioi-thieu/']];
+// Mục không có link vẫn hiện trên menu nhưng bấm vào trang đứng yên.
+// Bật lại: ['Video', KENH.YouTube], ['Dự án', '/du-an/'] (KENH ở ../lib/site)
+const MENU: [string, string?][] = [['Bài viết', '/bai-viet/'], ['Video'], ['Dự án'], ['Về mình', '/gioi-thieu/']];
 ---
 <header class="wr" style="position:relative">
 <div class="hd">
-<a class="lg sf" href="/"><Logo /><span>Chanh Tây</span></a>
+<a class="lg sf" href="/bai-viet/"><Logo /><span>Chanh Tây</span></a>
 <div class="nv">
 <nav class="nl" id="menu" aria-label="Menu chính">
-{MENU.map(([ten, link]) => <a href={link} aria-current={url.startsWith(link) ? 'page' : undefined}>{ten}</a>)}
+{MENU.map(([ten, link]) => link
+  ? <a href={link} aria-current={url.startsWith(link) ? 'page' : undefined}>{ten}</a>
+  : <a role="link" aria-disabled="true">{ten}</a>)}
 </nav>
 <button class="ib" id="nut-tim" type="button" aria-label="Tìm bài viết" aria-expanded="false" aria-controls="hop-tim"><svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" aria-hidden="true" style="width:86%;height:86%"><circle cx="17" cy="17" r="13"/><path d="m27 27 9 9"/></svg></button>
 <button class="ib mb" id="nut-menu" type="button" aria-label="Mở menu" aria-expanded="false" aria-controls="menu"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0e171c" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M2.5 5h19M2.5 12h19M2.5 19h19"/></svg></button>

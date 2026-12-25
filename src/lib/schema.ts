@@ -6,7 +6,7 @@ const nen = [
   { '@type': ['Person', 'Organization'], '@id': NGUOI, name: TEN, url: SITE, sameAs: Object.values(KENH) },
   {
     '@type': 'WebSite', '@id': `${SITE}/#website`, url: SITE, name: TEN, publisher: { '@id': NGUOI }, inLanguage: 'vi',
-    potentialAction: { '@type': 'SearchAction', target: `${SITE}/?s={search_term_string}`, 'query-input': 'required name=search_term_string' },
+    potentialAction: { '@type': 'SearchAction', target: `${SITE}/bai-viet/?s={search_term_string}`, 'query-input': 'required name=search_term_string' },
   },
 ];
 export const TAC_GIA = {

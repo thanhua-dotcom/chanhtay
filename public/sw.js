@@ -1,10 +1,10 @@
 // Cho phép cài site như app và đọc lại bài đã mở khi mất mạng.
 // Trang: luôn lấy bản mới từ mạng, chỉ dùng bản lưu khi mất mạng.
-const TRANG = 'trang-v1', TINH = 'tinh-v1', ANH = 'anh-v1';
+const TRANG = 'trang-v2', TINH = 'tinh-v1', ANH = 'anh-v1';
 const GIOI_HAN = { [TRANG]: 60, [TINH]: 40, [ANH]: 120 };
 
 self.addEventListener('install', (e) => {
-  e.waitUntil(caches.open(TRANG).then((c) => c.addAll(['/offline/', '/', '/bai-viet/'])).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(TRANG).then((c) => c.addAll(['/offline/', '/bai-viet/'])).then(() => self.skipWaiting()));
 });
 self.addEventListener('activate', (e) => {
   e.waitUntil((async () => {
