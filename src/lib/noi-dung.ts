@@ -1,5 +1,5 @@
 import { anh } from './anh';
-import { tuyetDoi } from './site';
+import { linkNgoai, tuyetDoi } from './site';
 
 const boThe = (s: string) => s.replace(/<[^>]+>/g, '');
 const giaiMa = (s: string) =>
@@ -42,9 +42,10 @@ export async function hoanThien(html: string) {
 
   html = html
     .replace(/<table>[\s\S]*?<\/table>/g, (t) => `<div class="bg" tabindex="0" role="region" aria-label="Bảng">${t}</div>`)
-    .replace(/<a href="(https:\/\/(?:s\.)?shopee\.[^"]+)"/g, '<a href="$1" rel="sponsored nofollow noopener"')
-    // Trimto là dự án của chủ site: mở tab mới, dofollow, gắn mã để theo dõi khách từ Chanh Tây
-    .replace(/<a href="(https:\/\/trimto\.net\/[^"?#]*)"/g, '<a href="$1?utm_source=chanhtay&amp;utm_medium=referral" target="_blank" rel="noopener"');
+    .replace(/<a ([^>]*?)href="(https?:\/\/[^"]+)"/g, (goc, truoc, u) => {
+      const t = linkNgoai(giaiMa(u));
+      return t.target ? `<a ${truoc}href="${t.href.replace(/&/g, '&amp;')}" target="${t.target}" rel="${t.rel}"` : goc;
+    });
 
   return { html, muc };
 }

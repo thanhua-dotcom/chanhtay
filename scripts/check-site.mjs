@@ -76,6 +76,12 @@ for (const f of html) {
     const dich = sach ? file(toi(sach)) : f;
     if (dau && neo.has(dich) && !neo.get(dich).has(dau) && !neo.get(dich).has(decodeURIComponent(dau))) loi.push(`${ten}: không có mục #${dau}`);
   }
+  for (const [the, u] of s.matchAll(/<a [^>]*?href="([^"]+)"[^>]*>/g)) {
+    const ngoai = /^https?:/.test(u) && !u.startsWith(SITE), rel = the.match(/ rel="([^"]*)"/)?.[1].split(' ') ?? [];
+    if (ngoai !== the.includes('target="_blank"')) loi.push(`${ten}: ${ngoai ? 'link ngoài phải' : 'link trong site không được'} mở tab mới: ${u}`);
+    if (ngoai && !rel.includes('noopener')) loi.push(`${ten}: link ngoài thiếu noopener: ${u}`);
+    if (ngoai && /^https?:\/\/([\w-]+\.)*shopee\./.test(u) !== rel.includes('sponsored')) loi.push(`${ten}: sponsored sai chỗ: ${u}`);
+  }
   for (const m of s.matchAll(/srcset="([^"]+)"/g)) for (const a of m[1].split(', ')) if (!toi(a.split(' ')[0])) loi.push(`${ten}: ảnh hỏng ${a}`);
 }
 

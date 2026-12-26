@@ -52,3 +52,11 @@ export const TAGS: Record<string, { ngan: string; ten: string; seoTitle: string;
 export const ngayVN = (d: Date) => `${d.getUTCDate()}/${d.getUTCMonth() + 1}/${d.getUTCFullYear()}`;
 export const iso = (d: Date) => d.toISOString().replace('.000Z', '+00:00');
 export const tuyetDoi = (duongDan: string) => new URL(duongDan, SITE).href;
+
+/** Thuộc tính cho thẻ <a>. Link ngoài mở tab mới, dofollow; Shopee là link tiếp thị; Trimto (dự án của chủ site) gắn mã theo dõi. Link trong site giữ nguyên tab. */
+export function linkNgoai(href: string): { href: string; target?: '_blank'; rel?: string } {
+  if (!/^https?:/.test(href) || new URL(href).origin === SITE) return { href };
+  const { hostname, search, hash } = new URL(href);
+  if (hostname === 'trimto.net' && !search && !hash) href += '?utm_source=chanhtay&utm_medium=referral';
+  return { href, target: '_blank', rel: /(^|\.)shopee\.[a-z.]+$/.test(hostname) ? 'sponsored nofollow noopener' : 'noopener' };
+}

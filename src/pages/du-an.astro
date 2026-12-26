@@ -2,6 +2,7 @@
 import Khung from '../layouts/Khung.astro';
 import MuiTen from '../components/MuiTen.astro';
 import { anh } from '../lib/anh';
+import { linkNgoai } from '../lib/site';
 import { schema } from '../lib/schema';
 import duAn from '../data/du-an.json';
 const ds = await Promise.all(duAn.map(async (d) => ({ ...d, hinh: await anh(d.anh) })));
@@ -12,7 +13,7 @@ const tieuDe = 'Dự án - Chanh Tây';
 <div class="lh"><h1 class="sf">Dự án</h1><p>Một vài dự án cá nhân mà mình đang xây dựng. Hy vọng chúng có thể mang lại giá trị cho bạn.</p></div>
 <div class="pj"><div class="cs">{ds.map((d) => {
   const The = d.link ? 'a' : 'div';
-  return <The class="cd" href={d.link}><img src={d.hinh.src} srcset={d.hinh.srcset} sizes="(max-width: 860px) 100vw, 460px" width={d.hinh.width} height={d.hinh.height} alt=""><h2>{d.ten}</h2><p class="tg">{d.loai}</p><p>{d.moTa}</p>{d.link ? <span class="ln tg" style="font-size:18px">Xem dự án <MuiTen /></span> : <p>Sắp ra mắt</p>}</The>;
+  return <The class="cd" {...(d.link ? linkNgoai(d.link) : {})}><img src={d.hinh.src} srcset={d.hinh.srcset} sizes="(max-width: 860px) 100vw, 460px" width={d.hinh.width} height={d.hinh.height} alt=""><h2>{d.ten}</h2><p class="tg">{d.loai}</p><p>{d.moTa}</p>{d.link ? <span class="ln tg" style="font-size:18px">Xem dự án <MuiTen /></span> : <p>Sắp ra mắt</p>}</The>;
 })}</div></div>
 </section>
 </Khung>
