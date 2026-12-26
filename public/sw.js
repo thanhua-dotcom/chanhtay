@@ -39,10 +39,18 @@ async function luuTruoc(e, ten) {
   return res;
 }
 
+// Ảnh có thể được thay mà giữ nguyên tên: trả bản lưu ngay, đồng thời tải bản mới cho lần sau
+async function luuRoiLamMoi(e, ten) {
+  const cu = await caches.match(e.request);
+  const moi = fetch(e.request, cu ? { cache: 'no-cache' } : undefined);
+  e.waitUntil(moi.then((res) => res.status === 200 && luu(ten, e.request, res.clone())).catch(() => {}));
+  return cu || moi;
+}
+
 self.addEventListener('fetch', (e) => {
   const u = new URL(e.request.url);
   if (e.request.method !== 'GET' || u.origin !== location.origin) return;
   if (e.request.mode === 'navigate' || u.pathname === '/tim-kiem.json') e.respondWith(mangTruoc(e));
   else if (u.pathname.startsWith('/_astro/')) e.respondWith(luuTruoc(e, TINH));
-  else if (u.pathname.startsWith('/wp-content/uploads/')) e.respondWith(luuTruoc(e, ANH));
+  else if (u.pathname.startsWith('/wp-content/uploads/')) e.respondWith(luuRoiLamMoi(e, ANH));
 });

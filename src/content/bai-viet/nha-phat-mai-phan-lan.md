@@ -92,7 +92,7 @@ Khi mua nhà qua đấu giá phát mãi, bạn vẫn phải nộp **varainsiirto
 - **2%** trên velaton hinta với asunto-osake (căn hộ chung cư)
 - **3%** trên giá trị bất động sản với omakotitalo (nhà riêng/đất)
 
-Người mua nhà lần đầu (ensiasunnon ostaja) vẫn có thể được miễn nếu đáp ứng các điều kiện theo quy định của **[Verohallinto](https://www.vero.fi/henkiloasiakkaat/omaisuus/asunnon-osto/varainsiirtovero/)**.
+Người mua nhà lần đầu (ensiasunnon ostaja) vẫn có thể được miễn nếu đáp ứng các điều kiện theo quy định của **[Verohallinto](https://www.vero.fi/henkiloasiakkaat/omaisuus/varainsiirtovero/)**.
 
 ### 5. Giá Đấu Có Thể Leo Thang Bất Ngờ
 
