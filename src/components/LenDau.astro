@@ -1,0 +1,10 @@
+<button class="lt" type="button" aria-label="Lên đầu trang" title="Lên đầu trang" hidden><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V4M5 11l7-7 7 7" /></svg></button>
+<script>
+const nut = document.querySelector<HTMLButtonElement>('.lt')!;
+const ve = () => { nut.hidden = scrollY < 400; };
+nut.addEventListener('click', () => {
+  scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+});
+addEventListener('scroll', ve, { passive: true });
+ve();
+</script>

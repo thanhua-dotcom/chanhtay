@@ -5,6 +5,7 @@ import '@fontsource-variable/reddit-sans/wght.css';
 import '../styles/site.css';
 import Dau from '../components/Dau.astro';
 import Chan from '../components/Chan.astro';
+import LenDau from '../components/LenDau.astro';
 import { anh as docAnh } from '../lib/anh';
 import { ANH_CHIA_SE, GA4, TEN, iso, tuyetDoi } from '../lib/site';
 
@@ -83,6 +84,7 @@ if (/(^|\.)chanhtay\.top$/.test(location.hostname)) { gtag('js', new Date()); gt
 </main>
 <Chan />
 </div>
+<LenDau />
 <script>
 if ('serviceWorker' in navigator && import.meta.env.PROD) navigator.serviceWorker.register('/sw.js');
 </script>

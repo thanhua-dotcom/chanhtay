@@ -2,11 +2,11 @@
 import Khung from '../layouts/Khung.astro';
 import DanhSach from '../components/DanhSach.astro';
 import { anh } from '../lib/anh';
-import { chiaTrang, linkTrang, moiNhat, tatCa } from '../lib/bai-viet';
+import { chiaTrang, choTrangChu, linkTrang, moiNhat } from '../lib/bai-viet';
 import { ANH_CHIA_SE, SITE } from '../lib/site';
 import { schema } from '../lib/schema';
 
-const ds = await tatCa();
+const ds = await choTrangChu();
 const { so, tong, bai } = chiaTrang(ds)[0];
 const goc = '/bai-viet/';
 const tieuDe = 'Chanh Tây - Kinh nghiệm du học, định cư và cuộc sống Phần Lan';
