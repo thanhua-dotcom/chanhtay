@@ -12,7 +12,7 @@ Chào bạn, mình là **Thanh**. Mình đang sống cùng gia đình ở Rantas
 
 Mình thuộc thế hệ 8x, học Công nghệ Hóa Thực phẩm ở Đại học Bách Khoa Hà Nội, nhưng lại gắn với nghề in. Mình có hơn 15 năm làm in ở Việt Nam, bắt đầu từ in lụa thủ công, từng vận hành Xưởng In Nhất Tín.
 
-Mình cũng có 6 năm sống và làm việc ở Ukraine, sau đó quay về Việt Nam làm tiếp nghề in rồi mới sang Phần Lan. Quá trình làm việc của mình có trên [LinkedIn](https://www.linkedin.com/in/thanhhv-fin/).
+Mình cũng có 6 năm sống và làm việc ở Ukraine, sau đó quay về Việt Nam làm tiếp nghề in rồi mới sang Phần Lan.
 
 ## Vì sao có Chanh Tây
 
@@ -37,4 +37,4 @@ Nếu bạn làm ở xưởng in, tiệm in nhanh hay làm thiết kế, mời b
 
 ## Gặp mình ở đâu
 
-Mình đăng clip về cuộc sống ở Phần Lan trên [TikTok](https://www.tiktok.com/@chanh.taay), [YouTube](https://www.youtube.com/@Chanhtaay), [Facebook](https://www.facebook.com/chanhtay.top) và [Instagram](https://www.instagram.com/chanh.taay/). Muốn hỏi chuyện hoặc hợp tác, bạn nhắn mình qua trang [Liên hệ](/contact/).
+Mình đăng clip về cuộc sống ở Phần Lan trên [TikTok](https://www.tiktok.com/@chanh.taay), [YouTube](https://www.youtube.com/@Chanhtaay), [Facebook](https://www.facebook.com/chanhtay.top) và [Instagram](https://www.instagram.com/chanh.taay/). Muốn hỏi chuyện hoặc hợp tác, bạn nhắn mình qua [LinkedIn](https://www.linkedin.com/in/thanhhv-fin/) hoặc trang [Liên hệ](/contact/).
