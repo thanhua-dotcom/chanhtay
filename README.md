@@ -26,7 +26,7 @@ npm test         # kiểm tra link cũ, link nội bộ, ảnh, thẻ SEO trong 
 | `src/styles/site.css` | Giao diện |
 | `public/wp-content/uploads/` | Ảnh, giữ nguyên địa chỉ từ site cũ |
 | `public/_redirects` | Chuyển hướng link cũ |
-| `scripts/link-cu.csv` | 133 link cũ phải luôn hoạt động |
+| `scripts/link-cu.csv` | Link cũ phải luôn hoạt động |
 
 ## Bản quyền
 

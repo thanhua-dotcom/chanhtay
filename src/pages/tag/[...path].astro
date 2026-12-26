@@ -18,5 +18,5 @@ const url = linkTrang(goc, so);
 const tieuDe = so > 1 ? t.seoTitle.replace(' - Chanh Tây', ` - Trang ${so} - Chanh Tây`) : t.seoTitle;
 ---
 <Khung {tieuDe} moTa={t.moTa} {url} schema={schema({ loai: 'CollectionPage', url, ten: tieuDe })} truoc={so > 1 ? linkTrang(goc, so - 1) : undefined} sau={so < tong ? linkTrang(goc, so + 1) : undefined}>
-<DanhSach tieuDe={t.ten} moTa={t.moTa} {goc} {so} {tong} {bai} loc={tag} />
+<DanhSach tieuDe={t.ten} moTa={t.moTa} {goc} {so} {tong} {bai} />
 </Khung>

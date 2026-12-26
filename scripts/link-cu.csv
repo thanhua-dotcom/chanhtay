@@ -132,3 +132,6 @@ old_url,expected_new_url,kind,status
 /content/images/2026/08/chanhtay2026.webp,/wp-content/uploads/2026/08/chanhtay2026.webp,image,published
 /content/images/2026/08/ctr-c.webp,/wp-content/uploads/2026/08/ctr-c.webp,image,published
 /content/images/2026/08/chinh-sua-html.webp,/wp-content/uploads/2026/08/chinh-sua-html.webp,image,published
+/bai-viet/,/,page,redirected
+/bai-viet/page/2/,/bai-viet/page/2/,page,published
+/bai-viet/page/3/,/bai-viet/page/3/,page,published

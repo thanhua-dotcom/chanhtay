@@ -1,36 +1,18 @@
 ---
 import Khung from '../layouts/Khung.astro';
-import The from '../components/The.astro';
-import MuiTen from '../components/MuiTen.astro';
-import NutVideo from '../components/NutVideo.astro';
-import IconChuDe from '../components/IconChuDe.astro';
+import DanhSach from '../components/DanhSach.astro';
 import { anh } from '../lib/anh';
-import { link, moiNhat, tatCa } from '../lib/bai-viet';
-import { ANH_CHIA_SE, SITE, TAGS } from '../lib/site';
+import { chiaTrang, linkTrang, moiNhat, tatCa } from '../lib/bai-viet';
+import { ANH_CHIA_SE, SITE } from '../lib/site';
 import { schema } from '../lib/schema';
 
 const ds = await tatCa();
-const [moi, ...con] = ds; // Khung lớn luôn là bài mới nhất
-const bia = await anh(moi.data.cover);
+const { so, tong, bai } = chiaTrang(ds)[0];
+const goc = '/bai-viet/';
 const tieuDe = 'Chanh Tây - Kinh nghiệm du học, định cư và cuộc sống Phần Lan';
 const moTa = 'Chanh Tây chia sẻ kinh nghiệm thực tế về du học, định cư, việc làm và cuộc sống ở Phần Lan, cùng các dự án cá nhân của Thanh tại Tampere.';
-const CHU_DE = ['du-hoc-dinh-cu', 'viec-lam', 'loi-song', 'tai-lieu'];
-const sd = schema({ loai: 'WebPage', url: '/', ten: tieuDe, anh: await anh(ANH_CHIA_SE), updated: moiNhat(ds), them: { about: { '@id': `${SITE}/#person` } } });
+const sd = schema({ loai: 'CollectionPage', url: '/', ten: tieuDe, anh: await anh(ANH_CHIA_SE), updated: moiNhat(ds), them: { about: { '@id': `${SITE}/#person` } } });
 ---
-<Khung tieuDe={tieuDe} moTa={moTa} url="/" schema={sd}>
-<section class="wr"><div class="hero">
-<p class="k sf" style="margin:0;color:#053e40">Ở Phần Lan <span style="position:relative;white-space:nowrap"><em>mới biết</em><svg viewBox="0 0 184 12" preserveAspectRatio="none" aria-hidden="true" style="position:absolute;left:-2%;bottom:-0.2em;width:108%;height:0.23em;overflow:visible"><path d="M3 9.5C50 1.5 125 1 181 6.5" fill="none" stroke="#ffd906" stroke-width="6" stroke-linecap="round"/></svg></span>...</p>
-<a class="i" href={link(moi)} aria-label={moi.data.title}><img src={bia.src} srcset={bia.srcset} sizes="(max-width: 860px) 100vw, 56vw" width={bia.width} height={bia.height} alt="" fetchpriority="high"></a>
-<h1 class:list={['t', 'sf', { lo: moi.data.title.length > 36 }]}>{moi.data.title}</h1>
-<div class="a">{moi.data.video
-  ? <><NutVideo link={moi.data.video} /><a class="ln" href={link(moi)}>Đọc bài viết <MuiTen /></a></>
-  : <a class="bt" href={link(moi)}>Đọc bài viết <MuiTen /></a>}</div>
-</div></section>
-<div class="bw"><nav class="bar" aria-label="Chủ đề"><div class="wr" style="max-width:none">
-{CHU_DE.map((t) => <a class="tp" href={`/tag/${t}/`}><IconChuDe tag={t} /><span>{TAGS[t].ngan}</span></a>)}
-</div></nav></div>
-<section class="wr">
-<div class="sh"><h2 class="sf">Bài viết mới</h2><a class="ln" href="/bai-viet/">Xem tất cả <MuiTen /></a></div>
-<div class="cs">{con.slice(0, 3).map((b) => <The bai={b} />)}</div>
-</section>
+<Khung {tieuDe} {moTa} url="/" schema={sd} sau={tong > 1 ? linkTrang(goc, 2) : undefined}>
+<DanhSach tieuDe="Chanh Tây: kinh nghiệm du học, định cư và cuộc sống ở Phần Lan" {goc} {so} {tong} {bai} />
 </Khung>
