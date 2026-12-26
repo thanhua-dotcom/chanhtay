@@ -5,6 +5,8 @@ export const ANH_CHIA_SE = '/wp-content/uploads/2026/10/anh-bia.webp';
 export const MOI_TRANG = 12;
 /** Chủ đề có bài luôn đứng đầu trang chủ. */
 export const TAG_GHIM = 'tai-lieu';
+/** Bài luôn nằm ở ô cuối cùng của trang chủ. */
+export const BAI_CUOI = 'dieu-kien-du-hoc-nghe-dinh-cu-phan-lan';
 
 export const KENH = {
   YouTube: 'https://www.youtube.com/@Chanhtaay',

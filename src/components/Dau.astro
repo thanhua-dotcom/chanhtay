@@ -15,7 +15,7 @@ const dangO = (link: string, goc: string) => url === link || url.startsWith(goc)
 <nav class="nl" id="menu" aria-label="Chủ đề">
 {MENU.map(([ten, link, goc]) => <a href={link} aria-current={dangO(link, goc) ? 'page' : undefined}>{ten}</a>)}
 </nav>
-<button class="ib" id="nut-tim" type="button" aria-label="Tìm bài viết" aria-expanded="false" aria-controls="hop-tim"><svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" aria-hidden="true" style="width:86%;height:86%"><circle cx="17" cy="17" r="13"/><path d="m27 27 9 9"/></svg></button>
+<button class="ib" id="nut-tim" type="button" aria-label="Tìm bài viết" aria-expanded="false" aria-controls="hop-tim"><svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" aria-hidden="true" style="width:23px;height:23px"><circle cx="17" cy="17" r="13"/><path d="m27 27 9 9"/></svg></button>
 </div>
 <div class="sb" id="hop-tim" role="search" hidden>
 <label for="q">Tìm trong các bài viết</label>

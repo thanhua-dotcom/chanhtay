@@ -1,5 +1,5 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
-import { MOI_TRANG, TAG_GHIM } from './site';
+import { BAI_CUOI, MOI_TRANG, TAG_GHIM } from './site';
 
 export type BaiViet = CollectionEntry<'baiViet'>;
 
@@ -7,14 +7,20 @@ export type BaiViet = CollectionEntry<'baiViet'>;
 export const tatCa = async () =>
   (await getCollection('baiViet', ({ data }) => !data.nhap)).sort((a, b) => +b.data.date - +a.data.date || (a.id < b.id ? -1 : 1));
 
-/** Thứ tự trên trang chủ và /bai-viet/page/N/: chủ đề ghim đứng đầu, sau đó tới các bài còn lại, mỗi nhóm mới nhất trước. */
+export const laGhim = (b: BaiViet) => b.data.tags.includes(TAG_GHIM);
+
+/** Thứ tự trên trang chủ và /bai-viet/page/N/: chủ đề ghim đứng đầu, sau đó tới các bài còn lại, mỗi nhóm mới nhất trước. BAI_CUOI đóng trang 1. */
 export const choTrangChu = async () => {
-  const ds = await tatCa();
-  const ghim = (b: BaiViet) => b.data.tags.includes(TAG_GHIM);
-  return [...ds.filter(ghim), ...ds.filter((b) => !ghim(b))];
+  const tat = await tatCa();
+  const ds = tat.filter((b) => b.id !== BAI_CUOI);
+  const xep = [...ds.filter(laGhim), ...ds.filter((b) => !laGhim(b))];
+  xep.splice(MOI_TRANG - 1, 0, ...tat.filter((b) => b.id === BAI_CUOI));
+  return xep;
 };
 
 export const link = (b: BaiViet) => `/${b.id}/`;
+/** Tên bài trên thẻ, giữ "Phần Lan" không bị ngắt làm hai dòng. */
+export const tenThe = (b: BaiViet) => b.data.title.replaceAll('Phần Lan', 'Phần\u00a0Lan');
 export const capNhat = (b: BaiViet) => b.data.updated ?? b.data.date;
 export const moiNhat = (ds: BaiViet[]) => new Date(Math.max(...ds.map((b) => +capNhat(b))));
 

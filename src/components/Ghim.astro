@@ -1,0 +1,11 @@
+---
+import { anh } from '../lib/anh';
+import { capNhat, link, tenThe, type BaiViet } from '../lib/bai-viet';
+import { iso, ngayVN } from '../lib/site';
+interface Props { /** Bài đầu tiên là bài dẫn, hiện to kèm mô tả. */ bai: BaiViet[] }
+const [dan, ...con] = await Promise.all(Astro.props.bai.map(async (b) => ({ b, a: await anh(b.data.cover), sua: capNhat(b) })));
+---
+<div class="gh">
+<a class="cd dn" href={link(dan.b)}><img src={dan.a.src} srcset={dan.a.srcset} sizes="(max-width: 860px) 100vw, 700px" width={dan.a.width} height={dan.a.height} alt="" fetchpriority="high" decoding="async"><h3>{tenThe(dan.b)}</h3><p>{dan.b.data.description}</p><time class="dt" datetime={iso(dan.sua)}>Cập nhật {ngayVN(dan.sua)}</time></a>
+<div class="dl">{con.map(({ b, a, sua }) => <a class="cd" href={link(b)}><img src={a.src} srcset={a.srcset} sizes="180px" width={a.width} height={a.height} alt="" decoding="async"><div><h3>{tenThe(b)}</h3><time class="dt" datetime={iso(sua)}>Cập nhật {ngayVN(sua)}</time></div></a>)}</div>
+</div>

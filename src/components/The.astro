@@ -1,13 +1,13 @@
 ---
 import { anh } from '../lib/anh';
-import { capNhat, link, type BaiViet } from '../lib/bai-viet';
+import { capNhat, link, tenThe, type BaiViet } from '../lib/bai-viet';
 import { TAGS, iso, ngayVN } from '../lib/site';
 interface Props { bai: BaiViet; chiTiet?: boolean; /** Ảnh hiện ngay khi mở trang, không tải chậm. */ ngay?: boolean; cap?: 'h2' | 'h3' }
 const { bai, chiTiet, ngay, cap: Cap = 'h3' } = Astro.props;
-const { title, cover, date, tags } = bai.data;
+const { cover, date, tags } = bai.data;
 const sua = capNhat(bai);
 const a = await anh(cover);
 ---
-<a class="cd" href={link(bai)}><img src={a.src} srcset={a.srcset} sizes="(max-width: 860px) 46vw, 460px" width={a.width} height={a.height} alt="" loading={ngay ? 'eager' : 'lazy'} decoding="async">{chiTiet
-  ? <div><div class="mt"><span class="tg">{TAGS[tags[0]].ngan}</span><time class="dt" datetime={iso(sua)}>{ngayVN(sua) !== ngayVN(date) && <span class="cn">Cập nhật </span>}{ngayVN(sua)}</time></div><Cap>{title}</Cap></div>
-  : <Cap>{title}</Cap>}</a>
+<a class="cd" href={link(bai)}><img src={a.src} srcset={a.srcset} sizes={`(max-width: 860px) ${chiTiet ? '180px' : '46vw'}, 410px`} width={a.width} height={a.height} alt="" loading={ngay ? 'eager' : 'lazy'} decoding="async">{chiTiet
+  ? <div><div class="mt"><span class="tg">{TAGS[tags[0]].ngan}</span><time class="dt" datetime={iso(sua)}>{ngayVN(sua) !== ngayVN(date) && <span class="cn">Cập nhật </span>}{ngayVN(sua)}</time></div><Cap>{tenThe(bai)}</Cap></div>
+  : <Cap>{tenThe(bai)}</Cap>}</a>
