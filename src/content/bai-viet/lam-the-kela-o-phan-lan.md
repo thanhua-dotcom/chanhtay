@@ -1,210 +1,70 @@
 ---
-title: "Làm thẻ Kela ở Phần Lan: Hướng dẫn từ A-Z"
-seoTitle: "Làm Thẻ Kela ở Phần Lan: Hướng Dẫn Từ A-Z | Chanh Tây"
-description: "Thẻ Kela là thứ bạn cần có ngay khi đặt chân đến Phần Lan. Hướng dẫn chi tiết cách đăng ký online qua OmaKela và điền form giấy SV 157e + Y 77e gửi bưu điện"
+title: "Cách làm thẻ Kela ở Phần Lan: online và gửi giấy"
+seoTitle: "Cách làm thẻ Kela ở Phần Lan: online và gửi giấy"
+description: "Làm thẻ Kela cần gì, nộp qua OmaKela hay gửi giấy, cách điền SV 157e và Y 77e, gửi về đâu. Thẻ miễn phí, khám công không cần thẻ."
 date: 2026-05-07T02:47:58+00:00
-updated: 2026-05-07T02:47:58+00:00
+updated: 2026-12-26T08:00:00+00:00
 tags: [du-hoc-dinh-cu, tai-lieu]
 cover: /wp-content/uploads/2026/05/lam-the-kela-1.webp
 ---
 
-Ở Phần Lan, thẻ Kela là thứ đầu tiên bạn cần lo trước khi nghĩ đến bất cứ việc gì khác.
-
-> Xem thêm: [Kela là gì?](/kela-la-gi/)
+Để làm thẻ Kela khi mới sang Phần Lan, bạn cần có mã số cá nhân (*henkilötunnus*) do DVV cấp, giấy phép cư trú nếu thuộc diện phải xin, và đáp ứng điều kiện sống lâu dài hoặc đi làm với mức lương từ **800,02 EUR/tháng**. Bạn nộp hồ sơ trực tiếp cho Kela bằng cách khai trực tuyến qua OmaKela hoặc điền mẫu giấy gửi bưu điện. Thẻ Kela hoàn toàn **miễn phí**, làm lại khi mất hoặc hỏng cũng **miễn phí**. Nếu mới tìm hiểu về cơ quan này, bạn có thể đọc trước [bài giải thích Kela là gì](/kela-la-gi/), còn các bước bên dưới mình tổng hợp từ hướng dẫn chính thức của Kela.
 
 <!-- mục lục -->
 
-Bài này hướng dẫn đủ hai cách: đăng ký **online qua OmaKela** và **điền giấy tờ gửi bưu điện** — kèm giải thích từng bước cụ thể.
+## Điều kiện được cấp thẻ và lúc nào không cần thẻ
 
-## Thẻ Kela là gì và tại sao cần có
+Theo [trang điều kiện hưởng quyền lợi khi chuyển tới Phần Lan của Kela](https://www.kela.fi/can-you-get-benefits-when-you-move-to-finland), bạn được xét cấp thẻ theo một trong hai căn cứ. Thứ nhất, Kela xác định bạn sống lâu dài ở Phần Lan, xét riêng từng hồ sơ dựa trên thời gian ở, gia đình, việc làm và nhà ở. Thứ hai, bạn đi làm ở Phần Lan với mức lương từ **800,02 EUR/tháng**, khi đó quyền lợi tính từ ngày bắt đầu làm. Quốc tịch không ảnh hưởng, nhưng người cần giấy phép cư trú phải có giấy phép trước.
 
-**Kela** (*Kansaneläkelaitos*) là cơ quan bảo hiểm xã hội quốc gia Phần Lan, quản lý các quyền lợi từ bảo hiểm y tế đến trợ cấp nhà ở, trợ cấp con cái, và nhiều khoản hỗ trợ khác.
+Du học sinh thường bị coi là ở tạm thời nên chưa được cấp thẻ, dù học bao lâu. Khi đi làm thêm có lương từ **800,02 EUR/tháng**, bạn được xét thẻ và một số khoản theo việc làm.
 
-**Thẻ Kela** (*Kela-kortti*) là thẻ chứng minh bạn thuộc hệ thống bảo hiểm y tế Phần Lan. Cụ thể, khi có thẻ này bạn được:
+Nhiều người mới sang hay lo chưa có thẻ Kela thì không đi khám bệnh được. **Bạn không cần thẻ Kela để đi khám bệnh công.** Theo [trang quyền khám chữa bệnh tại Phần Lan của Kela](https://www.kela.fi/medical-care-entitlement-finland), quyền khám công đến từ nơi cư trú (*kotikunta*) đăng ký tại DVV, còn cấp cứu thì ai cũng được tiếp nhận.
 
-- Hoàn một phần chi phí khám bác sĩ tư
-- Giảm giá thuốc kê đơn tại nhà thuốc
-- Hoàn phí di chuyển đến cơ sở y tế
-- Chứng minh quyền lợi bảo hiểm khi làm thủ tục ở phòng khám tư
+Trên [trang thông tin thẻ Kela](https://www.kela.fi/kela-card), Kela nêu rõ thẻ này chỉ chứng minh quyền được hoàn một phần tiền khám bác sĩ tư và nha sĩ tư. Ngay cả ở phòng khám tư, nhà thuốc hay khi đi taxi Kela, bạn thường vẫn không cần đưa thẻ ra, vì chỉ cần trình bằng lái hoặc giấy tờ tùy thân chính thức là nhân viên tự tra được. Thẻ Kela không phải giấy tờ tùy thân, không có bản điện tử và cũng không còn bản có ảnh.
 
-> **Lưu ý quan trọng:** Thẻ Kela *không* ảnh hưởng đến quyền dùng dịch vụ y tế công. Quyền đó dựa trên việc bạn đã đăng ký *kotikunta* (địa chỉ thường trú) tại DVV. Hai việc này là hai quy trình riêng biệt.
+## Cách 1: nộp trực tuyến qua OmaKela
 
-## Điều kiện để được làm thẻ Kela
+Cách này dùng được khi bạn đã có mã ngân hàng Phần Lan hoặc phương thức chứng thực điện tử. **OmaKela hiện chỉ có tiếng Phần Lan và tiếng Thụy Điển**, không có giao diện tiếng Anh, nên bạn cần chú ý đúng tên mục khi thao tác trên [cổng dịch vụ trực tuyến OmaKela của Kela](https://www.kela.fi/e-services).
 
-Bạn đủ điều kiện đăng ký thẻ Kela nếu thuộc một trong hai trường hợp:
+1. Đăng nhập OmaKela bằng mã ngân hàng Phần Lan hoặc chứng thực điện tử.
+2. Báo việc chuyển tới Phần Lan: chọn mục "Ilmoita muutoksista", sau đó chọn "Suomesta ulkomaille tai ulkomailta Suomeen". Nếu đi cùng gia đình, vợ hoặc chồng phải tự nộp thông báo riêng, còn con dưới 18 tuổi khai chung với bố mẹ.
+3. Nộp đơn xin thẻ Kela trên hệ thống và đính kèm ảnh chụp các giấy tờ liên quan.
+4. Bật tùy chọn đồng ý nhận tin nhắn từ Kela để hồ sơ được xử lý nhanh hơn.
 
-- **Định cư tại Phần Lan** — có *henkilötunnus* và đã đăng ký địa chỉ thường trú (*kotikunta*) tại DVV
-- **Đến Phần Lan để làm việc** — có hợp đồng lao động hợp lệ tại Phần Lan
+Nếu thấy giao diện tiếng Phần Lan khó đọc, bạn có thể điền sẵn hai mẫu PDF tiếng Anh rồi tải lên OmaKela. Khi nộp qua OmaKela theo cách này, bạn không cần in ra ký tay.
 
-Bạn cần có **henkilötunnus** (mã định danh cá nhân Phần Lan) trước khi làm bất cứ thủ tục nào với Kela. Nếu chưa có, hãy làm tại DVV trước — đó là bước số một trong mọi thứ.
+## Cách 2: điền biểu mẫu giấy SV 157e và Y 77e
 
-## Cách 1: Đăng ký online qua OmaKela
+Nếu chưa có mã ngân hàng Phần Lan hoặc muốn khai bằng tiếng Anh, bạn nộp hồ sơ giấy gồm hai mẫu tải từ [trang biểu mẫu của Kela](https://www.kela.fi/forms): [đơn xin thẻ Kela SV 157e](https://www.kela.fi/benefit-forms/SV157e.pdf) (1 trang) và [thông báo chuyển tới Phần Lan Y 77e](https://www.kela.fi/benefit-forms/Y77e.pdf) (4 trang). **Bạn tải file PDF về máy rồi mở bằng Adobe Reader để điền, đừng điền trực tiếp trên trình duyệt** vì một phần thông tin có thể không được lưu.
 
-Đây là cách nhanh nhất — nhưng có một hạn chế cần biết trước: **OmaKela hiện chỉ có giao diện tiếng Phần Lan và tiếng Thụy Điển**, không có tiếng Anh. Nếu bạn chưa đọc được tiếng Phần Lan, làm theo hướng dẫn từng bước dưới đây.
+### Cách điền mẫu SV 157e
 
-### Bước 1 — Đăng nhập OmaKela
+- Mục 1 (người nộp): điền *henkilötunnus*, họ tên, địa chỉ ở Phần Lan, số điện thoại và email.
+- Mục 2 (lý do xin thẻ): đánh dấu đúng một trong ba ô là "to replace a lost or destroyed card" (làm lại thẻ mất, hỏng), "because my card is no longer valid or I have not had a Kela card before" (làm lần đầu hoặc thẻ cũ hết hiệu lực, bắt buộc nộp kèm Y 77e), hoặc "for some other reason" (lý do khác).
+- Mục 3: ký tên, ghi ngày tháng và nơi ký.
 
-Truy cập [kela.fi](https://www.kela.fi) → chọn **OmaKela** → đăng nhập bằng mã ngân hàng Phần Lan (*verkkopankkitunnukset*) hoặc thẻ căn cước điện tử.
+### Cách điền mẫu Y 77e
 
-> Nếu chưa có tài khoản ngân hàng Phần Lan, bạn chưa thể đăng nhập theo cách này — hãy dùng Cách 2 bên dưới.
+- Mục 1 (người khai): điền thông tin cá nhân, gồm cả địa chỉ cuối cùng ở nước ngoài và số bảo hiểm xã hội nước ngoài nếu có.
+- Mục 2 (chuyển tới Phần Lan): ghi bạn chuyển từ nước nào, ngày nào, ở có thời hạn hay chọn "for the time being". Nếu chưa nhớ ngày chính xác, bạn được ghi ngày ước tính.
+- Mục 3: tình trạng gia đình. Vợ hoặc chồng vẫn phải nộp thông báo riêng.
+- Mục 4 (lý do sang Phần Lan): chọn đúng mục gồm a là việc làm, b là học, c là nghiên cứu, d là người nhà đang ở Phần Lan, e là hưu trí, f là tị nạn, g là lý do khác (chỗ này dùng để nêu các mối gắn bó của bạn với Phần Lan).
+- Mục 5: con dưới 18 tuổi đi cùng.
+- Mục 6: bảo hiểm xã hội nước khác và việc làm ở nước cũ.
+- Mục 7: giấy đính kèm.
+- Mục 8: thông tin thêm.
+- Mục 9: ký tên.
 
-### Bước 2 — Thông báo chuyển đến Phần Lan
+## Địa chỉ gửi hồ sơ giấy
 
-Trước khi xin thẻ, bạn cần thông báo với Kela rằng bạn đã chuyển đến Phần Lan.
+Điền xong, bạn in hai mẫu, ký tay rồi gửi bưu điện tới địa chỉ: Kela, PL 10, 00056 KELA. Tờ Y 77e có in một địa chỉ khác (Centre for International Affairs, PO Box 78, FI-00381 Helsinki). Nếu gửi cùng đơn xin thẻ, [trang thẻ Kela](https://www.kela.fi/kela-card) hướng dẫn gửi cả hai tờ về PL 10.
 
-Trong OmaKela, tìm mục:\
-**Ilmoita muutoksista** (*Thông báo thay đổi*) → chọn **Suomesta ulkomaille tai ulkomailta Suomeen** (*Rời Phần Lan hoặc đến Phần Lan*)
+Về phần việc làm, Kela tự lấy dữ liệu từ sổ thu nhập quốc gia (*tulorekisteri*). Khi cần xác minh thêm, Kela mới yêu cầu bạn nộp bổ sung giấy tờ.
 
-Điền các thông tin:
+## Sau khi nộp và những lưu ý khi dùng thẻ
 
-- Ngày bạn đến Phần Lan
-- Mục đích cư trú: định cư lâu dài hay đến làm việc
-- Thông tin hợp đồng lao động nếu đến để làm việc
+Kela không công bố thời gian xử lý riêng cho thẻ của người mới sang. Khi có kết quả, thư quyết định sẽ chỉ viết bằng tiếng Phần Lan hoặc tiếng Thụy Điển. Nếu cần hỏi thêm bằng tiếng Anh, bạn gọi tổng đài Kela số 020 634 2650 cho việc liên quan tới thẻ Kela, hoặc số 020 634 0200 cho người mới sang và quyền khám chữa bệnh; khi cần có thể yêu cầu phiên dịch.
 
-### Bước 3 — Nộp đơn xin thẻ Kela
+Trong quá trình ở Phần Lan, nếu bạn đổi tên tại DVV thì Kela sẽ tự gửi thẻ mới về. Ngược lại, **bạn mất quyền dùng thẻ khi chuyển khỏi Phần Lan, lương tụt xuống dưới mức quy định, hoặc giấy phép cư trú không được gia hạn.**
 
-Sau khi hoàn tất bước thông báo, quay lại màn hình chính OmaKela:
-
-**Tee hakemus** (*Nộp đơn*) → chọn **Kelan kortit** (*Thẻ Kela*)
-
-Điền thông tin cá nhân, xác nhận địa chỉ giao thẻ, rồi gửi.
-
-### Bước 4 — Chờ nhận thẻ qua bưu điện
-
-Thẻ sẽ được gửi về địa chỉ đăng ký tại DVV. Thời gian xử lý thường **2–4 tuần**. Kela sẽ gửi thông báo quyết định qua thư hoặc vào hộp thư OmaKela.
-
----
-
-## Cách 2: Điền giấy tờ gửi bưu điện
-
-Đây là cách dành cho người chưa có tài khoản ngân hàng Phần Lan hoặc muốn dùng biểu mẫu tiếng Anh. Kela cung cấp đầy đủ biểu mẫu bằng tiếng Anh — không cần biết tiếng Phần Lan.
-
-Bạn cần điền và gửi **hai biểu mẫu cùng lúc**:
-
-- **SV 157e** — Đơn xin thẻ Kela
-- **Y 77e** — Thông báo chuyển đến Phần Lan hoặc đến làm việc
-
-### Biểu mẫu SV 157e — Đơn xin thẻ Kela
-
-Tải về tại: [kela.fi/benefit-forms/SV157e.pdf](https://www.kela.fi/benefit-forms/SV157e.pdf) *(mở tab mới)*
-
-Biểu mẫu này chỉ có **1 trang**, rất ngắn. Điền như sau:
-
-**Phần 1 — Thông tin cá nhân**
-
-- *Name* — Họ tên đầy đủ theo hộ chiếu
-- *Personal identity code* — Mã *henkilötunnus* của bạn (ví dụ: 010190-123A). Tìm mã này trong thẻ cư trú hoặc văn bản từ DVV
-- *Address in Finland* — Địa chỉ hiện tại tại Phần Lan
-- *Telephone number* — Số điện thoại để Kela liên hệ nếu cần
-
-**Phần 2 — Lý do xin thẻ**
-
-Có hai ô để tick:
-
-- *My card is no longer valid or I have not had a Kela card before* — Chọn ô này nếu bạn làm thẻ lần đầu
-- *For some other reason* — Dùng khi gia hạn hoặc làm lại do mất thẻ
-
-Nếu làm lần đầu, tick ô đầu tiên. Kela cũng yêu cầu bạn kèm theo form Y 77e khi chọn ô này.
-
-**Phần cuối — Ký tên**
-
-- Ghi địa điểm, ngày tháng và ký tên tay.
-
----
-
-### Biểu mẫu Y 77e — Thông báo chuyển đến Phần Lan
-
-Tải về tại: [kela.fi/benefit-forms/Y77e.pdf](https://www.kela.fi/benefit-forms/Y77e.pdf) *(mở tab mới)*
-
-Đây là biểu mẫu **4 trang**, chi tiết hơn. Kela dùng form này để xác định bạn có thuộc hệ thống bảo hiểm xã hội Phần Lan không. Đừng bỏ qua bất kỳ mục nào.
-
-**Phần 1 — Thông tin người khai**
-
-- Họ tên, mã *henkilötunnus*, địa chỉ tại Phần Lan
-- Quốc tịch, số hộ chiếu hoặc thẻ cư trú
-- Số điện thoại, email liên hệ
-
-**Phần 2 — Tình trạng cư trú**
-
-Đây là phần quan trọng nhất. Bạn cần xác định rõ lý do đến Phần Lan:
-
-- Tick **“I am moving to Finland permanently”** nếu bạn định cư lâu dài — kèm ngày dự kiến đến hoặc ngày đã đến
-- Tick **“I am coming to Finland to work”** nếu đến vì hợp đồng lao động — kèm tên công ty, ngày bắt đầu và kết thúc hợp đồng
-
-Nếu không biết chính xác ngày, Kela cho phép ghi ngày ước tính.
-
-**Phần 3 — Lịch sử làm việc tại nước khác**
-
-Kela hỏi bạn có từng làm việc hoặc tham gia bảo hiểm xã hội ở nước khác không:
-
-- Tên quốc gia, thời gian làm việc
-- Có tiếp tục làm việc ở nước khác song song với Phần Lan không
-
-Với người Việt mới định cư, thường chọn **“No”** hoặc ghi thông tin công việc cũ tại Việt Nam nếu có.
-
-**Phần 4 — Thông tin vợ/chồng hoặc người đến cùng**
-
-Nếu bạn đến cùng gia đình:
-
-- Điền thông tin vợ/chồng ở đây
-- Vợ/chồng cũng phải **tự nộp Y 77e riêng** — không dùng chung một form được
-
-**Phần 5 — Thông tin con cái dưới 18 tuổi**
-
-Liệt kê tất cả con cái đi cùng:
-
-- Họ tên, ngày sinh, *henkilötunnus* (nếu đã có)
-
-**Phần cuối — Ký tên và ngày tháng**
-
-Ký tên tay, ghi ngày tháng và địa điểm điền form.
-
----
-
-### Tài liệu đính kèm khi gửi giấy tờ
-
-Gửi kèm **bản photocopy** (không cần bản gốc) của:
-
-- Hộ chiếu còn hiệu lực
-- Thẻ cư trú Phần Lan (*oleskelulupa*) hoặc giấy đăng ký EU
-- Hợp đồng lao động — nếu đến để làm việc
-- Hợp đồng thuê nhà hoặc bằng chứng địa chỉ tại Phần Lan
-
-### Địa chỉ gửi thư
-
-Sau khi điền đủ và ký, gửi toàn bộ về địa chỉ văn phòng Kela
-
-Dùng phong bì thường, dán tem theo quy định bưu điện Phần Lan. Không cần gửi chuyển phát nhanh.
-
----
-
-## Sau khi nộp — chờ bao lâu?
-
-Thông thường Kela xử lý trong **2–4 tuần**. Bạn sẽ nhận:
-
-1. **Thư quyết định** — xác nhận bạn có thuộc hệ thống bảo hiểm hay không, và từ ngày nào
-2. **Thẻ Kela vật lý** — gửi qua bưu điện đến địa chỉ đăng ký
-
-Nếu sau 4 tuần chưa nhận được gì, gọi đường dây Kela: **020 634 2650** — có hỗ trợ tiếng Anh trong giờ hành chính.
-
-> **Mẹo thực tế:** Một số phòng khám tư và nhà thuốc có thể kiểm tra quyền lợi Kela của bạn qua mã *henkilötunnus* mà không cần thẻ vật lý — đặc biệt sau khi Kela đã có quyết định trong hệ thống. Hỏi trực tiếp nhân viên quầy để xác nhận.
-
-## Không cần thẻ Kela để dùng y tế công
-
-Đây là điều nhiều người nhầm: **bạn không cần thẻ Kela để đặt lịch hoặc khám tại trạm y tế công** (*terveyskeskus*). Quyền đó đến từ *kotikunta* — địa chỉ thường trú đã đăng ký tại DVV.
-
-Thẻ Kela chỉ thực sự cần khi bạn dùng **dịch vụ tư nhân** và muốn được hoàn tiền.
-
----
-
-## Tóm tắt nhanh
-
-**Nếu đã có tài khoản ngân hàng Phần Lan:**\
-OmaKela → Ilmoita muutoksista → Tee hakemus → Kelan kortit
-
-**Nếu chưa có tài khoản ngân hàng:**\
-Tải SV 157e + Y 77e → điền → gửi bưu điện đến Kela, PL 10, 00056 KELA
-
-**Thời gian xử lý:** 2–4 tuần
-
-**Điện thoại hỗ trợ:** 020 634 2650 (tiếng Anh có hỗ trợ)
+*Kiểm tra lần cuối: 26/12/2026.* Bài viết chỉ mang tính tham khảo; để chắc chắn với trường hợp của mình, bạn nên xem trực tiếp trên [trang chuyển tới Phần Lan của Kela](https://www.kela.fi/moving-to-finland) hoặc gọi tổng đài Kela hỏi lại trước khi nộp.
