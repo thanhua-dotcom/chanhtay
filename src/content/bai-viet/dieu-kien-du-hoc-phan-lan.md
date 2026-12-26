@@ -1,115 +1,86 @@
 ---
-title: "Điều kiện du học Phần Lan: Học vấn, IELTS & hồ sơ cần gì?"
-seoTitle: "Du Học Phần Lan 2026: Học Vấn, IELTS & Hồ Sơ | Chanh Tây"
-description: "Điều kiện du học Phần Lan 2026 cho sinh viên Việt Nam: học vấn, IELTS, hồ sơ và tài chính tối thiểu. Thông tin cập nhật mới nhất từ Migri và Studyinfo.fi."
+title: "Điều kiện du học Phần Lan 2027: hồ sơ, hạn nộp và chi phí"
+seoTitle: "Điều kiện du học Phần Lan 2027: hồ sơ, hạn nộp, chi phí"
+description: "Đợt nộp hồ sơ đại học, thạc sĩ Phần Lan mở 7/1 đến 21/1/2027. Điều kiện bằng cấp, tiếng Anh, 9.600 EUR trong tài khoản và luật mới năm 2027."
 date: 2026-04-30T11:21:58+00:00
-updated: 2026-04-30T11:21:58+00:00
+updated: 2026-12-26T08:00:00+00:00
 tags: [du-hoc-dinh-cu]
 cover: /wp-content/uploads/2026/04/du-hoc-sinh.webp
 ---
 
-**Tóm tắt nhanh:** Du học Phần Lan yêu cầu bằng tốt nghiệp THPT (cử nhân) hoặc đại học (thạc sĩ), chứng chỉ tiếng Anh IELTS từ 6.0–6.5, hồ sơ đầy đủ và chứng minh tài chính tối thiểu **9.600 EUR**. Kỳ nộp hồ sơ chính tiếp theo cho năm học 2027 là **tháng 1/2027** — bắt đầu chuẩn bị từ bây giờ là đúng lúc.
+Muốn vào đại học hoặc thạc sĩ dạy bằng tiếng Anh ở Phần Lan kỳ mùa thu 2027, bạn cần nộp đơn trong đợt chung từ **13:00 ngày 7/1 đến 20:00 ngày 21/1/2027** theo giờ Việt Nam (tức 8:00 đến 15:00 giờ Phần Lan, UTC+2) trên cổng Studyinfo. Để nộp được, bạn cần bằng cấp đúng bậc học, giấy chứng minh tiếng Anh theo yêu cầu từng ngành và **100 EUR** phí nộp đơn. Đậu rồi, lúc xin giấy phép cư trú, bạn phải có **9.600 EUR** tiền ăn ở trong tài khoản riêng, cộng học phí năm đầu nếu chưa đóng.
+
+Mình tổng hợp bài này từ Studyinfo (cổng nộp hồ sơ chính thức), Study in Finland và Cơ quan Di trú Phần Lan (Migri). Năm 2027 luật cho du học sinh đổi mấy chỗ, ai định đưa vợ chồng, con cái sang cùng nên đọc kỹ phần đó.
 
 <!-- mục lục -->
 
-## Tại Sao Nên Đọc Bài Này ?
+## Điều kiện vào đại học và thạc sĩ
 
-Phần Lan liên tục giữ vị trí top đầu thế giới về chất lượng giáo dục, nhưng quy trình đăng ký không đơn giản như nhiều trang tư vấn mô tả. Thông tin lệch, đặc biệt về **con số tài chính** và **lịch nộp hồ sơ**, khiến không ít bạn bị trễ deadline hoặc chuẩn bị sai.
+Phần Lan có hai loại trường: đại học nghiên cứu (university) thiên về học thuật, và đại học khoa học ứng dụng (UAS) thiên về nghề. Điều kiện vào và quyền lợi sau khi tốt nghiệp khác nhau, nên xem kỹ mình đang chọn loại nào trên [trang hướng dẫn nộp đơn bậc cử nhân và thạc sĩ của Studyinfo](https://opintopolku.fi/konfo/en/sivu/how-to-apply-for-bachelors-and-masters).
 
-Bài viết này tổng hợp thông tin từ các nguồn chính thức: [<u>Studyinfo.fi</u>](https://studyinfo.fi/), [<u>Study in Finland</u>](https://www.studyinfinland.fi/) và [<u>Migri</u>](https://migri.fi/) — cập nhật theo thực tế năm 2026.
-
-## Hai Loại Trường Đại Học Tại Phần Lan
-
-Trước khi đi vào điều kiện cụ thể, cần hiểu rõ hệ thống để tránh nhầm lẫn. Phần Lan có 13 trường đại học nghiên cứu và 22 trường Đại học Khoa học Ứng dụng (UAS). Các trường đại học nghiên cứu ưu tiên đào tạo học thuật và khoa học, trong khi UAS tập trung vào giáo dục thực hành gắn liền với nhu cầu thị trường lao động.
-
-Sự khác biệt này ảnh hưởng trực tiếp đến điều kiện tuyển sinh, đặc biệt ở bậc thạc sĩ.
-
-## Điều Kiện Bậc Cử Nhân
-
-**Học vấn:** Bạn cần có bằng tốt nghiệp THPT đủ điều kiện vào đại học tại nước sở tại. Bằng tốt nghiệp THPT quốc gia của Việt Nam được chấp nhận. Học sinh lớp 12 có thể nộp hồ sơ có điều kiện nhưng phải hoàn thành bằng trước khi nhập học.
-
-**Tiếng Anh:** Thông thường yêu cầu IELTS Academic từ **6.0** hoặc TOEFL iBT từ **80**. Ngoài IELTS và TOEFL, các trường UAS thường có thể tổ chức kiểm tra ngôn ngữ riêng, dưới hình thức viết hoặc phỏng vấn. Các trường đại học nghiên cứu thường yêu cầu chứng chỉ ngoại ngữ chính thức.
-
-**Tuyển sinh:** Tùy theo chương trình, tuyển sinh có thể bao gồm bài thi đầu vào, bài thi SAT hoặc phỏng vấn. Nhiều trường UAS tổ chức kỳ thi riêng gồm đọc hiểu, viết luận và toán logic.
-
-## Điều Kiện Bậc Thạc Sĩ (Master’s Degree)
-
-**Học vấn:** Bậc thạc sĩ yêu cầu bằng cử nhân trong ngành liên quan. Hầu hết trường ưu tiên ứng viên xếp loại Khá trở lên.
-
-**Tiếng Anh:** Thường yêu cầu IELTS Academic từ **6.5** hoặc TOEFL iBT từ **90**.
-
-**Kinh nghiệm làm việc — điểm hay bị nhầm nhất:** Các trường UAS yêu cầu tối thiểu 2 năm kinh nghiệm làm việc liên quan để được xét tuyển thạc sĩ. Trong khi đó, các trường đại học nghiên cứu truyền thống không bắt buộc điều kiện này. Bạn cần xác định rõ loại trường mình muốn đăng ký trước khi chuẩn bị hồ sơ.
-
-## Hồ Sơ Cần Chuẩn Bị
-
-Bộ hồ sơ cơ bản áp dụng cho hầu hết chương trình:
-
-- Bằng tốt nghiệp và bảng điểm toàn khóa
-- Chứng chỉ tiếng Anh còn hiệu lực (IELTS Academic, TOEFL iBT hoặc PTE Academic)
-- Thư động lực (Motivation Letter)
-- Hộ chiếu còn hiệu lực
-
-Toàn bộ tài liệu phải bằng tiếng Anh, tiếng Phần Lan hoặc tiếng Thụy Điển. Nếu tài liệu gốc bằng ngôn ngữ khác, bạn cần có bản dịch chính thức kèm theo. Bản scan chất lượng cao là đủ ở giai đoạn nộp đơn — không cần gửi bản gốc qua bưu điện, nhưng sau khi được nhận, một số trường sẽ yêu cầu xác minh tài liệu gốc.
-
-## Nộp Đơn & Chứng Minh Tài Chính
-
-Nếu bạn không phải công dân EU/EEA hoặc Thụy Sĩ, bạn phải đóng **phí nộp đơn 100 EUR**. Bạn chỉ cần đóng một lần duy nhất, dù đăng ký nhiều chương trình cùng đợt nhập học. Phí này không đảm bảo bạn được nhận vào học.
-
-Sau khi có thư nhận vào học, sinh viên Việt Nam (ngoài EU/EEA) phải xin **giấy phép cư trú sinh viên** tại Migri.
-
-⚠️ **Con số 6.720 EUR vẫn đang lan tràn trên nhiều trang du học Việt Nam là thông tin cũ và không còn hiệu lực kể từ tháng 11/2024.**
-
-Bạn cần có tối thiểu **800 EUR mỗi tháng** để trang trải sinh hoạt. Nếu chương trình học kéo dài từ 1 năm trở lên, bạn phải có **9.600 EUR trong tài khoản ngân hàng cá nhân** tại thời điểm nộp đơn xin cư trú.
-
-Lưu ý thêm: nếu bạn chưa đóng học phí trước khi nộp đơn cư trú, bạn cần có **thêm tiền học phí năm đầu** trong tài khoản, trên mức 9.600 EUR kia. Học phí tại Phần Lan hiện dao động từ khoảng **6.000–18.000 EUR/năm** tùy trường và ngành.
-
-## Lịch Nộp Hồ Sơ
-
-Đây là phần quan trọng nhất và thường gây nhầm lẫn nhất.
-
-Đợt nộp hồ sơ chung tháng 1/2026 diễn ra từ ngày **7 đến 21 tháng 1/2026** cho các chương trình bắt đầu vào tháng 9/2026. Đợt này hiện đã đóng.
-
-Lịch tiếp theo cần ghi nhớ:
-
-| Mốc thời gian | Nội dung |
-| --- | --- |
-| Tháng 9/2026 | Đợt nộp hồ sơ thu (cho kỳ nhập học tháng 1/2027 |
-| 7–21 tháng 1/2027 | Đợt nộp hồ sơ xuân chính (cho kỳ nhập học tháng 9/2027) |
-| Tháng 5/2027 | Công bố kết quả tuyển sinh |
-| Tháng 7/2027 | Hạn xác nhận suất học |
-
-Lịch nộp hồ sơ tại Phần Lan thường sớm hơn hầu hết các nước châu Âu khác — bạn thường phải nộp từ tháng 1, vì vậy việc lên kế hoạch sớm là yếu tố then chốt.
-
-Ngoài đợt chung, một số chương trình có đợt nộp hồ sơ riêng nằm ngoài lịch tập trung, với thời gian có thể linh hoạt hơn — cần kiểm tra trực tiếp trên trang Studyinfo.fi.
-
-## Cảnh Báo Quan Trọng
-
-Hiện có rất nhiều trang web và kênh mạng xã hội quảng cáo “học bổng toàn phần từ chính phủ Phần Lan” — những quảng cáo này **hoàn toàn sai sự thật**. Thực tế là Phần Lan không có học bổng chính phủ dành cho sinh viên quốc tế.
-
-Học bổng có thật đến từ **chính các trường đại học**, thường được xét tự động khi bạn nộp đơn tuyển sinh — không cần qua bên thứ ba.
-
-## Tóm Tắt Nhanh Theo Bậc Học
-
-| Tiêu chí | Cử nhân | Thạc sĩ |
+| Tiêu chí | Bậc đại học (cử nhân) | Bậc thạc sĩ |
 | --- | --- | --- |
-| Học vấn tối thiểu | Tốt nghiệp THPT | Bằng cử nhân ngành liên quan |
-| IELTS Academic | 6.0 | 6.5 |
-| TOEFL iBT | 80 | 90 |
-| Kinh nghiệm làm việc | Không cần | 2+ năm (chỉ UAS) |
-| Tài chính tối thiểu (1 năm) | 9.600 EUR | 9.600 EUR |
-| Phí nộp đơn (ngoài EU/EEA) | 100 EUR | 100 EUR |
-| Kỳ nộp hồ sơ chính tiếp theo | Tháng 1/2027 | Tháng 1/2027 |
+| Học vấn | Bằng đủ điều kiện vào đại học ở nước cấp bằng | Bằng đại học phù hợp |
+| Kinh nghiệm làm việc | Không yêu cầu | Trường university không đòi; trường UAS đòi ít nhất 2 năm kinh nghiệm sau khi có bằng đại học |
+| Tiếng Anh | Theo yêu cầu từng ngành | Theo yêu cầu từng ngành |
+| Phí nộp đơn | **100 EUR** | **100 EUR** |
+| Giấy phép cư trú | Loại A (liên tục), cấp cho cả thời gian học | Loại A (liên tục), cấp cho cả thời gian học |
 
-## Lời Khuyên Thực Tế
+Yêu cầu tiếng Anh không có một mức chung cho mọi trường. Ví dụ, [Turku UAS](https://www.turkuamk.fi/en/education/guide-for-applicants) ở đợt tuyển riêng đòi IELTS Academic từ 6.0. Nhiều trường UAS xét bậc đại học bằng International UAS Exam, bài thi chung làm trên máy tính của bạn, và [muốn được mời thi](https://savonia.fi/en/study-with-us/apply/bachelors/joint-application/student-selection) phải có hộ chiếu cùng giấy chứng minh tiếng Anh. Xin thạc sĩ ở [Aalto](https://www.aalto.fi/en/admission-services/language-requirements-in-masters-admissions) mà **thiếu giấy chứng minh tiếng Anh là bị loại**, thư xác nhận của giáo viên không thay được.
 
-**Dùng Studyinfo.fi làm nguồn chính.** Mọi thông tin về chương trình, điều kiện đầu vào, hạn nộp hồ sơ đều có ở đây — miễn phí, chính xác, và cập nhật theo từng đợt tuyển sinh.
+Ai tính ở lại lâu dài thì để ý thêm một chỗ. Từ 8/1/2026, người học xong ở Phần Lan có đường xin cư trú vĩnh viễn ngắn hơn, nhưng [Migri](https://migri.fi/en/information-on-permanent-residence-permits) chỉ tính bằng thạc sĩ, tiến sĩ và bằng cử nhân của trường university. **Bằng cử nhân UAS không được tính.** Chi tiết mình viết ở bài [4 con đường định cư Phần Lan](/4-con-duong-dinh-cu/). Còn nếu bạn đang nghĩ tới học nghề thì xem bài [điều kiện du học nghề](/dieu-kien-du-hoc-nghe-dinh-cu-phan-lan/).
 
-**Đăng ký IELTS sớm.** Lịch thi IELTS tại Việt Nam thường kín chỗ trước 4–6 tuần. Nếu bạn nhắm kỳ nhập học tháng 9/2027, cần có điểm IELTS trước tháng 1/2027.
+## Mốc thời gian nộp hồ sơ năm 2027
 
-**Xin cư trú ngay khi có thư nhận học.** Quy trình xử lý tại Migri thường mất vài tuần đến vài tháng — đừng để trễ.
+Đợt chung mùa xuân mở gần 400 lựa chọn chương trình tiếng Anh, bạn được chọn tối đa 6 nguyện vọng nhưng chỉ gửi được một đơn duy nhất. Theo [trang hướng dẫn nộp đơn đợt chung của Studyinfo](https://opintopolku.fi/konfo/en/sivu/how-to-apply-in-joint-application-to-higher-education), bạn không cần tạo tài khoản trước khi nộp, **hồ sơ nộp trễ sau giờ đóng cổng sẽ không được xét**. Phí nộp đơn **100 EUR** được thanh toán sau khi gửi đơn, không hoàn lại và dùng chung cho mọi nguyện vọng trong cùng kỳ nhập học, theo [trang phí nộp đơn của Studyinfo](https://opintopolku.fi/konfo/en/sivu/application-fee).
 
-**Không cần trả tiền cho dịch vụ tư vấn nộp hồ sơ.** Các trường nhấn mạnh rằng việc nộp hồ sơ qua đại lý hay tổ chức trung gian không mang lại bất kỳ lợi thế nào trong quá trình tuyển chọn.
+| Mốc, giờ Phần Lan | Giờ Việt Nam | Việc |
+| --- | --- | --- |
+| **7/1/2027 (8:00) đến 21/1/2027 (15:00)** | **13:00 ngày 7/1 đến 20:00 ngày 21/1/2027** | Đợt chung 1 cho chương trình tiếng Anh nhập học mùa thu 2027 |
+| Muộn nhất 6/7/2027 | | Công bố kết quả trúng tuyển đợt chung 1 |
+| Trước **13/7/2027 (15:00 UTC+3)** | Trước **19:00 ngày 13/7/2027** | Hạn chót xác nhận nhận chỗ học |
+| Tới 3/8/2027 | | Trường gọi bổ sung từ danh sách chờ |
+| 30/8 đến 9/9/2027 | | Đợt thu cho kỳ nhập học đầu 2028 (ít chương trình tiếng Anh) |
 
----
+Mỗi kỳ nhập học bạn chỉ được nhận một chỗ học duy nhất. Nếu lỡ đợt tháng 1/2027 và chuyển sang nộp đợt thu tháng 8/2027 cho kỳ nhập học năm 2028, bạn phải đóng lại **100 EUR** phí nộp đơn vì đây là kỳ nhập học khác, theo [trang lịch các đợt nộp đơn của Studyinfo](https://opintopolku.fi/konfo/en/sivu/application-periods).
 
-*Thông tin trong bài dựa trên dữ liệu chính thức từ Studyinfo.fi, Study in Finland, Migri và các trang tuyển sinh của các trường đại học Phần Lan, cập nhật tháng 4/2026. Quy định có thể thay đổi theo từng năm học — luôn kiểm tra lại trang chính thức trước khi nộp hồ sơ.*
+## Chi phí và cách tính tiền trong tài khoản
+
+Học phí thường từ **9.000 đến 20.000 EUR/năm**, theo [Study in Finland](https://www.studyinfinland.fi/funding-your-studies/fees-and-cost-living). Quảng cáo “học bổng toàn phần của chính phủ Phần Lan” là sai: [học bổng do từng trường cấp](https://www.studyinfinland.fi/funding-your-studies/bachelors-and-masters-scholarships), giảm một phần hoặc toàn bộ học phí, tiền ăn ở vẫn tự lo. Người đang giữ giấy phép cư trú liên tục vì lý do khác học tập có thể được miễn học phí, điều kiện nằm ở [trang học phí của Studyinfo](https://opintopolku.fi/konfo/en/sivu/tuition-fees).
+
+Khi có thư trúng tuyển, bạn nộp đơn xin giấy phép cư trú học tập từ ngoài Phần Lan qua cổng Enter Finland rồi tới cơ quan đại diện Phần Lan để xác minh danh tính. Lệ phí xin giấy phép lần đầu theo mức năm 2026 là **600 EUR** khi nộp trực tuyến hoặc **750 EUR** khi nộp bản giấy. Theo [trang hướng dẫn giấy phép cư trú học tập của Migri](https://migri.fi/en/residence-permit-for-studies), số tiền cần có sẵn trong tài khoản tại thời điểm nộp đơn được tính như sau:
+
+- Học từ 1 năm trở lên: cần sẵn **9.600 EUR** tiền ăn ở (tính theo mức **800 EUR/tháng**).
+- Học dưới 1 năm: lấy **800 EUR** nhân với số tháng học.
+- Nếu chưa đóng học phí năm đầu trước khi nộp đơn cư trú: cộng thêm toàn bộ học phí năm đầu vào khoản trên. Ví dụ Migri đưa ra là học phí **8.000 EUR** thì tài khoản phải có **17.600 EUR**.
+
+Tiền phải nằm trong tài khoản đứng tên và chỉ riêng bạn sử dụng (trừ người dưới 18 tuổi được dùng tài khoản chung với bố mẹ), kèm sao kê 6 tháng gần nhất ghi rõ tên chủ tài khoản, tên ngân hàng và loại tiền. **Giấy bảo lãnh của người thân, bạn bè hoặc chủ lao động không được chấp nhận**, và lần đầu xin giấy phép cũng không được tính tiền dự kiến đi làm thêm. Nếu tiền do bố mẹ chuyển cho, Migri có thể yêu cầu giấy tờ chứng minh nguồn tiền.
+
+Bạn còn phải mua bảo hiểm tư nhân trước khi nộp đơn. Bảo hiểm du lịch 90 ngày không dùng được. Migri đòi:
+
+- Mức tự trả mỗi lần tối đa 300 EUR.
+- Học dưới 2 năm: chi trả chi phí y tế tới 120.000 EUR.
+- Học từ 2 năm trở lên: chi trả tiền thuốc tới 40.000 EUR.
+- Học trên 1 năm: hiệu lực liên tục ít nhất 1 năm, hết thì tự gia hạn.
+
+Mức 800 EUR là mức tối thiểu để được cấp giấy phép. Study in Finland khuyên để dành 900 đến 1.200 EUR/tháng cho sinh hoạt thật. Giấy phép học tập cho làm thêm trung bình 30 giờ/tuần, nhưng việc làm thêm khó kiếm khi chưa có tiếng Phần Lan, và lương làm thêm không đủ gánh cả học phí lẫn tiền sống. Đừng đưa khoản đó vào kế hoạch tài chính.
+
+Tốt nghiệp xong, bạn xin được giấy phép ở lại tìm việc tối đa 2 năm. Còn chuyện hành lý, mình có bài riêng về [mang gì khi sang Phần Lan](/mang-gi-khi-sang-phan-lan-nhung-luu-y-khong-ai-noi-truoc-cho-ban/).
+
+## Luật đổi năm 2027 ảnh hưởng trực tiếp tới du học sinh
+
+Theo [trang thông tin cho sinh viên của Migri](https://migri.fi/en/information-for-students), có ba thay đổi cần tính trước nếu bạn nhập học mùa thu 2027:
+
+- **Nhận trợ cấp xã hội (từ 8/12/2026):** Luật sửa đổi về tài chính sinh viên đã có hiệu lực. Nếu nhận trợ cấp xã hội (*toimeentulotuki*) sau mốc này, giấy phép cư trú có thể bị rút hoặc không được gia hạn dễ hơn trước, kể cả khi người nhà đi kèm là người nhận. Mức chứng minh tài chính **800 EUR/tháng** vẫn giữ nguyên.
+- **Đưa người nhà sang cùng (từ 5/4/2027):** Người nhà của sinh viên nộp đơn xin cư trú từ ngày **5/4/2027** thì bản thân sinh viên phải đã sống ở Phần Lan bằng giấy phép cư trú ít nhất 1 năm. Quy định này áp dụng cả với sinh viên đã sang từ trước, chỉ trừ ngoại lệ con sinh tại Phần Lan, vì lợi ích tốt nhất của trẻ, hoặc lý do đặc biệt nghiêm trọng không lường trước được. Ai định đưa vợ, chồng, con sang cùng ngay kỳ thu 2027 thì phải tính lại: bạn chưa ở đủ 1 năm mà người nhà đã nộp, đơn nhiều khả năng bị từ chối.
+- **Chứng minh ngôn ngữ với Migri (từ 4/10/2027):** Đơn xin giấy phép học tập phải kèm giấy chứng minh trình độ ngôn ngữ đủ để theo học (chứng chỉ được trường chấp nhận, hoặc giấy tờ chứng minh từng học bằng ngôn ngữ đó). **Quy định áp dụng cho cả đơn nộp trước nhưng tới 4/10/2027 chưa có quyết định, lẫn các lần gia hạn sau này.**
+
+## Việc cần làm ngay từ giờ tới 21/1/2027
+
+- Chọn tối đa 6 chương trình trong [danh sách đợt chung xuân 2027](https://opintopolku.fi/konfo/en/haku?order=desc&size=20&sort=score&yhteishaku=1.2.246.562.29.00000000000000092075). Mở từng ngành xem yêu cầu tiếng Anh, có thi đầu vào không, hạn tải giấy tờ là ngày nào.
+- Kiểm tra hạn hộ chiếu, gom bản scan bằng cấp, bảng điểm, chứng chỉ tiếng Anh. Giấy tờ tiếng Việt thì xem trường đòi bản dịch thế nào. Chưa có chứng chỉ tiếng Anh thì đặt lịch thi ngay, vì kết quả phải kịp hạn tải giấy tờ.
+- Có sẵn thẻ trả được **100 EUR** qua mạng, và gửi đơn sớm vài ngày, đừng đợi tới tối 21/1.
+- Tự nộp được thì tự nộp. [Study in Finland](https://www.studyinfinland.fi/admissions/use-of-educational-consultants) nói rõ nhờ tư vấn không được lợi thế gì khi xét tuyển, và khuyên tự nộp đơn xin giấy phép cư trú.
+- Gom tiền về một tài khoản đứng tên riêng mình từ bây giờ. Kết quả có muộn nhất đầu tháng 7, lúc đó sao kê 6 tháng đã đẹp và dễ giải thích nguồn tiền.
+
+*Kiểm tra lần cuối: 26/12/2026. Đây là thông tin tham khảo. Trước khi nộp, xem lại trang của từng ngành trên Studyinfo và trang của Migri.*
