@@ -1,6 +1,6 @@
 ---
 import Khung from '../layouts/Khung.astro';
-import DanhSach from '../components/DanhSach.astro';
+import TrangChu from '../components/TrangChu.astro';
 import { anh } from '../lib/anh';
 import { chiaTrang, choTrangChu, linkTrang, moiNhat } from '../lib/bai-viet';
 import { ANH_CHIA_SE, SITE } from '../lib/site';
@@ -14,5 +14,5 @@ const moTa = 'Chanh Tây chia sẻ kinh nghiệm thực tế về du học, đ�
 const sd = schema({ loai: 'CollectionPage', url: '/', ten: tieuDe, anh: await anh(ANH_CHIA_SE), updated: moiNhat(ds), them: { about: { '@id': `${SITE}/#person` } } });
 ---
 <Khung {tieuDe} {moTa} url="/" schema={sd} sau={tong > 1 ? linkTrang(goc, 2) : undefined}>
-<DanhSach tieuDe="Chanh Tây: kinh nghiệm du học, định cư và cuộc sống ở Phần Lan" {goc} {so} {tong} {bai} />
+<TrangChu tieuDe="Chanh Tây: kinh nghiệm du học, định cư và cuộc sống ở Phần Lan" {goc} {so} {tong} {bai} />
 </Khung>

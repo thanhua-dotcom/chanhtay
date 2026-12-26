@@ -1,0 +1,10 @@
+---
+import { linkTrang } from '../lib/bai-viet';
+interface Props { goc: string; so: number; tong: number }
+const { goc, so, tong } = Astro.props;
+---
+{tong > 1 && <nav class="pn" aria-label="Phân trang">
+{so > 1 ? <a class="cb" rel="prev" href={linkTrang(goc, so - 1)}>Trước</a> : <span class="cb off">Trước</span>}
+{Array.from({ length: tong }, (_, i) => <a class="cb" href={linkTrang(goc, i + 1)} aria-label={`Trang ${i + 1}`} aria-current={i + 1 === so ? 'page' : undefined}>{i + 1}</a>)}
+{so < tong ? <a class="cb" rel="next" href={linkTrang(goc, so + 1)}>Sau</a> : <span class="cb off">Sau</span>}
+</nav>}
