@@ -10,7 +10,7 @@ const ds = await choTrangChu();
 const { so, tong, bai } = chiaTrang(ds)[0];
 const goc = '/bai-viet/';
 const tieuDe = 'Chanh Tây - Kinh nghiệm du học, định cư và cuộc sống Phần Lan';
-const moTa = 'Chanh Tây chia sẻ kinh nghiệm thực tế về du học, định cư, việc làm và cuộc sống ở Phần Lan, cùng các dự án cá nhân của Thanh tại Tampere.';
+const moTa = 'Chanh Tây chia sẻ kinh nghiệm thực tế về du học, định cư, việc làm và cuộc sống ở Phần Lan, cùng các dự án cá nhân của Thanh.';
 const sd = schema({ loai: 'CollectionPage', url: '/', ten: tieuDe, anh: await anh(ANH_CHIA_SE), updated: moiNhat(ds), them: { about: { '@id': `${SITE}/#person` } } });
 ---
 <Khung {tieuDe} {moTa} url="/" schema={sd} sau={tong > 1 ? linkTrang(goc, 2) : undefined}>

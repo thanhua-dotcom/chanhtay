@@ -8,7 +8,7 @@ import { anh } from '../lib/anh';
 import { capNhat, docTiep, tatCa, type BaiViet } from '../lib/bai-viet';
 import { TEN_MUC_LUC, chenMucLuc, coMucLuc, dsMucLuc, hoanThien } from '../lib/noi-dung';
 import { ANH_CHIA_SE, TAGS, iso, ngayVN } from '../lib/site';
-import { baiViet as schemaBai, schema } from '../lib/schema';
+import { TAC_GIA, baiViet as schemaBai, schema } from '../lib/schema';
 
 type Props = { bai: BaiViet; tiep: BaiViet[]; trang?: undefined } | { trang: CollectionEntry<'trang'>; bai?: undefined; tiep: [] };
 export async function getStaticPaths() {
@@ -28,9 +28,10 @@ const { html, muc: mucLuc } = await hoanThien(muc.rendered!.html);
 const coMl = !!bai && coMucLuc(mucLuc);
 const bia = await anh(bai ? bai.data.cover : ANH_CHIA_SE);
 const chinh = bai && TAGS[bai.data.tags[0]];
+const gioiThieu = trang?.id === 'gioi-thieu';
 const sd = schema(
-  { loai: 'WebPage', url, ten: seo, anh: bia, date: d.date, updated: sua },
-  bai && schemaBai({ url, title: d.title, moTa: d.description, date: d.date, updated: sua, muc: chinh!.ten, anh: bia }),
+  { loai: gioiThieu ? 'AboutPage' : 'WebPage', url, ten: seo, anh: bia, date: d.date, updated: sua, them: gioiThieu ? { mainEntity: { '@id': TAC_GIA['@id'] } } : undefined },
+  bai ? schemaBai({ url, title: d.title, moTa: d.description, date: d.date, updated: sua, muc: chinh!.ten, anh: bia }) : gioiThieu ? [TAC_GIA] : undefined,
 );
 ---
 <Khung tieuDe={seo} moTa={d.description} {url} loai="article" anh={bai?.data.cover} anhAlt={d.title} schema={sd} dang={d.date} {sua} the={bai?.data.tags.map((t) => TAGS[t].ten)}>
