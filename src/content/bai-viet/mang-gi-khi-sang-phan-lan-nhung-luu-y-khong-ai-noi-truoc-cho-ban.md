@@ -25,6 +25,8 @@ Riêng củ sạc nhanh, dây cáp, tai nghe hay pin sạc dự phòng thì gọ
 
 ## Thực phẩm được mang, bị giới hạn và bị cấm
 
+![Khay bên trái có trà, cà phê, gia vị khô và hạt; khay bên phải có xúc xích, thịt, sữa và phô mai](/wp-content/uploads/2026/12/thuc-pham-duoc-mang-va-bi-cam.webp "Khay trái được mang, khay phải bị cấm. Ảnh minh họa tạo bằng AI")
+
 Quy định thực phẩm từ ngoài EU vào Phần Lan khá chặt và nằm trên [trang hướng dẫn mang thực phẩm cá nhân của Cục Thực phẩm Phần Lan (Ruokavirasto)](https://www.ruokavirasto.fi/en/foodstuffs/instructions-for-consumers/bringing-food-for-private-use/). Nhiều người hay nghĩ cứ đồ khô và có nhãn mác thương mại là qua được, hoặc tưởng trứng bị cấm hoàn toàn. Thực tế, nhãn gốc từ nhà sản xuất chỉ giúp hải quan đọc thành phần nhanh hơn, chứ không làm món bị cấm trở thành hợp lệ.
 
 | Nhóm | Thực phẩm áp dụng | Giới hạn và lưu ý |
@@ -59,6 +61,8 @@ Về thuốc men, [quy định mang thuốc của Hải quan Phần Lan (Tulli)]
 Với giấy tờ, bạn chuẩn bị bản gốc, scan lưu sẵn trên điện thoại hoặc đám mây để phòng thất lạc. Giấy khai sinh và giấy đăng ký kết hôn cần làm hợp pháp hóa và dịch thuật từ Việt Nam; quy trình chi tiết và các bước làm giấy tờ sau khi tới nơi mình đã viết trong [bài hướng dẫn làm giấy tờ thiết yếu khi mới sang Phần Lan](/huong-dan-lam-giay-to-thiet-yeu/).
 
 ## Danh sách ngắn trước khi đóng vali
+
+![Người đang xếp quần áo, tất len, nồi cơm điện và gói gia vị khô vào vali mở trên sàn](/wp-content/uploads/2026/12/dong-vali-sang-phan-lan.webp "Ảnh minh họa tạo bằng AI")
 
 - Hành lý xách tay: hộ chiếu, hồ sơ gốc đã hợp pháp hóa và dịch thuật, hóa đơn đồ điện tử mới mua, thuốc dùng tối đa **3 tháng** kèm đơn thuốc, pin sạc dự phòng.
 - Đồ điện: đầu chuyển phích cắm sang Type F, ổ kéo dài đúng tải, nồi cơm điện 220-240 V, 50 Hz (nếu cần), bóng đèn E27 sau khi đã hỏi kỹ đui nhà mới.

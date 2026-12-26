@@ -32,6 +32,8 @@ Ai tính ở lại lâu dài thì để ý thêm một chỗ. Từ 8/1/2026, ng�
 
 ## Mốc thời gian nộp hồ sơ năm 2027
 
+![Người đứng đánh dấu các mốc nộp hồ sơ lên tờ lịch treo tường, trên bàn có ba lô và laptop](/wp-content/uploads/2026/12/len-lich-nop-ho-so-du-hoc.webp "Ảnh minh họa tạo bằng AI")
+
 Đợt chung mùa xuân mở gần 400 lựa chọn chương trình tiếng Anh, bạn được chọn tối đa 6 nguyện vọng nhưng chỉ gửi được một đơn duy nhất. Theo [trang hướng dẫn nộp đơn đợt chung của Studyinfo](https://opintopolku.fi/konfo/en/sivu/how-to-apply-in-joint-application-to-higher-education), bạn không cần tạo tài khoản trước khi nộp, **hồ sơ nộp trễ sau giờ đóng cổng sẽ không được xét**. Phí nộp đơn **100 EUR** được thanh toán sau khi gửi đơn, không hoàn lại và dùng chung cho mọi nguyện vọng trong cùng kỳ nhập học, theo [trang phí nộp đơn của Studyinfo](https://opintopolku.fi/konfo/en/sivu/application-fee).
 
 | Mốc, giờ Phần Lan | Giờ Việt Nam | Việc |

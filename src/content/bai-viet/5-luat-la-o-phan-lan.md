@@ -14,6 +14,8 @@ Tháng 6/2023, doanh nhân Anders Wiklöf bị phạt **121.000 euro** vì chạ
 
 ## Vượt tốc độ bị phạt theo thu nhập
 
+![Xe cũ nhỏ cạnh chồng xu thấp và xe sang cạnh chồng xu rất cao trên cùng một con đường](/wp-content/uploads/2026/12/phat-toc-do-theo-thu-nhap.webp "Cùng một lỗi, thu nhập cao thì phạt nhiều hơn. Ảnh minh họa tạo bằng AI")
+
 Ở Việt Nam, phạt vượt tốc độ áp theo khung cố định, lương cao hay thấp đều đóng như nhau. Ở Phần Lan, cách tính chia hai ngưỡng. Vượt tới 20 km/h thì đóng mức cố định, cao nhất **200 euro** cho khung vượt 15 đến 20 km/h theo [Luật Giao thông 729/2018 trên Finlex](https://www.finlex.fi/fi/lainsaadanto/2018/729).
 
 Vượt hơn 20 km/h, tài xế thường bị xử *päiväsakko*, tức phạt theo ngày thu nhập. Theo [Bộ luật Hình sự Phần Lan chương 2a trên Finlex](https://www.finlex.fi/fi/lainsaadanto/1889/39-001), một ngày phạt bằng 1/60 thu nhập tháng sau thuế và phần khấu trừ sinh hoạt, kéo dài từ 1 tới 120 ngày. Ví dụ mình tự tính để bạn dễ hình dung: ai còn **1.800 euro/tháng** sau khấu trừ thì mỗi ngày phạt là **30 euro**, dính 12 ngày mất **360 euro**; người còn **18.000 euro/tháng** thì cùng 12 ngày đó phải đóng **3.600 euro**. Đây chỉ là ví dụ minh họa, mức thật do cơ quan chức năng tính theo hồ sơ thuế.

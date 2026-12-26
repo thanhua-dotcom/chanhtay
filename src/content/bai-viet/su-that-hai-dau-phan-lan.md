@@ -26,6 +26,8 @@ Nhiều bài tuyển dụng gom chung hai việc làm một, nhưng ở Phần L
 
 ## Thử tính lời quảng cáo 4.000 EUR mỗi tháng
 
+![Người ngồi ở bậc thềm nông trại ghi sổ, bên cạnh là xô quả mọng, máy tính bỏ túi và ít tiền xu](/wp-content/uploads/2026/12/tinh-tien-hai-dau.webp "Ảnh minh họa tạo bằng AI")
+
 Trên mạng hay có lời rao đi hái dâu kiếm **4.000 EUR/tháng**, nghe rất hấp dẫn nếu chỉ nhìn con số tổng. Thử tính theo mức lương bậc 1 của trang trại từ **1/5/2026** là **10,18 EUR/giờ**. Làm đủ 40 giờ mỗi tuần suốt 4 tuần, thu nhập mới đạt **1.629 EUR trước thuế**.
 
 Muốn chạm mức **4.000 EUR/tháng** ở đơn giá **10,18 EUR/giờ**, bạn phải làm khoảng 393 giờ trong một tháng. Chia đều ra là 13 giờ mỗi ngày suốt 30 ngày liền không nghỉ buổi nào, chưa kể thuế và các khoản chi phí phát sinh. Ai rao mức đó thì hỏi lại ngay: làm bao nhiêu giờ, và có ghi trong hợp đồng không.

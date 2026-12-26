@@ -37,6 +37,8 @@ Tìm nhà online ở Phần Lan khá tiện nhưng **tuyệt đối không chuy�
 
 ## Đi lại
 
+![Điện thoại đặt trên bàn, xung quanh là biểu tượng xe buýt, nhà, y tế, giỏ hàng, sách và cặp đi làm](/wp-content/uploads/2026/12/dien-thoai-va-cac-app-can-dung.webp "Ảnh minh họa tạo bằng AI")
+
 11. Đi tàu liên tỉnh giữa các thành phố ở Phần Lan, bạn tra giờ chạy và đặt vé qua [trang đặt vé tàu VR](https://www.vr.fi/en). Đặt trực tuyến giúp bạn chủ động chọn chuyến và ghế ngồi trước khi ra ga.
 12. Sống hoặc ghé Tampere và vùng lân cận, bạn dùng [hệ thống giao thông Nysse](https://www.nysse.fi/en) để xem lộ trình, giờ xe tới trạm và mua vé đi lại trong vùng.
 13. Di chuyển bằng phương tiện công cộng ở Helsinki và vùng thủ đô thì mở [hệ thống giao thông HSL](https://www.hsl.fi/en). Bạn có thể tra tuyến, xem bản đồ vùng vé và mua vé ngay trên điện thoại.

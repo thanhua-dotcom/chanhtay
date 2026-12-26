@@ -49,6 +49,8 @@ Trong đêm, bạn mở [trang thời tiết không gian của FMI](https://en.i
 
 ## Chuẩn bị quần áo và đồ chụp ảnh
 
+![Người mặc áo khoác dày, đội mũ len, đeo găng, ngồi bên bờ hồ tuyết ban đêm cạnh máy ảnh trên chân máy](/wp-content/uploads/2026/12/mac-am-cho-cuc-quang.webp "Mặc nhiều lớp, có chân máy và bình nước nóng thì ngồi chờ lâu mới nổi. Ảnh minh họa tạo bằng AI")
+
 Đứng chờ ngoài trời đêm ở phía bắc rất lạnh, nên bạn cần mặc nhiều lớp: lớp trong giữ nhiệt, lớp giữa giữ ấm và lớp ngoài chắn gió, chắn nước. Đi kèm là giày cách nhiệt, găng tay dày, mũ trùm tai và khăn cổ.
 
 **Nhớ mang pin dự phòng vì pin điện thoại tụt rất nhanh khi trời lạnh.** Nếu muốn chụp ảnh, bạn chuẩn bị chân máy, ống kính góc rộng và bật chế độ phơi sáng. Lúc cực quang lên, dải sáng di chuyển và đổi hình liên tục, nhớ bỏ điện thoại xuống một lúc mà nhìn.

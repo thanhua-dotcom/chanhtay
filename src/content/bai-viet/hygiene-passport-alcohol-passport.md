@@ -43,6 +43,8 @@ Bài thi *anniskelupassi* do các trường dạy nghề nhà hàng tổ chức,
 
 ## Những chỗ dễ vấp khi đăng ký và đi thi
 
+![Người mặc tạp dề rửa tay trong bếp nhà hàng, thịt sống trên thớt đỏ để riêng với rau trên thớt xanh](/wp-content/uploads/2026/12/ve-sinh-trong-bep-nha-hang.webp "Rửa tay và để riêng thịt sống với rau là nếp cơ bản trong bếp. Ảnh minh họa tạo bằng AI")
+
 Điểm đầu tiên nhiều bạn hay chủ quan là giấy tờ tùy thân. Với hygiene passport, **bạn phải mang giấy tờ gốc còn hạn và có ảnh**, ảnh chụp trên điện thoại không được chấp nhận. Trước ngày thi một hôm, bạn nên kiểm tra lại hạn hộ chiếu hoặc thẻ cư trú cho chắc.
 
 Điểm thứ hai là tính sai mốc **3 tháng** của hygiene passport. Luật tính cộng dồn cả các công việc xử lý thực phẩm tương tự bạn từng làm trước đó, nên đừng đợi vào quán mới đủ ba tháng mới bắt đầu tìm chỗ thi. Ngoài ra, vì nhiều chủ quán yêu cầu có thẻ ngay khi tuyển, thi sớm giúp bạn đỡ mất cơ hội lúc nộp hồ sơ.
