@@ -1,130 +1,60 @@
 ---
-title: "Hái việt quất ở Phần Lan: Việc làm tốt hay canh bạc của lao động thời vụ?"
-seoTitle: "Hái việt quất ở Phần Lan: việc tốt hay canh bạc? - Chanh Tây"
-description: "Hái việt quất ở Phần Lan có thật sự kiếm 5–10 triệu đồng mỗi ngày? Tìm hiểu thu nhập, chi phí, đầu ra và rủi ro của lao động thời vụ"
+title: "Hái việt quất ở Phần Lan: hái ở đâu, bán được bao nhiêu, có đóng thuế không"
+seoTitle: "Hái việt quất ở Phần Lan: giá bán, thuế, luật đi rừng"
+description: "Hái việt quất rừng ở Phần Lan không cần xin phép chủ đất, bán quả tươi tự hái không phải đóng thuế. Giá bán mùa 2026 và những chỗ khó ít ai kể."
 date: 2026-07-21T13:09:50+00:00
-updated: 2026-07-21T13:09:50+00:00
+updated: 2026-12-26T08:00:00+00:00
 tags: [viec-lam]
 cover: /wp-content/uploads/2026/07/xuc-viet-quat.webp
 guid: https://chanhtay.top/?p=36
 ---
 
-Mỗi khi mùa việt quất bắt đầu, mạng xã hội lại xuất hiện những video rất hấp dẫn: vào rừng Phần Lan “hái tiền”, mỗi ngày kiếm vài triệu đồng, làm một tháng có thể bỏ túi cả trăm triệu.
+"Con cháu nhà người ta ở Phần Lan đi hái việt quất kiếm tiền ầm ầm kìa, con ơi!" Bố mẹ mình ở Việt Nam từng gọi sang nhắc như vậy.
 
-> Xem thêm: [Việc làm hái dâu Phần Lan](/su-that-hai-dau-phan-lan/)
+Chuyện đó có phần đúng. Người đang sống ở Phần Lan có thể vào rừng tự nhiên hái việt quất miễn phí mà không cần xin phép chủ đất, rồi bán nguyên trái tươi không phải đóng thuế thu nhập hay VAT. Mức giá tham khảo mùa 2026 khoảng **35 đến 55 EUR** cho một xô 7 lít nếu bạn tự bán thẳng cho khách lẻ, còn bán lại cho công ty thu mua thì thấp hơn nhiều.
 
 <!-- mục lục -->
 
-Thông tin hấp dẫn đến mức bố mẹ mình ở Việt Nam cũng từng gọi sang nhắc:
+## Hái việt quất ở đâu và mùa nào có quả
 
-> “Con cháu nhà người ta ở Phần Lan đi hái việt quất kiếm tiền ầm ầm kìa, con ơi!”
-
-Vậy **hái việt quất ở Phần Lan** có thật sự là công việc thu nhập cao? Hay đó chỉ là những con số được tính trong điều kiện lý tưởng?
-
-Theo mình, cả hai luồng ý kiến đều có phần đúng. Với người đang sống sẵn tại Phần Lan, đây có thể là việc làm thêm khá tốt. Nhưng với người phải bỏ nhiều tiền từ nước ngoài sang chỉ để hái quả, nó có thể trở thành một canh bạc.
-
-## Hái việt quất có thật sự kiếm được nhiều tiền?
-
-Việt quất rừng mọc phổ biến ở Phần Lan. Theo **quyền tự do tiếp cận thiên nhiên**, mọi người có thể hái quả mọng hoang dã nếu không gây thiệt hại hoặc làm phiền người khác và môi trường. Hướng dẫn chính thức có tại [Environment.fi – Recreation in nature](https://www.ymparisto.fi/en/nature-waters-and-sea/recreational-use-nature).
+Ở Phần Lan có quyền đi rừng gọi là jokaisenoikeus. Theo [trang hướng dẫn quyền tiếp cận thiên nhiên của Environment.fi](https://www.ymparisto.fi/en/nature-waters-and-sea/recreational-use-nature), ai cũng được vào rừng hái các loại quả mọng hoang dã mà không cần chủ đất cho phép, tương tự như khi bạn đi tìm [rau rừng ở Phần Lan](/cac-loai-rau-rung-o-phan-lan/). Mùa việt quất thường bắt đầu khoảng đầu tháng 7 ở miền nam, còn lên phía bắc quả chín muộn hơn.
 
 ![Việt Quất rừng](/wp-content/uploads/2026/07/viet-quat-rung.webp "Ảnh Việt Quất rừng")
 
-Nếu tìm được khu vực nhiều quả, thời tiết thuận lợi và có sức khỏe tốt, một người hoàn toàn có thể hái được số lượng lớn. Vì vậy, chuyện có người kiếm khá nhiều tiền từ việt quất không phải hoàn toàn bịa đặt.
+Quyền đi rừng rộng mở nhưng vẫn có giới hạn rõ ràng. Theo [thông cáo ngày 30/6/2026 của Hội chủ rừng Phần Lan MTK](https://www.sttinfo.fi/tiedote/72172244/), người đi hái **không được vào sân nhà người khác, không bẻ cành cây và đỗ xe không cản trở đường đi**.
 
-Vấn đề nằm ở cách câu chuyện được kể. Một số video lấy năng suất của người hái nhanh nhất, trong ngày đẹp trời nhất và tại khu vực nhiều quả nhất để nhân với giá thu mua. Con số tạo ra rất hấp dẫn, nhưng mới chỉ là **doanh thu lý thuyết**.
-
-Muốn biết công việc này có đáng làm hay không, còn phải tính thời gian tìm rừng, chi phí đi lại, dụng cụ, bảo quản, những ngày mưa và nguy cơ không tìm được đầu ra.
-
-## Người sống tại Phần Lan có nhiều lợi thế hơn
-
-Người đang sinh sống tại Phần Lan không phải mua vé máy bay chỉ để sang hái quả và thường đã có sẵn chỗ ở. Họ có thể chọn ngày trời đẹp để đi rừng, nghỉ khi thời tiết xấu và không phải phụ thuộc hoàn toàn vào một mùa quả.
-
-Sau khi hái, việt quất có thể được bán cho người quen, nhà hàng, điểm thu mua hoặc đăng trên các hội nhóm địa phương. Nếu không bán được, quả vẫn có thể dùng để ăn, làm bánh, làm mứt hoặc cấp đông.
-
-Chính phủ Phần Lan xác nhận quy định mới dành cho lao động nước ngoài không ảnh hưởng đến quyền hái và bán quả của người Phần Lan hoặc người đã cư trú tại đây. Xem tại [Finnish Government – Legislative changes improving the status of foreign berry pickers](https://valtioneuvosto.fi/en/-//1410877/legislative-changes-improving-the-status-of-foreign-berry-pickers-to-enter-into-force-in-february-2025).
-
-Với nhóm này, hái việt quất đúng nghĩa là việc làm thêm: có cơ hội kiếm tiền nhưng rủi ro tài chính tương đối thấp.
-
-## Với lao động từ nước ngoài, bài toán hoàn toàn khác
-
-Rủi ro tăng lên khi một người phải bỏ tiền từ trước để sang Phần Lan chỉ nhằm mục đích hái quả.
-
-![Lao động thời vụ hái việt quất](/wp-content/uploads/2026/07/lao-dong-thoi-vu.webp "Lao động thời vụ hái việt quất")
-
-Chi phí có thể gồm vé máy bay, visa hoặc giấy phép, tiền ăn ở, phương tiện đi rừng, dụng cụ và các khoản liên quan đến đơn vị tuyển dụng. Có người còn phải vay tiền mới đủ chi phí.
-
-Trong khi đó, sản lượng quả rừng không được đảm bảo. Quả có thể ít, thời tiết có thể xấu hoặc năng suất thực tế thấp hơn quảng cáo.
-
-Nếu thu nhập thấp, người sống tại Phần Lan có thể chỉ mất vài ngày công. Nhưng người bay từ nước ngoài sang có nguy cơ không kiếm đủ tiền bù vé máy bay, ăn ở và khoản nợ trước đó.
-
-Đó là lúc một công việc làm thêm biến thành một canh bạc.
-
-## Bốn yếu tố quyết định thu nhập
-
-### 1. Địa điểm hái
-
-Phần Lan có rất nhiều rừng, nhưng không phải khu rừng nào cũng có nhiều việt quất. Những nơi quả mọc dày, địa hình dễ đi và thuận tiện đỗ xe thường được người địa phương biết rõ.
-
-Người mới đến có thể mất nhiều thời gian tìm kiếm nhưng vẫn gặp khu vực quả thưa hoặc đã có người hái trước. Bản thân mình nếu đi hái cũng cần đi cùng người Phần Lan đã biết địa điểm.
+Rừng ở Phần Lan rất nhiều, nhưng tìm được bãi sai quả lại là chuyện khác. Những khu quả mọc dày, địa hình dễ đi và tiện đỗ xe thường chỉ người bản địa nắm rõ. Bản thân mình nếu đi hái cũng phải đi cùng người Phần Lan đã biết chỗ, chứ tự mò rất dễ mất buổi trời mà chỉ gặp bãi quả thưa hoặc đã có người hái qua trước đó.
 
 ![Cây việt quất sai quả](/wp-content/uploads/2026/07/cay-viet-quat-sai-qua.webp "Cây việt quất sai quả")
 
-### 2. Thời tiết
+## Việt quất hái xong bán được bao nhiêu
 
-Muốn hái nhanh, trời cần khô ráo. Khi trời mưa, quả và lá đều ướt, quả dễ bị dập, khó làm sạch và khó bảo quản. Đường rừng trơn cũng khiến việc di chuyển chậm hơn.
+Giá bán chênh nhau khá lớn tùy cách bạn tìm đầu ra. Theo [bài tổng hợp mùa quả 2026 trên tạp chí trường SeAMK](https://lehti.seamk.fi/verkkolehti/marjakesa-2026-tuotti-satoa/), một xô việt quất 7 lít (nặng khoảng 5 kg) nếu người hái tự bán thẳng thì có giá khoảng **35 đến 55 EUR**, còn bán ngoài chợ vào khoảng **8 đến 10 EUR mỗi lít**. Nếu đổ cho công ty thu mua, giá thấp hơn rất nhiều, bài viết ước tính mùa trước **chưa tới 8 EUR mỗi xô**.
 
-Không thể lấy năng suất của một ngày đẹp trời rồi mặc định ngày nào cũng giống như vậy.
+Tác giả bài viết trên SeAMK cũng nêu rõ các con số này được tổng hợp từ quan sát ngoài chợ kết hợp với ước tính bằng AI, nên bạn chỉ nên xem là mức tham khảo chứ không phải giá cố định ở mọi vùng.
 
-### 3. Sức khỏe và tốc độ
+![Lao động thời vụ hái việt quất](/wp-content/uploads/2026/07/lao-dong-thoi-vu.webp "Lao động thời vụ hái việt quất")
 
-Hái việt quất là công việc lặp đi lặp lại trong nhiều giờ. Người hái phải đi bộ, liên tục cúi người, mang theo quả và chịu muỗi hoặc côn trùng.
+Bài này mình chỉ nói chuyện đi hái tự do cho người đang sống sẵn ở Phần Lan. Nếu bạn định từ Việt Nam sang theo diện lao động thời vụ, hãy đọc kỹ phần quy định visa, tiền lương và các dấu hiệu lừa đảo trong bài [hái dâu thuê ở Phần Lan](/su-that-hai-dau-phan-lan/).
 
-Người có kinh nghiệm, thể lực tốt và dụng cụ phù hợp sẽ hái nhanh hơn nhiều so với người mới. Năng suất của một người vì thế không thể đại diện cho tất cả.
+## Tiền bán việt quất có phải đóng thuế không
 
-### 4. Đầu ra
+Theo [bài giải thích trên tạp chí Taloustaito của Hội Người đóng thuế Phần Lan](https://www.taloustaito.fi/tyo-elake/lisatuloa-marjametsasta-verotta--kunhan-et-saa-poimimisesta-palkkaa/), nếu bạn tự đi hái dâu rừng rồi bán nguyên trái tươi, tiền bán được miễn thuế thu nhập và không chịu thuế VAT. Quy định này áp dụng cả khi bạn bán cho khách lẻ, nhà hàng hay công ty thu mua.
 
-Ở thành phố lớn hoặc khu vực có doanh nghiệp thu mua, đầu ra có thể thuận lợi hơn. Nhưng tại các thị trấn nhỏ, điểm thu mua không phải lúc nào cũng có sẵn.
+Ngược lại, **nếu bạn mang quả về đông lạnh, sấy khô hoặc nấu mứt rồi mới bán thì phải khai thuế**. Trường hợp bạn ký hợp đồng lao động với doanh nghiệp để đi hái, khoản tiền nhận về được tính là tiền lương và phải đóng thuế như công việc bình thường.
 
 ![Chậu Việt quất đã làm sạch](/wp-content/uploads/2026/07/viet-quat-da-lam-sach.webp "Chậu Việt quất đã làm sạch")
 
-Nếu không bán được sớm, quả phải được làm sạch, bảo quản lạnh hoặc cấp đông.
+## Việc làm thêm tốt, nghề chính thì khó
 
-> **Thu nhập chỉ xuất hiện khi quả được bán. Số quả nằm trong thùng chưa thể được xem là tiền.**
+Với người đang sống sẵn ở Phần Lan, bạn không phải bỏ tiền mua vé máy bay hay thuê chỗ ở riêng cho mùa quả, trời nắng ráo thì đi, trời mưa thì nghỉ. Hái về bán cho người quen, hội nhóm địa phương hoặc nhà hàng; lỡ không bán kịp thì vẫn để ăn, làm bánh hay cấp đông dùng dần, rủi ro về tiền thấp.
 
-## Vì sao Phần Lan phải thay đổi luật?
-
-Trước đây, nhiều người nước ngoài đến Phần Lan hái quả rừng bằng visa du lịch và tự chịu phần lớn rủi ro về sản lượng, chi phí và thu nhập.
-
-Sau những vấn đề liên quan đến điều kiện làm việc và nguy cơ bóc lột, Phần Lan đã thay đổi quy định.
-
-Từ ngày **17/2/2025**, người từ ngoài EU và EEA đến Phần Lan hái quả rừng cho doanh nghiệp phải làm việc trong quan hệ lao động và xin giấy phép lao động thời vụ phù hợp. Hướng dẫn cập nhật có tại [Migri – Instructions for seasonal workers and employers](https://migri.fi/en/-/see-our-instructions-for-seasonal-workers-and-employers-of-seasonal-workers).
-
-Trong mùa năm 2026, Bộ Ngoại giao Phần Lan cho biết đã nhận khoảng 2.200 hồ sơ xin visa lao động thời vụ để hái quả rừng. Tính đến ngày 7/7/2026, khoảng 1.600 hồ sơ đã được xử lý và khoảng 1.400 hồ sơ bị từ chối. Lý do gồm nguy cơ bóc lột lao động và thiếu sót trong việc thực hiện nghĩa vụ của một số chủ sử dụng lao động. Xem tại [Finnish Government – Majority of seasonal work visa applications refused](https://valtioneuvosto.fi/en/-/majority-of-seasonal-work-visa-applications-for-wild-berry-pickers-refused).
-
-Điều đó không có nghĩa mọi công ty tuyển dụng đều không đáng tin. Nhưng người lao động cần kiểm tra kỹ hợp đồng, mức lương, tiền ăn ở, phương tiện đi lại và các khoản khấu trừ.
-
-## Hái việt quất giống nghề shipper ở Việt Nam
-
-Hái việt quất ở Phần Lan làm mình liên tưởng đến nghề shipper tại Việt Nam. Cả hai đều gom những khoản tiền nhỏ thành một khoản lớn: một người nhặt tiền trên đường, một người nhặt tiền trong rừng.
+Còn nếu coi đây là nguồn thu chính thì lại phải đối mặt với thời tiết, sức bền và đầu ra. Trời mưa quả ướt dễ dập, khó làm sạch, đường rừng trơn nên đi lại chậm hẳn. Hái nhiều giờ liên tục đòi hỏi đi bộ nhiều, cúi người suốt buổi và chịu muỗi rừng. Ở các thị trấn nhỏ, điểm thu mua cũng không phải lúc nào cũng sẵn, mà quả còn nằm trong thùng thì chưa thể coi là tiền.
 
 ![Nghề hái việt quất & nghề shipper Việt Nam](/wp-content/uploads/2026/07/nghe-shipper-v-hai-viet-quat.webp "Nghề hái việt quất & nghề shipper Việt Nam")
 
-Nếu làm đủ lâu, đủ nhanh và đủ khỏe, cả shipper lẫn người hái quả đều có thể kiếm được một khoản khá. Nhưng câu hỏi quan trọng không chỉ là **“kiếm được bao nhiêu?”**, mà còn là:
+Nhìn cách kiếm tiền từ việt quất, mình hay liên tưởng đến nghề shipper ở Việt Nam. Cả hai đều gom từng khoản nhỏ thành khoản lớn: một người nhặt trên đường, một người nhặt trong rừng. Đủ khỏe, đủ nhanh và làm đủ lâu thì nghề nào cũng ra tiền, nhưng câu hỏi mình thấy cần tính trước là bạn phải đánh đổi sức lực và thời gian ra sao.
 
-> **Để kiếm được số tiền đó, bạn phải đánh đổi những gì?**
+Mình nói vậy để nhìn thẳng vào công sức bỏ ra chứ không coi thường việc tay chân. Bản thân mình cũng đang làm công việc nông nghiệp và tin rằng mọi nghề hợp pháp đều đáng được tôn trọng. Nếu bạn đang ở Việt Nam muốn ăn thử loại quả này mà không cần vào rừng, có thể xem qua [việt quất sấy dẻo trên Shopee](https://s.shopee.vn/5fnKbQLMiy) (link tiếp thị).
 
-Đây không phải là coi thường công việc tay chân. Bản thân mình cũng đang làm công việc nông nghiệp và tin rằng mọi nghề hợp pháp đều đáng được tôn trọng.
-
-## Việc làm thêm tốt hay canh bạc?
-
-Hái việt quất ở Phần Lan có thể là việc làm thêm tốt khi bạn đang sống tại đây, có phương tiện, biết địa điểm, tìm được đầu ra và không phải đầu tư quá nhiều tiền từ trước.
-
-Ngược lại, nó có thể trở thành canh bạc khi bạn phải vay tiền, mua vé máy bay, phụ thuộc hoàn toàn vào một doanh nghiệp và tin rằng thu nhập cao chắc chắn sẽ đến.
-
-Trước khi tham gia, hãy hỏi rõ cách tính lương, chi phí ăn ở và đi lại, thu nhập trong ngày thời tiết xấu, các khoản khấu trừ và thông tin pháp lý của doanh nghiệp tuyển dụng.
-
-Bởi lên rừng hái việt quất có thể kiếm được tiền, nhưng chắc chắn không đơn giản là “lên rừng nhặt tiền”.
-
-## Muốn thưởng thức việt quất mà không phải vào rừng?
-
-Ở Việt Nam, bạn có thể tham khảo sản phẩm **việt quất sấy dẻo** tại: [Shopee](https://s.shopee.vn/5fnKbQLMiy)
+*Kiểm tra lần cuối: 26/12/2026.* Thông tin trong bài chỉ mang tính tham khảo; nếu có ý định bán số lượng lớn hoặc chế biến, bạn nên kiểm tra quy định mới nhất trực tiếp tại Cơ quan Thuế Phần Lan (Vero) và trang Environment.fi.

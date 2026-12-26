@@ -1,125 +1,66 @@
 ---
-title: "Nghịch lý việc làm Phần Lan: Thất nghiệp kỷ lục nhưng vẫn thiếu người?"
-seoTitle: "Nghịch lý việc làm ở Phần Lan: vì sao vẫn thiếu người? - Chanh Tây"
-description: "Giải mã nghịch lý thị trường lao động Phần Lan: Vì sao tỷ lệ thất nghiệp cao nhưng các ngành y tế, IT, xây dựng vẫn khát nhân lực nhập cư?"
+title: "Vì sao Phần Lan vừa thiếu người vừa thất nghiệp 10,6%"
+seoTitle: "Thất nghiệp ở Phần Lan 10,6%, nghề nào vẫn thiếu người"
+description: "Phần Lan thất nghiệp 10,6%, cao nhất EU trong các nước có số liệu, mà vẫn thiếu bác sĩ, thợ hàn, thợ CNC. Vì sao, và mất việc thì có mấy tháng."
 date: 2026-05-02T11:18:00+00:00
-updated: 2026-05-02T11:18:00+00:00
+updated: 2026-12-26T08:00:00+00:00
 tags: [viec-lam]
 cover: /wp-content/uploads/2026/05/nghich_ly_viec_lam-1024x677.webp
 ---
 
-Nếu bạn đang tìm kiếm cơ hội làm việc tại Bắc Âu, chắc hẳn bạn từng bối rối trước những tít báo trái chiều: *“Phần Lan dẫn đầu EU về tỷ lệ thất nghiệp”* và ngay bên cạnh đó là *“Phần Lan cần khẩn cấp hàng chục nghìn lao động nước ngoài”*.
-
-Cả hai đều là sự thật — và hiểu được nghịch lý này chính là chìa khóa để bạn không bị đánh lừa bởi những thông tin bề mặt.
+Phần Lan hiện có tỷ lệ thất nghiệp 10,6%, cao nhất trong nhóm các nước EU có số liệu, nhưng một số nghề như bác sĩ, thợ CNC hay thợ hàn vẫn thiếu người. Hai chuyện này đi cùng nhau được vì lệch nghề và lệch vùng: chỗ tuyển đòi bằng cấp, giấy hành nghề và thường cả tiếng Phần, còn người tìm việc lại ở nghề khác hoặc tỉnh khác.
 
 <!-- mục lục -->
 
-## Phần Lan Vừa Thừa Vừa Thiếu Lao Động
+## Con số thất nghiệp 10,6% và bảng so với EU
 
-### Phía “thừa”: Tỷ lệ thất nghiệp cao kỷ lục
+Theo [báo cáo điều tra lao động tháng 11/2026 của Cục Thống kê Phần Lan](https://stat.fi/fi/uutinen/tyollisten-maara-kasvoi-hieman-marraskuussa-mutta-nuorten-tilanne-synkkeni-yha) công bố ngày 22/12/2026, tỷ lệ thất nghiệp xu hướng ở mức 10,6%. Cùng tháng đó, số người đang có việc tăng thêm 14.000 so với năm trước, còn tỷ lệ có việc trong nhóm 20-64 tuổi đạt 75,4%.
 
-Tính đến tháng 3/2026, số người thất nghiệp tại Phần Lan trong độ tuổi 15–74 là 315.000 người, tăng thêm 30.000 so với cùng kỳ năm ngoái. Tỷ lệ thất nghiệp không điều chỉnh theo mùa vụ đứng ở mức 11,1%.
+Một con số rất dễ gây hiểu nhầm là tỷ lệ thất nghiệp xu hướng 26,5% ở nhóm 15-24 tuổi. Nghe qua tưởng cứ bốn bạn trẻ thì một bạn thất nghiệp, nhưng thực tế số người thất nghiệp chỉ bằng 11,6% dân số nhóm tuổi này. Lý do là nhiều bạn đang đi học nên không nằm trong lực lượng lao động, làm mẫu số nhỏ lại và đẩy tỷ lệ phần trăm lên cao.
 
-Theo [Eurostat](https://ec.europa.eu/eurostat), Phần Lan từng ghi nhận tỷ lệ thất nghiệp tệ nhất trong toàn bộ EU vào tháng 12/2025. Đặc biệt đáng lo ngại là tỷ lệ thất nghiệp trong nhóm thanh niên 15–24 tuổi lên tới 24,3%.
+Đặt cạnh mặt bằng chung châu Âu, bức tranh của Phần Lan khá căng. Theo [thông cáo tháng 10/2026 của Eurostat](https://ec.europa.eu/eurostat/web/products-euro-indicators/w/3-02122026-ap), Phần Lan đứng đầu về thất nghiệp trong 26 nước EU có số liệu, nhỉnh hơn cả Tây Ban Nha và cao hơn mức chung của EU hơn 4 điểm phần trăm.
 
-### Phía “thiếu”: Vẫn khan hiếm nhân lực trầm trọng
+| Khu vực hoặc quốc gia | Tỷ lệ thất nghiệp (tháng 10/2026) |
+| --- | --- |
+| Phần Lan | 10,6% |
+| Tây Ban Nha | 10,3% |
+| Khu vực đồng euro | 6,6% |
+| Trung bình EU | 6,2% |
 
-Bộ Kinh tế và Lao động Phần Lan (TEM) hiện theo dõi tới 56 ngành nghề thiếu hụt nhân lực trải dài từ ICT, dịch vụ y tế, xây dựng cho đến công nghiệp.
+## Nghề nào đang thiếu, nghề nào đang thừa
 
-Hãy tưởng tượng như thế này: Cả thành phố thiếu bác sĩ và y tá tuyến đầu, nhưng có thêm 10.000 nhân viên văn phòng hay bán lẻ thất nghiệp cũng không giải quyết được gì. Đây chính xác là tình huống Phần Lan đang đối mặt.
+Bản gần nhất mình tìm được là [thông cáo kết quả khảo sát Työvoimabarometri tháng 11/2025](https://www.sttinfo.fi/tiedote/71606375/), tính tới nay đã khoảng một năm tuổi. Top đầu danh sách thiếu nhân lực khi đó gồm bác sĩ đa khoa, thợ máy và thợ CNC, bác sĩ chuyên khoa, thợ hàn và nhà tâm lý.
 
----
-
-## 56 Ngành Thiếu Nhân Lực & “Báo Động Đỏ”
-
-Thị trường lao động Phần Lan năm 2025–2026 cho thấy một bức tranh rõ ràng: đất nước này đang đồng thời vật lộn với tỷ lệ thất nghiệp ~10% và tình trạng thiếu hụt nghiêm trọng trong lĩnh vực an ninh mạng, kỹ thuật AI, điện toán đám mây, y tế, năng lượng tái tạo và các ngành xây dựng kỹ thuật.
-
-Tháng 6/2025, Chính phủ Phần Lan ban hành một sắc lệnh đặc biệt, chính thức công nhận 9 nghề thiếu hụt nghiêm trọng nhất, bao gồm: bác sĩ đa khoa và bác sĩ chuyên khoa, chuyên gia thính học và ngôn ngữ trị liệu, y tá điều dưỡng, hộ lý thực hành, nhân viên vệ sinh răng miệng, thợ vận hành gia công kim loại, nhân viên tang lễ và lính cứu hỏa.
-
-### 🏥 Y Tế & Chăm Sóc Sức Khỏe
-
-Đây là mảng thiếu hụt nghiêm trọng nhất và cũng bền vững nhất. Tình trạng thiếu hụt nhân lực y tế diễn ra liên tục, với nhu cầu tuyển dụng chuyên gia y tế quốc tế ngày càng tăng cao.
-
-### 💻 Công Nghệ Thông Tin & Kỹ Thuật Số
-
-Nếu bạn là chuyên gia kỹ thuật IT có tay nghề, thị trường việc làm tại Phần Lan vẫn rất triển vọng. Nhân tài quốc tế vẫn đang trong tình trạng khan hiếm cao, với nhiều công ty sẵn sàng đưa ra các gói đãi ngộ cạnh tranh để thu hút ứng viên hàng đầu. Ước tính đến năm 2030, Phần Lan sẽ cần thêm 130.000 nhân sự IT mới.
-
-### 🔨 Xây Dựng, Năng Lượng Xanh & Kỹ Thuật
-
-Các lĩnh vực như kinh tế sinh học, công nghệ y tế, điện tử, an ninh mạng, sản xuất và năng lượng tái tạo đều đang tích cực tuyển dụng.
-
-## Tại Sao Người Thất Nghiệp Không Lấp Vào Chỗ Trống?
-
-Câu hỏi hợp lý nhất lúc này: *“Sao không đào tạo lại 315.000 người đang thất nghiệp để lấp vào các vị trí thiếu hụt?”*
-
-Câu trả lời nằm ở Labor Mismatch (Lệch pha lao động) – và nó có hai chiều khó tháo gỡ:
-
-### Lệch pha về kỹ năng (Skills Mismatch)
-
-Một người từng làm kế toán hay nhân viên văn phòng không thể trở thành y tá hay kỹ sư AI chỉ sau vài tuần. Đào tạo lại đòi hỏi thời gian tính bằng năm, trong khi bệnh viện và công ty công nghệ cần người ngay lập tức. Các nghề thuộc danh sách thiếu hụt đặc thù thường đòi hỏi giấy phép hành nghề hoặc chứng chỉ chuyên môn, khiến việc chuyển đổi càng không thực tế trong ngắn hạn.
-
-💡 *Bài học thực tế ở đây: đầu tư vào đúng kỹ năng, đúng thời điểm quan trọng hơn bằng cấp tổng quát. Nếu bạn đang tìm hướng đi và chưa biết bắt đầu từ đâu, cuốn [9 Lần Khởi Nghiệp](https://s.shopee.vn/7VD17n3y5G) — những bài học thực chiến từ người đã nhiều lần làm lại từ đầu — có thể là góc nhìn đáng đọc trước khi bạn quyết định bước tiếp.*
-
-### Lệch pha về địa lý (Geographical Mismatch)
-
-Người thất nghiệp ở Helsinki chưa chắc sẵn sàng chuyển lên Oulu hay Tampere để nhận việc. Sự chênh lệch cung–cầu giữa các vùng là rào cản rất thực tế, không chỉ trên giấy tờ.
-
-## Dân Số Già: Không Thể Đảo Ngược
-
-Nếu chỉ chọn một nguyên nhân cốt lõi giải thích tại sao Phần Lan bắt buộc phải mở cửa lao động quốc tế, đó chính là cấu trúc nhân khẩu học.
+Khảo sát này cũng nêu rõ tình trạng thiếu người nói chung đã giảm. Nhiều nghề hiện thừa ứng viên, kể cả một số nghề trong mảng y tế. Nên ngành y cũng không chắc có việc ngay, phải tra đúng nghề, đúng vùng.
 
 ![người già tại viện dưỡng lão](/wp-content/uploads/2026/05/nguoi-gia-1.webp "Ảnh người già tại viện dưỡng lão")
 
-Dân số trong độ tuổi lao động đã suy giảm từ năm 2010. Số người nghỉ hưu mỗi năm vượt xa số người trẻ bước vào thị trường lao động. Tỷ lệ có việc làm trong nhóm 15–64 tuổi được dự báo tăng từ 71,4% năm 2025 lên 72,3% vào năm 2027, với khoảng 18.000 người có việc làm thêm trong năm 2026 và 29.000 người vào năm 2027. Tuy nhiên con số này vẫn không đủ bù đắp khoảng trống do già hóa dân số tạo ra.
+Vì tình hình cung cầu thay đổi theo địa phương, bạn nên tự tra nghề mình quan tâm trên [trang tra cứu Työvoimabarometri](https://tyovoimabarometri.fi/) theo từng vùng.
 
-Thu hút lao động nhập cư không còn là “chính sách tùy chọn” — đây là nhu cầu cơ cấu dài hạn, bắt buộc để duy trì hệ thống phúc lợi xã hội và nền kinh tế không sụp đổ.
+## Vì sao vừa thiếu người vừa thất nghiệp cao
 
-## Cơ Hội Và Rủi Ro Cho Lao Động Nhập Cư
+Phần giải thích dưới đây là suy luận của mình khi ghép số liệu thất nghiệp với danh sách nghề ở trên, không phải kết luận chính thức của cơ quan nào. Nhìn vào năm nghề đứng đầu danh sách thiếu người, điểm chung khá rõ: bác sĩ và nhà tâm lý cần bằng cấp cùng giấy phép hành nghề; thợ máy, thợ CNC và thợ hàn cần tay nghề thực tế; đa số vị trí còn đòi tiếng Phần để làm việc an toàn với bệnh nhân hoặc đồng nghiệp.
 
-Đây là phần quan trọng nhất nếu bạn đang cân nhắc làm việc tại Phần Lan.
+Trong khi đó, người đang tìm việc lại tập trung ở những nghề khác, hoặc đang sống ở vùng khác với nơi doanh nghiệp cần tuyển. So với ở Việt Nam, nơi nhiều người có thể xoay nhanh sang bán hàng hay việc phổ thông khi mất việc, thị trường Phần Lan phân tách bằng cấp và chứng chỉ chặt hơn nhiều. Mình đoán chính độ lệch về kỹ năng, ngôn ngữ và địa lý này khiến chỗ trống khó lấp nhanh dù lượng người tìm việc đang cao.
 
-### ✅ Tin tốt: Dễ chuyển việc hơn trong ngành thiếu hụt
+## Mất việc khi đang giữ giấy phép lao động
 
-Ngày 5/6/2025, Chính phủ Phần Lan ban hành sắc lệnh về các ngành thiếu hụt lao động, cho phép người giữ giấy phép cư trú lao động được chuyển sang làm việc trong các ngành thiếu hụt mà không cần xin giấy phép mới, miễn là giấy phép hiện tại còn hiệu lực.
+Nếu bạn sang Phần Lan bằng giấy phép cư trú diện lao động rồi chẳng may bị cắt hợp đồng, quy định hiện hành từ tháng 6/2025 đặt ra hạn chót khá chặt. Theo [thông cáo về luật giấy phép lao động từ tháng 6/2025](https://www.sttinfo.fi/tiedote/71244667/), bạn có **3 tháng** để tìm công việc mới.
 
-### ⚠️ Tin cần lưu ý: Quy tắc 90 ngày mới
+Thời hạn này tăng lên **6 tháng** nếu bạn là chuyên gia hoặc đã giữ giấy phép cư trú diện lao động ở Phần Lan trên 2 năm. Dù thuộc diện nào, thời gian tìm việc **không dài hơn hạn còn lại của giấy phép**. Về phía công ty, chủ sử dụng lao động phải báo cho Migri trong **14 ngày** khi hợp đồng kết thúc sớm, nên bạn cần nắm chắc các mốc này từ trước khi ký giấy tờ.
 
-Theo luật mới, người giữ giấy phép cư trú lao động nếu mất việc sẽ chỉ có 90 ngày để tìm việc mới. Nếu không tìm được, giấy phép cư trú có thể bị thu hồi bất kể thời hạn ban đầu còn bao lâu. Đồng hồ bắt đầu chạy từ ngày cuối cùng làm việc, không phải ngày giấy phép hết hạn.
-
-Chủ sử dụng lao động cũng bị yêu cầu thông báo cho Migri trong vòng 14 ngày kể từ khi chấm dứt hợp đồng với lao động nước ngoài.
-
-## Cơ Hội Thực Sự Dành Cho Bạn Là Gì?
-
-| Yếu tố | Chi tiết cập nhật 2026 |
-| --- | --- |
-| Tỷ lệ thất nghiệp | ~11,1% (tháng 3/2026) — cao nhất EU |
-| Số người thất nghiệp | 315.000 người |
-| Số ngành thiếu nhân lực | 56 ngành (theo dõi bởi TEM) |
-| 9 nghề ưu tiên khẩn cấp | Bác sĩ, y tá, kỹ thuật kim loại, lính cứu hỏa… |
-| Luật mới | Sắc lệnh 6/2025: chuyển việc tự do trong ngành thiếu nhân lực |
-| Rủi ro mới | Quy tắc 90 ngày tìm việc nếu mất việc |
-| Dự báo IT đến 2030 | Cần thêm 130.000 nhân sự |
-
-Nếu bạn có kỹ năng thuộc ngành thiếu hụt:
-
-- ✅ Cơ hội vẫn rất thực tế và có lộ trình rõ ràng hơn bao giờ hết
-- ✅ Chính phủ đang chủ động đơn giản hóa thủ tục cho đúng đối tượng
-- ✅ Luật mới cho phép chuyển việc linh hoạt hơn trong các ngành ưu tiên
+## Người Việt nên làm gì trước khi sang
 
 ![minh họa](/wp-content/uploads/2026/05/lao-dong-nhap-cu.webp "Ảnh minh họa")
 
-Nếu kỹ năng của bạn chưa thuộc ngành thiếu hụt:
+### Chọn nghề theo dữ liệu từng vùng
 
-- ❌ Cạnh tranh sẽ rất gay gắt với lao động bản địa đang thất nghiệp
-- ❌ Rào cản ngôn ngữ (tiếng Phần Lan) vẫn là thách thức lớn trong y tế, giáo dục và dịch vụ công
-- ❌ Quy tắc 90 ngày mới tạo thêm áp lực nếu bạn chưa có nghề nghiệp ổn định
+Đừng vội tin các tin tuyển dụng nói chung chung rằng Phần Lan thiếu rất nhiều người. Bạn nên tra thẳng nghề mình định theo trên [trang tra cứu Työvoimabarometri](https://tyovoimabarometri.fi/) theo đúng tỉnh thành dự định sống, và kiểm tra trước yêu cầu bằng cấp hay giấy hành nghề nếu có. Nếu còn phân vân giữa đường đi làm và đường đi học, bạn có thể đọc thêm bài [4 con đường định cư](/4-con-duong-dinh-cu/) và bài [điều kiện du học](/dieu-kien-du-hoc-phan-lan/) để đối chiếu trước khi quyết định.
 
-## Kết Luận
+### Học tiếng Phần từ sớm
 
-Tỷ lệ thất nghiệp 11% tại Phần Lan không đồng nghĩa với việc cánh cửa cơ hội đóng lại. Nó chỉ nói rằng: bạn cần đến với đúng kỹ năng, đúng ngành, đúng thời điểm.
+Khi tỷ lệ thất nghiệp đứng ở mức 10,6%, ứng viên không biết tiếng Phần sẽ gặp nhiều bất lợi hơn lúc cạnh tranh với người tại chỗ. Ngay cả với nghề kỹ thuật như thợ hàn hay thợ CNC, có nền tiếng Phần từ trước giúp bạn tiếp cận nhiều nhà tuyển dụng hơn và đỡ bị động nếu lỡ phải xoay việc trong hạn **3 tháng** hoặc **6 tháng**.
 
-Hiểu đúng bức tranh toàn cảnh — bao gồm cả những rủi ro pháp lý mới từ luật 2025 — chính là bước chuẩn bị quan trọng nhất bạn có thể làm ngay hôm nay.
+Ai đang tính chuyện làm lại từ đầu có thể đọc thêm cuốn [9 Lần Khởi Nghiệp](https://s.shopee.vn/7VD17n3y5G) (link tiếp thị).
 
----
-
-*📌 Bạn đang đứng trước ngưỡng cửa một hành trình mới — có thể là chuyển ngành, định cư, hay đơn giản là dám làm lại từ đầu. Cuốn [9 Lần Khởi Nghiệp](https://s.shopee.vn/7VD17n3y5G) kể lại những lần thất bại thực sự và bài học sống còn của người đã nhiều lần đứng ở vị trí đó — đáng đọc trước khi bạn quyết định bước ra khỏi vùng an toàn.*
+*Kiểm tra lần cuối: 26/12/2026.* Thông tin trong bài chỉ mang tính tham khảo; với các câu hỏi về giấy phép cư trú và thời hạn tìm việc bạn hãy liên hệ trực tiếp Cơ quan Di trú Phần Lan (Migri), còn nhu cầu tuyển dụng theo vùng thì tra cứu trên trang Työvoimabarometri.
