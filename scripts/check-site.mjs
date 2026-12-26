@@ -82,7 +82,13 @@ for (const f of html) {
 // 3. Sitemap
 for (const f of readdirSync(DIST).filter((x) => /sitemap.*\.xml$/.test(x)))
   for (const m of doc(join(DIST, f)).matchAll(/<(?:image:)?loc>([^<]+)</g)) if (!toi(m[1].replace(SITE, ''))) loi.push(`${f}: link hỏng ${m[1]}`);
+// sitemap_index.xml phải có đủ mọi trang cho Google đọc (trừ trang 2, 3... của danh sách), và không có trang noindex
+const soDo = [...doc(join(DIST, 'sitemap_index.xml')).matchAll(/<loc>([^<]+)</g)].map((m) => m[1].replace(SITE, ''));
+const choGoogle = html.filter((f) => !/name="robots" content="noindex/.test(doc(f))).map((f) => `/${relative(DIST, f).replace(/index\.html$/, '')}`).filter((p) => !/\/page\/\d+\/$/.test(p));
+for (const p of choGoogle) if (!soDo.includes(p)) loi.push(`sitemap_index.xml: thiếu ${p}`);
+for (const p of soDo) if (!choGoogle.includes(p)) loi.push(`sitemap_index.xml: thừa ${p}`);
+if (new Set(soDo).size !== soDo.length) loi.push('sitemap_index.xml: có link lặp');
 
-console.log(`${cu.length} link cũ, ${html.length} trang, ${soLink} link nội bộ và ảnh.`);
+console.log(`${cu.length} link cũ, ${html.length} trang, ${soLink} link nội bộ và ảnh, ${soDo.length} trang trong sitemap.`);
 if (loi.length) { console.error([...new Set(loi)].join('\n')); process.exit(1); }
 console.log('Không có lỗi.');

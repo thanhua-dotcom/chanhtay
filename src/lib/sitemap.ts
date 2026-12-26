@@ -1,4 +1,7 @@
-import { iso, tuyetDoi } from './site';
+import { getCollection } from 'astro:content';
+import duAn from '../data/du-an.json';
+import { capNhat, link, moiNhat, tatCa } from './bai-viet';
+import { iso, TAGS, tuyetDoi } from './site';
 
 export interface Url { loc: string; lastmod?: Date; anh?: string[] }
 const an = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
@@ -13,8 +16,22 @@ ${ds.map((u) => `\t<url>
 </urlset>
 `);
 
-export const sitemapIndex = (ds: Url[]) =>
-  traLoi(`${DAU}<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${ds.map((u) => `\t<sitemap>\n\t\t<loc>${tuyetDoi(u.loc)}</loc>\n\t\t<lastmod>${iso(u.lastmod!)}</lastmod>\n\t</sitemap>`).join('\n')}
-</sitemapindex>
-`);
+export const urlBai = async (): Promise<Url[]> =>
+  (await tatCa()).map((b) => ({
+    loc: link(b),
+    lastmod: capNhat(b),
+    anh: [...new Set([b.data.cover, ...[...b.rendered!.html.matchAll(/<img [^>]*src="([^"]+)"/g)].map((m) => m[1])])],
+  }));
+
+export const urlTrang = async (): Promise<Url[]> => [
+  { loc: '/', lastmod: moiNhat(await tatCa()) },
+  ...(await getCollection('trang')).map((t) => ({ loc: `/${t.id}/`, lastmod: t.data.updated ?? t.data.date })),
+  { loc: '/du-an/', anh: duAn.map((d) => d.anh) },
+];
+
+export const urlChuDe = async (): Promise<Url[]> => {
+  const ds = await tatCa();
+  return Object.keys(TAGS).map((t) => ({ loc: `/tag/${t}/`, lastmod: moiNhat(ds.filter((b) => b.data.tags.includes(t))) }));
+};
+
+export const urlTacGia = async (): Promise<Url[]> => [{ loc: '/author/admin/', lastmod: moiNhat(await tatCa()) }];
