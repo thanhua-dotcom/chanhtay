@@ -48,11 +48,16 @@ export async function hoanThien(html: string) {
 }
 
 const DAU_MUC_LUC = '<!-- mục lục -->';
+export const TEN_MUC_LUC = 'Trên trang này';
 
-/** Mục lục đặt ở chỗ đánh dấu trong bài; không đánh dấu thì đặt trước tiêu đề đầu tiên. */
+/** Dưới 3 tiêu đề ## thì bài không có mục lục. */
+export const coMucLuc = (muc: Muc[]) => muc.length >= 3;
+export const dsMucLuc = (muc: Muc[]) => `<ol>${muc.map((m) => `<li><a href="#${m.id}">${m.html}</a></li>`).join('')}</ol>`;
+
+/** Hộp mục lục thu gọn cho màn hình hẹp, đặt ở chỗ đánh dấu trong bài; không đánh dấu thì đặt trước tiêu đề đầu tiên. */
 export function chenMucLuc(html: string, muc: Muc[]) {
-  if (muc.length < 3) return html.replace(DAU_MUC_LUC, '');
-  const ds = `<nav class="tc" aria-label="Nội dung bài viết"><p>Nội dung bài viết</p><ol>${muc.map((m) => `<li><a href="#${m.id}">${m.html}</a></li>`).join('')}</ol></nav>`;
+  if (!coMucLuc(muc)) return html.replace(DAU_MUC_LUC, '');
+  const ds = `<details class="tc"><summary>${TEN_MUC_LUC}</summary>${dsMucLuc(muc)}</details>`;
   return html.includes(DAU_MUC_LUC) ? html.replace(DAU_MUC_LUC, () => ds) : html.replace('<h2 ', () => `${ds}<h2 `);
 }
 

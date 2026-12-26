@@ -40,7 +40,7 @@ Mở bài.
 - `video`: chỉ thêm khi bài thật sự có video. Có thì hiện nút "Xem video", không có thì bỏ dòng này.
 - `updated`: thêm khi sửa nội dung bài cũ.
 - `nhap: true`: bài nháp, không xuất bản.
-- `<!-- mục lục -->` đặt ở đâu thì mục lục hiện ở đó. Bài có dưới 3 tiêu đề `##` thì không hiện mục lục.
+- `<!-- mục lục -->` đặt ở đâu thì hộp mục lục trên điện thoại hiện ở đó; máy tính hiện mục lục ở cột trái. Bài có dưới 3 tiêu đề `##` thì không hiện mục lục, chỉ có thanh tiến độ.
 - Ô ghi chú: dùng `>`. Nút: `<p class="nut"><a class="bt" href="...">Chữ</a></p>`.
 - Link Shopee tự được gắn `rel="sponsored nofollow"`.
 
