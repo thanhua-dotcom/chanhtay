@@ -3,6 +3,8 @@ export const TEN = 'Chanh Tây';
 export const GA4 = 'G-7KB38FY5CF';
 export const ANH_CHIA_SE = '/wp-content/uploads/2026/10/anh-bia.webp';
 export const MOI_TRANG = 12;
+/** Chủ đề có bài luôn đứng đầu trang chủ. */
+export const TAG_GHIM = 'tai-lieu';
 
 export const KENH = {
   YouTube: 'https://www.youtube.com/@Chanhtaay',

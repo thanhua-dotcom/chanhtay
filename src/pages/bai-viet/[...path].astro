@@ -1,10 +1,10 @@
 ---
 import Khung from '../../layouts/Khung.astro';
 import DanhSach from '../../components/DanhSach.astro';
-import { chiaTrang, linkTrang, tatCa } from '../../lib/bai-viet';
+import { chiaTrang, choTrangChu, linkTrang } from '../../lib/bai-viet';
 import { schema } from '../../lib/schema';
 // Trang 1 là trang chủ (src/pages/index.astro)
-export const getStaticPaths = async () => chiaTrang(await tatCa()).slice(1).map(({ path, ...props }) => ({ params: { path }, props }));
+export const getStaticPaths = async () => chiaTrang(await choTrangChu()).slice(1).map(({ path, ...props }) => ({ params: { path }, props }));
 const { so, tong, bai } = Astro.props;
 const goc = '/bai-viet/';
 const url = linkTrang(goc, so);
