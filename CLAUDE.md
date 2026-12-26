@@ -8,8 +8,8 @@ Trả lời chủ site bằng tiếng Việt. Repo này công khai: không commi
 - Ảnh giữ địa chỉ `/wp-content/uploads/NĂM/THÁNG/ten-anh.webp`. Ảnh mới cũng đặt theo cách này.
 - Trước khi push: `npm run build && npm test`, cả hai phải qua.
 - Đổi giao diện: cho chủ site xem trước rồi mới đưa lên `main`.
-- Trang chủ `/` đang tạm chuyển (302) sang `/bai-viet/`, và mục Video, Dự án trên menu đang tắt bấm, theo ý chủ site ngày 2026-12-25. Trang `/du-an/` vẫn mở được bằng link.
-- Khi trang chủ bật lại: khung lớn luôn là bài mới nhất, tự động theo `date`.
+- Trang chủ `/` chính là danh sách bài, mới nhất đứng đầu. `/bai-viet/` chuyển 301 về `/`; các trang sau vẫn là `/bai-viet/page/2/`...
+- Menu trên cùng: Tất cả, 5 chủ đề, Về mình. Tự lấy tên chủ đề từ `src/lib/site.ts`. Trang `/du-an/` vẫn mở được bằng link và ở cuối trang.
 
 ## Đăng bài mới
 
@@ -44,4 +44,4 @@ Mở bài.
 - Ô ghi chú: dùng `>`. Nút: `<p class="nut"><a class="bt" href="...">Chữ</a></p>`.
 - Link Shopee tự được gắn `rel="sponsored nofollow"`.
 
-Trang chủ, danh sách, chủ đề, tìm kiếm, feed và sitemap tự cập nhật khi build.
+Trang chủ, chủ đề, tìm kiếm, feed và sitemap tự cập nhật khi build.

@@ -1,22 +1,21 @@
 ---
 import Logo from './Logo.astro';
+import { TAGS } from '../lib/site';
 const { url } = Astro.props;
-// Mục không có link vẫn hiện trên menu nhưng bấm vào trang đứng yên.
-// Bật lại: ['Video', KENH.YouTube], ['Dự án', '/du-an/'] (KENH ở ../lib/site)
-const MENU: [string, string?][] = [['Bài viết', '/bai-viet/'], ['Video'], ['Dự án'], ['Về mình', '/gioi-thieu/']];
+const MENU = [
+  ['Tất cả', '/', '/bai-viet/'],
+  ...Object.entries(TAGS).map(([k, t]) => [t.ngan, `/tag/${k}/`, `/tag/${k}/`]),
+  ['Về mình', '/gioi-thieu/', '/gioi-thieu/'],
+];
+const dangO = (link: string, goc: string) => url === link || url.startsWith(goc);
 ---
 <header class="wr" style="position:relative">
 <div class="hd">
-<a class="lg sf" href="/bai-viet/"><Logo /><span>Chanh Tây</span></a>
-<div class="nv">
-<nav class="nl" id="menu" aria-label="Menu chính">
-{MENU.map(([ten, link]) => link
-  ? <a href={link} aria-current={url.startsWith(link) ? 'page' : undefined}>{ten}</a>
-  : <a role="link" aria-disabled="true">{ten}</a>)}
+<a class="lg sf" href="/"><Logo /><span>Chanh Tây</span></a>
+<nav class="nl" id="menu" aria-label="Chủ đề">
+{MENU.map(([ten, link, goc]) => <a href={link} aria-current={dangO(link, goc) ? 'page' : undefined}>{ten}</a>)}
 </nav>
 <button class="ib" id="nut-tim" type="button" aria-label="Tìm bài viết" aria-expanded="false" aria-controls="hop-tim"><svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" aria-hidden="true" style="width:86%;height:86%"><circle cx="17" cy="17" r="13"/><path d="m27 27 9 9"/></svg></button>
-<button class="ib mb" id="nut-menu" type="button" aria-label="Mở menu" aria-expanded="false" aria-controls="menu"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0e171c" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M2.5 5h19M2.5 12h19M2.5 19h19"/></svg></button>
-</div>
 </div>
 <div class="sb" id="hop-tim" role="search" hidden>
 <label for="q">Tìm trong các bài viết</label>
@@ -28,13 +27,12 @@ const MENU: [string, string?][] = [['Bài viết', '/bai-viet/'], ['Video'], ['D
 <script>
 type Bai = { t: string; u: string; m: string };
 const el = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
-const menu = el('menu'), nutMenu = el('nut-menu'), nutTim = el('nut-tim'), hop = el('hop-tim');
+const nutTim = el('nut-tim'), hop = el('hop-tim');
 const q = el<HTMLInputElement>('q'), kq = el('kq'), tt = el('tt');
 const tron = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/gi, 'd').toLowerCase();
 let ds: Promise<Bai[]> | undefined;
 const taiDs = () => (ds ??= fetch('/tim-kiem.json').then((r) => { if (!r.ok) throw new Error(String(r.status)); return r.json(); }).catch((e) => { ds = undefined; throw e; }));
 
-function moMenu(mo: boolean) { menu.classList.toggle('op', mo); nutMenu.setAttribute('aria-expanded', String(mo)); }
 function moTim(mo: boolean) {
   hop.hidden = !mo;
   nutTim.setAttribute('aria-expanded', String(mo));
@@ -51,14 +49,14 @@ async function tim() {
   kq.replaceChildren(...khop.slice(0, 6).map((b) => Object.assign(document.createElement('a'), { href: b.u, textContent: b.t })));
   tt.textContent = khop.length ? `Tìm thấy ${khop.length} bài` : 'Chưa có bài nào khớp';
 }
-nutMenu.addEventListener('click', () => { moMenu(!menu.classList.contains('op')); moTim(false); });
-nutTim.addEventListener('click', () => { moMenu(false); moTim(hop.hidden); });
+nutTim.addEventListener('click', () => moTim(hop.hidden));
 q.addEventListener('input', tim);
 document.addEventListener('keydown', (e) => {
-  if (e.key !== 'Escape') return;
-  if (!hop.hidden) { moTim(false); nutTim.focus(); }
-  else if (menu.classList.contains('op')) { moMenu(false); nutMenu.focus(); }
+  if (e.key === 'Escape' && !hop.hidden) { moTim(false); nutTim.focus(); }
 });
+// Điện thoại: hàng chủ đề vuốt ngang, đưa mục đang xem vào giữa
+const menu = el('menu'), dang = menu.querySelector<HTMLElement>('[aria-current]');
+if (dang) menu.scrollLeft = dang.offsetLeft - (menu.clientWidth - dang.offsetWidth) / 2;
 const san = new URLSearchParams(location.search).get('s');
 if (san) { moTim(true); q.value = san; tim(); }
 </script>

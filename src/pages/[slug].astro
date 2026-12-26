@@ -40,7 +40,7 @@ const sd = schema(
 {bai?.data.video && <p class="av"><NutVideo link={bai.data.video} /></p>}
 <div class="ab" set:html={bai ? chenMucLuc(html, mucLuc) : html} />
 </div></article>
-{tiep.length > 0 && <section class="wr"><div class="sh" style="border-top:1px solid #c1c5cc"><h2 class="sf">Đọc tiếp</h2><a class="ln" href="/bai-viet/">Xem tất cả <MuiTen /></a></div>
+{tiep.length > 0 && <section class="wr"><div class="sh" style="border-top:1px solid #c1c5cc"><h2 class="sf">Đọc tiếp</h2><a class="ln" href="/">Xem tất cả <MuiTen /></a></div>
 <div class="cs">{tiep.map((b) => <The bai={b} />)}</div>
 </section>}
 </Khung>

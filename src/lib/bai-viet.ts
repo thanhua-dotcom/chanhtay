@@ -21,7 +21,8 @@ export function chiaTrang(ds: BaiViet[]) {
     bai: ds.slice(i * MOI_TRANG, (i + 1) * MOI_TRANG),
   }));
 }
-export const linkTrang = (goc: string, so: number) => (so > 1 ? `${goc}page/${so}/` : goc);
+/** Trang 1 của danh sách mọi bài chính là trang chủ. */
+export const linkTrang = (goc: string, so: number) => (so > 1 ? `${goc}page/${so}/` : goc === '/bai-viet/' ? '/' : goc);
 
 /** Bài đọc tiếp: cùng chủ đề trước, thiếu thì lấy bài mới nhất. */
 export function docTiep(bai: BaiViet, ds: BaiViet[]) {
