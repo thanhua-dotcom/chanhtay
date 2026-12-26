@@ -9,7 +9,7 @@ cover: /wp-content/uploads/2026/05/Doi-bang-lai-xe.webp
 guid: https://chanhtay.top/?p=33
 ---
 
-Bằng lái xe Việt Nam còn hạn dùng được ở Phần Lan trong **2 năm** kể từ ngày bạn có địa chỉ cư trú lâu dài, vì Việt Nam nằm trong danh sách Contracting States trên [trang hướng dẫn đổi bằng lái nước ngoài của Traficom](https://www.traficom.fi/en/drivers-and-vehicles/driving-licenses/exchanging-foreign-driving-license-finnish-driving-license). Lưu ý ngay từ đầu: bạn **không đổi được bằng** nếu lấy quyền lái lần đầu ở nước ngoài sau khi đã có địa chỉ lâu dài tại Phần Lan, còn trường hợp gia hạn bằng cũ thì vẫn đổi được. Phí nộp hồ sơ đổi bằng tại Ajovarma là **45 EUR**, chưa tính tiền khám sức khỏe hay phí thi nếu phải thi lại.
+Bằng lái xe Việt Nam còn hạn dùng được ở Phần Lan trong **2 năm** kể từ ngày bạn có địa chỉ cư trú lâu dài, vì Việt Nam nằm trong danh sách Contracting States trên [trang hướng dẫn đổi bằng lái nước ngoài của Traficom](https://www.traficom.fi/en/drivers-and-vehicles/driving-licenses/exchanging-foreign-driving-licence-finnish-driving-licence). Lưu ý ngay từ đầu: bạn **không đổi được bằng** nếu lấy quyền lái lần đầu ở nước ngoài sau khi đã có địa chỉ lâu dài tại Phần Lan, còn trường hợp gia hạn bằng cũ thì vẫn đổi được. Phí nộp hồ sơ đổi bằng tại Ajovarma là **45 EUR**, chưa tính tiền khám sức khỏe hay phí thi nếu phải thi lại.
 
 <!-- mục lục -->
 
@@ -41,7 +41,7 @@ Khi tiếp nhận hồ sơ, Ajovarma sẽ giữ lại bằng lái gốc Việt N
 
 Trước tiên, bạn đi khám sức khỏe để lấy giấy *lääkärintodistus*. Khi đặt lịch với phòng khám, bạn dùng câu tiếng Phần: *tarvitsen lääkärintodistuksen ajokorttia varten*. Nếu ở Tampere, bạn có thể tham khảo phòng khám Lääkärikeskus Medical với mức giá từ **48 EUR** (giá có thể thay đổi theo thời điểm).
 
-Có giấy khám sức khỏe rồi, bạn đặt hẹn nộp hồ sơ trên [trang đặt lịch trực tuyến của Ajovarma](https://ajanvaraus.ajovarma.fi/reservation) hoặc gọi số 075 323 9999. Chọn ngày nào chắc chắn đi được vì **hủy lịch trễ sẽ bị mất 50% phí**.
+Có giấy khám sức khỏe rồi, bạn đặt hẹn nộp hồ sơ trên [trang đặt lịch trực tuyến của Ajovarma](https://varaus.ajovarma.fi/) hoặc gọi số 075 323 9999. Chọn ngày nào chắc chắn đi được vì **hủy lịch trễ sẽ bị mất 50% phí**.
 
 ![Nộp hồ sơ đổi bằng](/wp-content/uploads/2026/05/nop-ho-so.webp "Nộp hồ sơ đổi bằng")
 
@@ -70,4 +70,4 @@ Nhiều bạn tìm ngày bắt đầu cư trú lâu dài trên thẻ Kela nhưng
 
 Một lỗi nữa là đợi sát mốc **2 năm** mới đi làm trong khi thời gian xử lý kéo dài **3 tới 4 tháng**, hoặc đi khám sức khỏe quá sớm khiến giấy khám quá hạn **6 tháng** trước lúc nộp. Ngoài ra, đừng mang bằng tạm đi lái xe sang nước khác vì bằng tạm chỉ có giá trị trong lãnh thổ Phần Lan.
 
-*Kiểm tra lần cuối: 26/12/2026.* Thông tin trong bài chỉ mang tính tham khảo; trước khi làm thủ tục, bạn nên đối chiếu quy định mới nhất trên [trang thông tin của Traficom](https://www.traficom.fi/en/drivers-and-vehicles/driving-licenses/exchanging-foreign-driving-license-finnish-driving-license) hoặc hỏi trực tiếp Ajovarma.
+*Kiểm tra lần cuối: 26/12/2026.* Thông tin trong bài chỉ mang tính tham khảo; trước khi làm thủ tục, bạn nên đối chiếu quy định mới nhất trên [trang thông tin của Traficom](https://www.traficom.fi/en/drivers-and-vehicles/driving-licenses/exchanging-foreign-driving-licence-finnish-driving-licence) hoặc hỏi trực tiếp Ajovarma.

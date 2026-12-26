@@ -34,7 +34,7 @@ Mùa thu ở vùng hồ Saimaa gắn với mùa lá đổi màu gọi là ruska,
 
 Trong vùng có hai vườn quốc gia đáng chú ý cho lịch trình mùa thu. [Trang Vườn quốc gia Linnansaari trên Luontoon.fi](https://www.luontoon.fi/en/destinations/linnansaari-national-park) cho biết nơi này tiếp cận bằng đường thủy và các tuyến đường mòn nằm trên đảo chính, còn [trang Vườn quốc gia Kolovesi trên Luontoon.fi](https://www.luontoon.fi/en/destinations/kolovesi-national-park) hợp chèo thuyền với cảnh vách đá và tranh đá cổ. Vì dịch vụ vùng hồ thay đổi khi qua mùa hè, bạn nhớ kiểm tra trước các chuyến tàu và hoạt động còn mở trên [trang du lịch Visit Saimaa](https://www.visitsaimaa.fi/en/).
 
-Saimaa cũng là nơi sinh sống của loài hải cẩu vòng Saimaa chỉ có ở hồ này, với số lượng khoảng 545 con theo [trang về hải cẩu vòng Saimaa của Metsähallitus](https://www.metsa.fi/en/nature-and-heritage/species/saimaa-ringed-seal/). Dù vậy, gặp được hải cẩu ngoài tự nhiên là chuyện may mắn, không có gì bảo đảm. Saimaa không hợp với bạn chỉ có quỹ thời gian ngắn từ Helsinki hoặc ngại phải tự canh lịch tàu thuyền theo thời tiết.
+Saimaa cũng là nơi sinh sống của loài hải cẩu vòng Saimaa chỉ có ở hồ này, với số lượng khoảng 545 con theo [trang về hải cẩu vòng Saimaa của Metsähallitus](https://www.metsa.fi/en/protection-and-management/species/saimaa-ringed-seal/). Dù vậy, gặp được hải cẩu ngoài tự nhiên là chuyện may mắn, không có gì bảo đảm. Saimaa không hợp với bạn chỉ có quỹ thời gian ngắn từ Helsinki hoặc ngại phải tự canh lịch tàu thuyền theo thời tiết.
 
 ## Mùa đông lên Rovaniemi xem tuyết và cực quang
 

@@ -1,10 +1,10 @@
 ---
-import { KENH } from '../lib/site';
+import { KENH, linkNgoai } from '../lib/site';
 // Mục Dự án tạm tắt theo ý chủ site. Bật lại: thay role và aria-disabled bằng href="/du-an/"
 ---
 <footer class="ft"><div class="wr">
 <div class="fa"><p class="sf" style="margin:0 0 8px;font-size:32px;line-height:1.2">Chanh Tây</p><p style="margin:0;max-width:26em;text-wrap:balance;font-size:18px;line-height:1.5;color:#d5e1e0">Chia sẻ hành trình. Viết về những điều thật. Và những dự án nhỏ.</p></div>
 <nav class="fl" aria-label="Trang"><a href="/">Bài viết</a><a role="link" aria-disabled="true">Dự án</a><a href="/gioi-thieu/">Về mình</a><a href="/contact/">Liên hệ</a></nav>
-<nav class="fl" aria-label="Mạng xã hội">{Object.entries(KENH).map(([ten, link]) => <a href={link}>{ten}</a>)}</nav>
+<nav class="fl" aria-label="Mạng xã hội">{Object.entries(KENH).map(([ten, link]) => <a {...linkNgoai(link)}>{ten}</a>)}</nav>
 <div class="fb"><span>© {new Date().getFullYear()} Chanh Tây</span><a href="/terms/">Điều khoản</a><a href="/privacy/">Bảo mật</a></div>
 </div></footer>

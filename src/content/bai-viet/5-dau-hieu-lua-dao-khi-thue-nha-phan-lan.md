@@ -55,7 +55,7 @@ Ngoài mức trần **3 tháng tiền thuê**, [Luật thuê nhà trên Finlex](
 
 ## Lỡ chuyển tiền rồi thì làm gì theo thứ tự
 
-1. **Gọi ngân hàng ngay.** Lộ mã ngân hàng thì xin khóa truy cập. Đã chuyển khoản thì hỏi khả năng chặn hoặc yêu cầu thu hồi giao dịch, theo quy trình nêu tại [trang hướng dẫn xử lý lừa đảo của ngân hàng Nordea](https://www.nordea.fi/henkiloasiakkaat/tuki/jouduitko-huijatuksi.html).
+1. **Gọi ngân hàng ngay.** Lộ mã ngân hàng thì xin khóa truy cập. Đã chuyển khoản thì hỏi khả năng chặn hoặc yêu cầu thu hồi giao dịch, theo quy trình nêu tại [trang hướng dẫn xử lý lừa đảo của ngân hàng Nordea](https://www.nordea.fi/henkiloasiakkaat/sinun-elamasi/turvallisuus/jouduitko-huijatuksi.html).
 2. **Lưu giữ toàn bộ bằng chứng.** Giữ lại tất cả tin nhắn, hợp đồng, biên lai chuyển tiền và chụp ảnh màn hình bài đăng cho thuê trước khi kẻ gian xóa tài khoản hoặc gỡ tin.
 3. **Trình báo cảnh sát.** Bạn nộp đơn trực tuyến bằng mã ngân hàng tại [cổng trình báo tội phạm của Cảnh sát Phần Lan](https://poliisi.fi/en/report-a-crime), lưu ý hệ thống trực tuyến nghỉ từ **22h45 đến 6h**. Nếu cần hỏi hướng dẫn trong trường hợp không khẩn cấp, bạn gọi đường dây **0295 419 800**, hoạt động ngày thường từ **8h đến 16h15**.
 4. **Báo cho nền tảng đăng tin.** Gửi báo cáo tới trang web hoặc nơi tin rao xuất hiện để họ gỡ quảng cáo giả, tránh thêm người khác bị lừa.

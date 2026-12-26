@@ -42,7 +42,10 @@ Mở bài.
 - `nhap: true`: bài nháp, không xuất bản.
 - `<!-- mục lục -->` đặt ở đâu thì hộp mục lục trên điện thoại hiện ở đó; máy tính hiện mục lục ở cột trái. Bài có dưới 3 tiêu đề `##` thì không hiện mục lục, chỉ có thanh tiến độ.
 - Ô ghi chú: dùng `>`. Nút: `<p class="nut"><a class="bt" href="...">Chữ</a></p>`.
-- Link Shopee tự được gắn `rel="sponsored nofollow"`.
-- Link trimto.net tự mở tab mới, dofollow, gắn `?utm_source=chanhtay&utm_medium=referral`. Trong bài chỉ cần viết link thường.
+- Trong bài chỉ cần viết link thường, khi build link tự được xử lý (`linkNgoai` trong `src/lib/site.ts`):
+  - Link trong site mở cùng tab, không gắn mã. Viết dạng `/duong-link-bai/`, có dấu `/` ở cuối.
+  - Link ngoài mở tab mới, có mũi tên ↗, `rel="noopener"`, vẫn dofollow.
+  - Link Shopee thêm `rel="sponsored nofollow"`. Trong bài ghi "(link tiếp thị)" cạnh link.
+  - Link trimto.net thêm `?utm_source=chanhtay&utm_medium=referral`.
 
 Trang chủ, chủ đề, tìm kiếm, feed và sitemap tự cập nhật khi build.
