@@ -24,7 +24,7 @@ Vượt hơn 20 km/h, tài xế thường bị xử *päiväsakko*, tức phạt
 
 Chuyện này có từ phán quyết năm 2002 của Tòa án Tối cao. Trong [án lệ KKO 2002:101 trên Finlex](https://www.finlex.fi/fi/oikeuskaytanto/korkein-oikeus/ennakkopaatokset/2002/101), tòa coi chuyện mở radio, băng hoặc đĩa CD trên taxi khi có khách là biểu diễn công cộng.
 
-Vì tính là biểu diễn công cộng, tài xế muốn bật nhạc cho khách nghe phải mua giấy phép. Theo [bài viết năm 2026 của tạp chí Taloustaito](https://www.taloustaito.fi/Rahat/2026/mita-maksaa-musiikin-soittaminen-taksissa/), phí giấy phép nhạc cho một xe taxi là **7,86 euro/tháng**. Nhiều người nghĩ tài xế chỉ cần mở tài khoản Spotify cá nhân là ổn, nhưng điều khoản của Spotify cấm dùng gói cá nhân ở nơi công cộng. Nên lên taxi thấy im phăng phắc thì chưa chắc tài xế khó tính.
+Vì tính là biểu diễn công cộng, tài xế muốn bật nhạc cho khách nghe phải mua giấy phép. Theo [bài viết năm 2026 của tạp chí Taloustaito](https://www.taloustaito.fi/Rahat/mita-maksaa-musiikin-soittaminen-taksissa/), phí giấy phép nhạc cho một xe taxi là **7,86 euro/tháng**. Nhiều người nghĩ tài xế chỉ cần mở tài khoản Spotify cá nhân là ổn, nhưng điều khoản của Spotify cấm dùng gói cá nhân ở nơi công cộng. Nên lên taxi thấy im phăng phắc thì chưa chắc tài xế khó tính.
 
 ## Quyền đi rừng không cần xin phép chủ đất
 
@@ -42,6 +42,6 @@ Chuyện "Chủ nhật Alko đóng cửa hết" giờ đã cũ. Từ tháng 7/20
 
 Mục này nằm đây vì nhiều người Việt tưởng nó là luật. Thật ra vào sauna công cộng cởi đồ hay mặc đồ là phép tắc của từng nơi.
 
-Mỗi phòng sauna đặt nội quy riêng. Chẳng hạn, [phòng sauna Kotiharju ở Helsinki](https://www.kotiharjunsauna.fi/en/) không cho mặc đồ bơi bên trong nhưng cho quấn khăn. Ngược lại, sauna chung như [Kuusijärvi trên trang thành phố Vantaa](https://www.vantaa.fi/en/node/6722) lại bắt buộc mặc đồ bơi. Trước khi đi, bạn chỉ cần đọc nội quy của nơi định ghé, hoặc xem trước [10 sauna công cộng ở Phần Lan](/top-10-sauna-o-phan-lan/) để chọn chỗ hợp với mình.
+Mỗi phòng sauna đặt nội quy riêng. Chẳng hạn, [phòng sauna Kotiharju ở Helsinki](https://www.kotiharjunsauna.fi/en/) không cho mặc đồ bơi bên trong nhưng cho quấn khăn. Ngược lại, sauna chung như [Kuusijärvi trên trang thành phố Vantaa](https://www.vantaa.fi/en/services/unit/kuusijarvi-saunas) lại bắt buộc mặc đồ bơi. Trước khi đi, bạn chỉ cần đọc nội quy của nơi định ghé, hoặc xem trước [10 sauna công cộng ở Phần Lan](/top-10-sauna-o-phan-lan/) để chọn chỗ hợp với mình.
 
 *Kiểm tra lần cuối: 26/12/2026.* Thông tin trong bài chỉ mang tính tham khảo; để xác nhận quy định chính thức, bạn nên tra trực tiếp trên hệ thống luật Finlex, hỏi cảnh sát Phần Lan, cơ quan môi trường hoặc xem nội quy của từng cửa hàng Alko và phòng sauna.

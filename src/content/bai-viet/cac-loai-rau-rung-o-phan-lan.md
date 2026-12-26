@@ -69,7 +69,7 @@ Lá non bồ công anh có vị hơi đắng nhẹ, ăn sống trong salad khá 
 
 ### Cỏ thi (siankärsämö)
 
-Cỏ thi (*Achillea millefolium*) ưa nắng, thường mọc trên đồng cỏ và bãi đất trống. Lá cây màu xanh xám, xẻ lông chim rất mịn giống lá dương xỉ dẹt, khi nở hoa sẽ tạo thành cụm hoa trắng hoặc hồng nhạt. Theo [thông tin về cây cỏ thi trên trang Arktiset Aromit](https://www.arktisetaromit.fi/fi/yrtit/luonnonyrtit/siankarsamo/), thời điểm thích hợp để hái lá là trước hạ chí.
+Cỏ thi (*Achillea millefolium*) ưa nắng, thường mọc trên đồng cỏ và bãi đất trống. Lá cây màu xanh xám, xẻ lông chim rất mịn giống lá dương xỉ dẹt, khi nở hoa sẽ tạo thành cụm hoa trắng hoặc hồng nhạt. Theo [thông tin về cây cỏ thi trên trang Arktiset Aromit](https://www.arktisetaromit.fi/luonnontuotteet/yrtit/luonnonyrtit/siankarsamo/), thời điểm thích hợp để hái lá là trước hạ chí.
 
 ![rau cỏ thi](/wp-content/uploads/2026/05/rau-co-thi.webp "Ảnh rau cỏ thi")
 

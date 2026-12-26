@@ -45,7 +45,7 @@ Tìm nhà online ở Phần Lan khá tiện nhưng **tuyệt đối không chuy�
 
 ## Đi chợ
 
-14. Muốn xem giá thực phẩm, lên danh sách đi chợ hoặc đặt đồ siêu thị giao tận nơi, bạn dùng [trang đi chợ Foodie](https://www.foodie.fi/). Cách này khá tiện vào những hôm trời xấu hoặc khi cần mua nhiều đồ nặng.
+14. Muốn xem giá thực phẩm, lên danh sách đi chợ hoặc đặt đồ siêu thị giao tận nơi, bạn dùng [trang đi chợ S-kaupat](https://www.s-kaupat.fi/). Cách này khá tiện vào những hôm trời xấu hoặc khi cần mua nhiều đồ nặng.
 15. Muốn theo dõi khuyến mãi tuần, tìm gợi ý món ăn hoặc đặt hàng siêu thị online, bạn vào [trang đi chợ K-Ruoka](https://www.k-ruoka.fi/). Bạn có thể xem trước mức giá để chủ động hơn trước khi ra cửa hàng.
 
 ## Học tiếng

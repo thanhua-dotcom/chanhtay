@@ -53,4 +53,4 @@ Bạn có quyền yêu cầu chúng tôi cung cấp, chỉnh sửa hoặc xóa d
 Nếu có bất kỳ thắc mắc nào về Chính sách bảo mật này, vui lòng liên hệ với chúng tôi qua:
 
 - Email: **hvthanh.fin@gmail.com**
-- Fanpage: [https://www.facebook.com/ChanhTay.top/](https://www.facebook.com/ChanhTay.top/)
+- Fanpage: [https://www.facebook.com/chanhtay.top](https://www.facebook.com/chanhtay.top)

@@ -66,7 +66,7 @@ Sauna trên đảo Lonna **chỉ mở vào mùa hè**, hiện tại đang nghỉ
 
 ### 7. Kuusijärvi (Vantaa)
 
-Kuusijärvi ở Kuusijärventie 3 có sauna khói truyền thống đốt mỗi ngày trong năm, gồm hai phòng sauna khói mới mở năm 2025 thuộc công trình thắng giải kiến trúc Finlandia. Khu sauna khói dùng chung nam nữ và **bắt buộc mặc đồ bơi**, còn sauna điện chia phòng nam nữ riêng. Giá theo [danh bạ Saunalista](https://saunalista.fi/en/) là **18 EUR** cho suất 2 giờ, cộng thêm **1 EUR** vòng tay dùng một lần. Điểm cần nhớ là vé chỉ mua trực tiếp tại quầy, **không đặt trước được**; bạn xem thêm thông tin tại [trang thông tin Kuusijärvi của thành phố Vantaa](https://www.vantaa.fi/en/node/6722).
+Kuusijärvi ở Kuusijärventie 3 có sauna khói truyền thống đốt mỗi ngày trong năm, gồm hai phòng sauna khói mới mở năm 2025 thuộc công trình thắng giải kiến trúc Finlandia. Khu sauna khói dùng chung nam nữ và **bắt buộc mặc đồ bơi**, còn sauna điện chia phòng nam nữ riêng. Giá theo [danh bạ Saunalista](https://saunalista.fi/en/) là **18 EUR** cho suất 2 giờ, cộng thêm **1 EUR** vòng tay dùng một lần. Điểm cần nhớ là vé chỉ mua trực tiếp tại quầy, **không đặt trước được**; bạn xem thêm thông tin tại [trang thông tin Kuusijärvi của thành phố Vantaa](https://www.vantaa.fi/en/services/unit/kuusijarvi-saunas).
 
 ### 8. Uunisaari (Helsinki)
 

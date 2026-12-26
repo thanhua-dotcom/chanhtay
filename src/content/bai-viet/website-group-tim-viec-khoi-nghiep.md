@@ -36,7 +36,7 @@ Hệ thống hỗ trợ khởi nghiệp ở Phần Lan tách rõ giữa nơi đ�
 
 - Khi cần xem các chương trình hỗ trợ đổi mới cấp quốc gia, bạn tra tại [trang chủ Business Finland](https://www.businessfinland.fi/en).
 - Nếu là người ngoài EU muốn mở startup, bạn nộp hồ sơ đánh giá ý tưởng qua [cổng nộp đơn Startup in Finland](https://www.startupinfinland.com/applying) trước khi xin giấy phép cư trú.
-- Sau khi có đánh giá của Business Finland, bạn làm thủ tục tại [trang giấy phép khởi nghiệp của Migri](https://migri.fi/en/start-up-entrepreneur). Bạn cần nộp đơn trong **4 tháng** kể từ ngày có đánh giá, giấy phép cấp tối đa 2 năm, phí online **650 EUR**, và thu nhập ròng năm 2026 tối thiểu **1.210/1.090/1.030 EUR/tháng** tùy nơi ở.
+- Sau khi có đánh giá của Business Finland, bạn làm thủ tục tại [trang giấy phép khởi nghiệp của Migri](https://migri.fi/en/residence-permit-for-a-startup-entrepreneur). Bạn cần nộp đơn trong **4 tháng** kể từ ngày có đánh giá, giấy phép cấp tối đa 2 năm, phí online **650 EUR**, và thu nhập ròng năm 2026 tối thiểu **1.210/1.090/1.030 EUR/tháng** tùy nơi ở.
 - Nếu đã cư trú hợp pháp và chuẩn bị mở kinh doanh, bạn xem điều kiện nhận trợ cấp Starttiraha tại [trang hướng dẫn Starttiraha của thành phố Helsinki](https://www.hel.fi/fi/yritykset-ja-tyo/nama-5-asiaa-sinun-tulee-tietaa-starttirahasta), mức hỗ trợ năm 2025 là **37,21 EUR/ngày** trong tối đa 12 tháng. **Bắt buộc nộp đơn trước khi bắt đầu kinh doanh**.
 - Khi cần vay vốn hoặc bảo lãnh vay ngân hàng lúc mới mở công ty, bạn xem [trang tài chính doanh nghiệp Finnvera](https://www.finnvera.fi/eng).
 
@@ -48,7 +48,7 @@ Thành phố lớn thường có dịch vụ tư vấn khởi nghiệp miễn ph
 
 - Ở Helsinki, bạn đặt lịch tư vấn miễn phí qua [cổng khởi nghiệp của thành phố Helsinki](https://www.hel.fi/en/business-and-work/start-a-business).
 - Ở Tampere, bạn vào [Business Tampere](https://www.businesstampere.com/) khi cần tư vấn phát triển doanh nghiệp, xem [Startup Tampere](https://startuptampere.fi/) để kết nối cộng đồng khởi nghiệp, hoặc tới [International House Tampere](https://internationalhouse.tampere.fi/) tại Rautatienkatu 10 khi cần hỗ trợ giấy tờ cho người nước ngoài.
-- Nếu làm việc lẻ và muốn xuất hóa đơn mà chưa mở công ty, bạn dùng [dịch vụ xuất hóa đơn Ukko](https://www.ukko.fi/). Tuy nhiên, **người dùng dịch vụ này không xin được giấy phép cư trú diện doanh nhân**, như quy định tại [trang giấy phép doanh nhân của Migri](https://migri.fi/en/entrepreneur).
+- Nếu làm việc lẻ và muốn xuất hóa đơn mà chưa mở công ty, bạn dùng [dịch vụ xuất hóa đơn Ukko](https://www.ukko.fi/). Tuy nhiên, **người dùng dịch vụ này không xin được giấy phép cư trú diện doanh nhân**, như quy định tại [trang giấy phép doanh nhân của Migri](https://migri.fi/en/residence-permit-for-an-entrepreneur).
 
 ## Trang cũ đã đổi địa chỉ hoặc không còn
 

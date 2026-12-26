@@ -8,7 +8,7 @@ tags: [tai-lieu]
 cover: /wp-content/uploads/2026/05/Hygiene-Passport.webp
 ---
 
-Người xử lý thực phẩm dễ hỏng không bao gói phải có hygiene passport khi đã làm đủ **3 tháng**, còn alcohol passport (*anniskelupassi*) chỉ bắt buộc theo luật với người phụ trách ca tại quán có bán rượu. Hygiene passport thi trực tiếp tại phòng thi có giám khảo do Cục Thực phẩm Phần Lan (Ruokavirasto) cấp phép với lệ phí tùy từng giám khảo, trong khi alcohol passport thi ở các trường dạy nghề nhà hàng với mức phí tham khảo như **60 EUR** thi trực tiếp tại TAI Turku hoặc **110 EUR** thi online có giám thị ở Taitotalo.
+Người xử lý thực phẩm dễ hỏng không bao gói phải có hygiene passport khi đã làm đủ **3 tháng**, còn alcohol passport (*anniskelupassi*) chỉ bắt buộc theo luật với người phụ trách ca tại quán có bán rượu. Hygiene passport thi trực tiếp tại phòng thi có giám khảo do Cục Thực phẩm Phần Lan (Ruokavirasto) cấp phép với lệ phí tùy từng giám khảo, trong khi alcohol passport thi ở các trường dạy nghề nhà hàng với mức phí tham khảo như **60 EUR** tại TAI Turku.
 
 <!-- mục lục -->
 
@@ -28,7 +28,7 @@ Nhiều người mới sang hay nghĩ cứ vào quán bar hay nhà hàng có bá
 
 Nhân viên phục vụ bình thường không bị luật bắt buộc phải có *anniskelupassi*. Dù vậy, có sẵn thẻ vẫn giúp bạn dễ được chủ giao ca hơn, nhất là khi quán cần người đứng ca thay lúc vắng quản lý. Nếu bạn không chỉ đi làm thuê mà đang tính chuyện tự đứng ra làm chủ, bạn có thể đọc thêm bài [mở nhà hàng ở Phần Lan](/kinh-doanh-nha-hang-phan-lan/) để nắm đủ các giấy phép liên quan.
 
-Bài thi *anniskelupassi* do các trường dạy nghề nhà hàng tổ chức, mức phí và hình thức thi tùy từng trường. Chẳng hạn, [trang đăng ký thi của trường nghề TAI tại Turku](https://tai.fi/koulutukset/anniskelupassi-alkoholilain-tuntemista-osoittava-koe/) niêm yết mức phí **60 EUR** cho kỳ thi thường, còn nếu bạn cần thi riêng có phiên dịch thì phí là **230 EUR** và tiền thuê phiên dịch bạn tự trả. Nếu muốn thi từ xa, bạn có thể tham khảo [kỳ thi online có giám thị của Taitotalo](https://www.taitotalo.fi/koulutukset/liiketoiminta/13464-6815-6859-anniskelupassi-verkossa) với mức phí **110 EUR**.
+Bài thi *anniskelupassi* do các trường dạy nghề nhà hàng tổ chức, mức phí và hình thức thi tùy từng trường. Chẳng hạn, [trang đăng ký thi của trường nghề TAI tại Turku](https://tai.fi/koulutukset/anniskelupassi-alkoholilain-tuntemista-osoittava-koe/) niêm yết mức phí **60 EUR** cho kỳ thi thường, còn nếu bạn cần thi riêng có phiên dịch thì phí là **230 EUR** và tiền thuê phiên dịch bạn tự trả.
 
 ## So sánh hygiene passport và alcohol passport
 
@@ -37,8 +37,8 @@ Bài thi *anniskelupassi* do các trường dạy nghề nhà hàng tổ chức,
 | Tên tiếng Phần | Hygieniaosaamistodistus | Anniskelupassi |
 | Luật bắt buộc với ai | Người xử lý thực phẩm dễ hỏng không bao gói sau 3 tháng làm việc | Người phụ trách ca (*vastaava hoitaja*) đủ 18 tuổi tại quán bán rượu |
 | Nơi tổ chức thi | Phòng thi có giám khảo do Ruokavirasto cấp phép | Trường dạy nghề nhà hàng hoặc đơn vị đào tạo |
-| Hình thức thi online | Không được thi online | Có nơi tổ chức online có giám thị (ví dụ Taitotalo) |
-| Chi phí tham khảo | Từng giám khảo tự đặt, cần hỏi trước | Ví dụ TAI Turku 60 EUR, Taitotalo online 110 EUR |
+| Hình thức thi online | Không được thi online | Tùy trường, bạn cần hỏi trước |
+| Chi phí tham khảo | Từng giám khảo tự đặt, cần hỏi trước | Ví dụ TAI Turku 60 EUR |
 | Hỗ trợ ngôn ngữ | Đề tiếng Phần, Thụy Điển, Anh; hỏi trước nếu cần phiên dịch hoặc từ điển | Có thể đặt thi riêng có phiên dịch (ví dụ TAI Turku 230 EUR, tự trả tiền phiên dịch) |
 
 ## Những chỗ dễ vấp khi đăng ký và đi thi

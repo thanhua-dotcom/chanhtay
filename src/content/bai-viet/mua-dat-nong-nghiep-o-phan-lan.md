@@ -29,7 +29,7 @@ Bạn được phép nộp đơn trước khi mua hoặc muộn nhất **2 thán
 
 Đất nông nghiệp ở Phần Lan được rao bán công khai trên hai trang bất động sản lớn là etuovi.com và oikotie.fi, nơi bạn có thể lọc theo diện tích, khu vực và loại đất. Thỉnh thoảng đất nông nghiệp cũng xuất hiện trên sàn đấu giá huutokaupat.com khi tài sản bị mang ra phát mãi; nếu định theo dõi kênh này, bạn nên đọc thêm bài [mua nhà phát mãi ở Phần Lan](/nha-phat-mai-phan-lan/) để nắm trước cách vận hành và rủi ro của đấu giá.
 
-Về mặt bằng giá, theo [bài thống kê thị trường đất năm 2025 của tạp chí Taloustaito](https://www.taloustaito.fi/Rahat/2026/metsa-kavi-kaupaksi-ja-kallistui--pellon-hinta-kaantyi-laskuun-2025/), giá trung vị ruộng canh tác toàn quốc khoảng **8.600 EUR/ha**, giảm 5% trên tổng số 807 giao dịch. Giá chênh lệch rất mạnh giữa các vùng: Varsinais-Suomi ở mức khoảng **12.000 EUR/ha**, trong khi Kainuu chỉ khoảng **2.300 EUR/ha** nhưng cả năm cũng chỉ có 8 giao dịch.
+Về mặt bằng giá, theo [bài thống kê thị trường đất năm 2025 của tạp chí Taloustaito](https://www.taloustaito.fi/Rahat/metsa-kavi-kaupaksi-ja-kallistui--pellon-hinta-kaantyi-laskuun-2025/), giá trung vị ruộng canh tác toàn quốc khoảng **8.600 EUR/ha**, giảm 5% trên tổng số 807 giao dịch. Giá chênh lệch rất mạnh giữa các vùng: Varsinais-Suomi ở mức khoảng **12.000 EUR/ha**, trong khi Kainuu chỉ khoảng **2.300 EUR/ha** nhưng cả năm cũng chỉ có 8 giao dịch.
 
 ## Kiểm tra hợp đồng thuê và quy hoạch
 
