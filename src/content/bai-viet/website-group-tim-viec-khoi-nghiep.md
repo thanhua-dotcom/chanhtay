@@ -1,66 +1,61 @@
 ---
-title: "Tổng hợp website & group tìm việc, khởi nghiệp tại Phần Lan"
-seoTitle: "Tổng Hợp Website & Group Tìm Việc, Khởi Nghiệp | Chanh Tây"
-description: "Bạn ở Phần Lan muốn tìm việc hay làm startup? Lưu ngay danh sách toàn bộ website tuyển dụng, group Facebook và các nguồn hỗ trợ từ chính phủ."
+title: "Website và nhóm tìm việc, khởi nghiệp ở Phần Lan"
+seoTitle: "Website tìm việc, khởi nghiệp ở Phần Lan: nên vào đâu"
+description: "Tìm việc ở Phần Lan vào Työmarkkinatori, Duunitori, Work in Finland. Khởi nghiệp hỏi Business Finland, Finnvera, thành phố. Kèm các trang đã đổi địa chỉ."
 date: 2026-05-02T11:36:15+00:00
-updated: 2026-05-02T11:36:15+00:00
+updated: 2026-12-26T08:00:00+00:00
 tags: [tai-lieu, viec-lam]
 cover: /wp-content/uploads/2026/05/hoi_thao_khoi_nghiep.webp
 ---
 
-Sống ở Phần Lan mà không biết đến những kênh thông tin này thì hành trình tìm việc hay khởi nghiệp của bạn sẽ mất rất nhiều thời gian “mò mẫm”. Để giúp mọi người tiết kiệm công sức, **Chanh Tây** đã tổng hợp lại toàn bộ các nguồn uy tín nhất — chia theo từng mục tiêu cụ thể để bạn tiện tra cứu.
-
-Hãy bookmark (lưu) bài viết này lại để dùng khi cần nhé!
+Tìm việc ở Phần Lan, bạn bắt đầu từ ba trang Työmarkkinatori, Duunitori và Work in Finland; còn nếu định khởi nghiệp, hãy tra trước trên Business Finland, Finnvera và cổng tư vấn của thành phố nơi bạn sống. Mình đã rà lại từng link, bỏ các trang hỏng hoặc đổi địa chỉ. Cần thêm trang nhà ở, đi lại hay giấy tờ hằng ngày, bạn xem bài [20 website và app cho đời sống](/20-website-va-app/).
 
 <!-- mục lục -->
 
-## 🔵 Nếu Bạn Đang Tìm Việc Tại Phần Lan
+## Website tìm việc ở Phần Lan
 
-#### Các website tuyển dụng nên lưu ngay:
+Dùng song song ba trang này để đỡ sót tin.
 
-- **[TE-palvelut](https://te-palvelut.fi)**: Cổng thông tin việc làm chính thức của nhà nước Phần Lan. Bạn có thể đăng ký hồ sơ, tìm việc theo ngành nghề, khu vực và có cả bộ lọc tìm công việc yêu cầu tiếng Anh.
-- **[Duunitori](https://duunitori.fi)**: Trang tổng hợp việc làm lớn nhất Phần Lan hiện nay. Lượng tin tức cập nhật liên tục và có ứng dụng trên điện thoại rất tiện lợi.
-- **[Oikotie](https://oikotie.fi/tyopaikat)**: Nền tảng này đặc biệt mạnh về các job thuộc ngành dịch vụ, văn phòng và bán lẻ.
-- **[Indeed Phần Lan](https://fi.indeed.com)**: Giao diện quen thuộc, cực kỳ dễ dùng và thường xuyên có nhiều tin tuyển dụng bằng tiếng Anh.
-- **[Work in Finland](https://workinfinland.fi)**: Cổng thông tin do Business Finland vận hành, dành riêng cho lao động quốc tế muốn bước chân vào thị trường Phần Lan.
+- Khi muốn xem tin tuyển dụng chính thống từ nhà nước, bạn vào [cổng việc làm Työmarkkinatori](https://tyomarkkinatori.fi/) để lọc theo ngành và khu vực.
+- Khi cần nhiều tin từ doanh nghiệp tư nhân, bạn mở [trang tuyển dụng Duunitori](https://duunitori.fi/).
+- Nếu chỉ tìm việc dùng tiếng Anh cho lao động quốc tế, bạn tra trực tiếp trên [cổng Work in Finland](https://www.workinfinland.com/en/).
 
-#### Các group Facebook không thể bỏ qua:
+Trường hợp mới sang và chưa biết tiếng Phần Lan, bạn đọc thêm bài [xin việc cleaning](/khong-can-tieng-phan-lan-van-xin-viec-cleaning/) để hình dung cách ứng tuyển thực tế.
 
-- **VSAF — Hội sinh viên & thanh niên Việt Nam tại Phần Lan:** Đừng để tên gọi đánh lừa, group này không chỉ dành cho sinh viên. Đây là nơi chia sẻ cực nhiều thông tin việc làm, kinh nghiệm sống và giúp bạn mở rộng mạng lưới người Việt trên khắp Phần Lan. *(Link: [VSAF](https://www.facebook.com/groups/vsaf.org))*
-- **Jobs in Finland / Việc Làm Tại Phần Lan:** Hãy tìm kiếm trên Facebook bằng các từ khóa này. Có cả nhóm tiếng Việt lẫn tiếng Anh, là nơi mọi người thường đăng các *job lead* (đầu mối công việc) và hỏi đáp kinh nghiệm phỏng vấn.
-- **Các nhóm cộng đồng theo thành phố:** Nếu bạn ở Tampere, Espoo hay Turku — hãy tìm group của cộng đồng người Việt hoặc expat tại chính thành phố đó. Rất nhiều tin tuyển dụng nhỏ lẻ, thực tế từ các chủ doanh nghiệp địa phương thường được lan truyền qua đây trước khi đưa lên web.
+## Nhóm Facebook và cách kiểm tra tin tuyển dụng
 
-  **💡 Lời khuyên thực tế từ Chanh Tây:** Rất nhiều vị trí việc làm ở Phần Lan không bao giờ được đăng tuyển công khai mà đi qua kênh giới thiệu (networking). Ngoài ra, việc trang bị vốn tiếng Phần Lan — dù chỉ ở mức giao tiếp cơ bản — cũng là một lợi thế cạnh tranh rất lớn so với việc không biết gì.
+Nhiều đầu mối việc làm nhỏ lẻ thường xuất hiện trong nhóm cộng đồng trước khi lên web. Bạn có thể vào [nhóm Facebook VSAF](https://www.facebook.com/groups/vsaf.org) khi muốn tìm việc qua cộng đồng người Việt ở Phần Lan hoặc hỏi kinh nghiệm phỏng vấn; nhóm này yêu cầu đăng nhập tài khoản Facebook mới xem được bài viết.
 
-## 🟡 Nếu Bạn Muốn Khởi Nghiệp (Startup)
+Tin đăng trên Facebook không ai kiểm duyệt thay bạn. Trước khi gửi thông tin cá nhân hay nhận việc, bạn nên gõ tên công ty hoặc mã số lên [cổng tra cứu doanh nghiệp YTJ](https://tietopalvelu.ytj.fi/) để xác nhận đơn vị đó tồn tại hợp pháp. **Không trả phí để được nhận việc** dưới bất kỳ hình thức nào.
 
-#### Chương trình tăng tốc & Cấp phép quan trọng:
+## Khởi nghiệp, giấy phép và hỗ trợ vốn
 
-- **[Sisu Launchpad](https://sisufactory.fi/sisu-launchpad)**: Chương trình tăng tốc do Sisu Factory vận hành, dành riêng cho các startup ngoài EU muốn tiến vào thị trường Phần Lan. Chương trình mở 2 lần/năm (gắn với sự kiện Arctic15 vào tháng 5-6 và Slush vào tháng 11). Lộ trình gồm 3 buổi online + 1 tuần onsite ở Helsinki, giúp bạn kết nối trực tiếp với các nhà đầu tư và hệ sinh thái bản địa.
-- **[Finnish Startup Permit](https://businessfinland.fi/en/do-business-with-finland/startup-in-finland/startup-permit)**: Nếu bạn muốn thành lập startup tại Phần Lan với tư cách là người ngoài khối EU, đây là giấy phép bắt buộc. Business Finland sẽ trực tiếp đánh giá mô hình kinh doanh của bạn trước khi bạn nộp đơn cư trú cho Migri.
+Hệ thống hỗ trợ khởi nghiệp ở Phần Lan tách rõ giữa nơi đánh giá ý tưởng, cơ quan cấp giấy phép cư trú và đơn vị cho vay.
 
-#### Các group Facebook cho dân kinh doanh:
+- Khi cần xem các chương trình hỗ trợ đổi mới cấp quốc gia, bạn tra tại [trang chủ Business Finland](https://www.businessfinland.fi/en).
+- Nếu là người ngoài EU muốn mở startup, bạn nộp hồ sơ đánh giá ý tưởng qua [cổng nộp đơn Startup in Finland](https://www.startupinfinland.com/applying) trước khi xin giấy phép cư trú.
+- Sau khi có đánh giá của Business Finland, bạn làm thủ tục tại [trang giấy phép khởi nghiệp của Migri](https://migri.fi/en/start-up-entrepreneur). Bạn cần nộp đơn trong **4 tháng** kể từ ngày có đánh giá, giấy phép cấp tối đa 2 năm, phí online **650 EUR**, và thu nhập ròng năm 2026 tối thiểu **1.210/1.090/1.030 EUR/tháng** tùy nơi ở.
+- Nếu đã cư trú hợp pháp và chuẩn bị mở kinh doanh, bạn xem điều kiện nhận trợ cấp Starttiraha tại [trang hướng dẫn Starttiraha của thành phố Helsinki](https://www.hel.fi/fi/yritykset-ja-tyo/nama-5-asiaa-sinun-tulee-tietaa-starttirahasta), mức hỗ trợ năm 2025 là **37,21 EUR/ngày** trong tối đa 12 tháng. **Bắt buộc nộp đơn trước khi bắt đầu kinh doanh**.
+- Khi cần vay vốn hoặc bảo lãnh vay ngân hàng lúc mới mở công ty, bạn xem [trang tài chính doanh nghiệp Finnvera](https://www.finnvera.fi/eng).
 
-- **Startup Finland:** Một cộng đồng mở về hệ sinh thái khởi nghiệp Phần Lan. Rất tốt để cập nhật sự kiện, thông tin gọi vốn (funding) và networking.
-- **Kinh doanh tại Phần Lan / Kiến thức Doanh nghiệp & Kế toán:** Tìm kiếm các từ khóa này để tham gia nhóm tiếng Việt chuyên sâu về thuế, kế toán và pháp lý khi mở công ty. Cực kỳ hữu ích cho những ai đang hoặc chuẩn bị kinh doanh.
+Nếu bạn đang tìm hiểu riêng ngành ăn uống, có thể đọc thêm bài [mở nhà hàng](/kinh-doanh-nha-hang-phan-lan/).
 
-## 🟢 Nguồn Hỗ Trợ Từ Nhà Nước & Thành Phố
+## Tư vấn theo thành phố và xuất hóa đơn tự do
 
-Đây là mảng mà nhiều người mới sang thường bỏ qua do rào cản ngôn ngữ hoặc không biết các nguồn này tồn tại. Thực tế, chính phủ và các thành phố tại Phần Lan có một hệ thống hỗ trợ startup bài bản, và **phần lớn là hoàn toàn miễn phí**.
+Thành phố lớn thường có dịch vụ tư vấn khởi nghiệp miễn phí, bạn nên hỏi trước khi chi tiền thuê dịch vụ ngoài.
 
-#### Hỗ trợ cấp Quốc gia:
+- Ở Helsinki, bạn đặt lịch tư vấn miễn phí qua [cổng khởi nghiệp của thành phố Helsinki](https://www.hel.fi/en/business-and-work/start-a-business).
+- Ở Tampere, bạn vào [Business Tampere](https://www.businesstampere.com/) khi cần tư vấn phát triển doanh nghiệp, xem [Startup Tampere](https://startuptampere.fi/) để kết nối cộng đồng khởi nghiệp, hoặc tới [International House Tampere](https://internationalhouse.tampere.fi/) tại Rautatienkatu 10 khi cần hỗ trợ giấy tờ cho người nước ngoài.
+- Nếu làm việc lẻ và muốn xuất hóa đơn mà chưa mở công ty, bạn dùng [dịch vụ xuất hóa đơn Ukko](https://www.ukko.fi/). Tuy nhiên, **người dùng dịch vụ này không xin được giấy phép cư trú diện doanh nhân**, như quy định tại [trang giấy phép doanh nhân của Migri](https://migri.fi/en/entrepreneur).
 
-- **[Starttiraha (Startup Grant)](https://tem.fi/en/start-up-grants)**: Trợ cấp khởi nghiệp của chính phủ. Bất kỳ ai sống hợp pháp ở Phần Lan và mở doanh nghiệp đều có thể xin khoản này. Nhà nước sẽ trả cho bạn một khoản thu nhập cơ bản (tương đương trợ cấp thất nghiệp cơ bản) trong tối đa 12 tháng đầu để bạn yên tâm xây dựng công ty. *Điều kiện tiên quyết: Phải nộp đơn trước khi bắt đầu kinh doanh full-time.*
-- **[Business Finland](https://businessfinland.fi)**: “Đầu não” đổi mới của quốc gia. Nơi đây cung cấp các gói tài trợ không hoàn lại như *Tempo Funding* (tối đa €60.000 để test thị trường quốc tế cho startup dưới 5 tuổi) và xét duyệt *Startup Permit* cho founder ngoài EU.
-- **[Finnvera](https://finnvera.fi)**: Ngân hàng nhà nước dành cho startup. Cung cấp các gói vay vốn và bảo lãnh khoản vay ngân hàng khi bạn chưa có đủ tài sản thế chấp. Cực kỳ cứu cánh ở giai đoạn đầu khi các ngân hàng thương mại chưa chịu giải ngân.
+## Trang cũ đã đổi địa chỉ hoặc không còn
 
-#### Hỗ trợ cấp Thành phố (Ví dụ điển hình):
+Nhiều bài cũ trên mạng vẫn dẫn link cũ nên dễ bị lỗi khi bấm vào:
 
-- **Nếu bạn ở vùng Tampere:**
-  - **[Business Tampere](https://businesstampere.com)**: Cung cấp dịch vụ tư vấn tài trợ miễn phí, kết nối nhà đầu tư, hỗ trợ tăng trưởng và xuất khẩu cho các doanh nghiệp trong khu vực.
-  - **[Startup.Tampere](https://startuptampere.fi)**: Cổng thông tin kết nối founder với toàn bộ hệ sinh thái startup của thành phố — từ các vườn ươm (incubator), cố vấn (mentoring) đến các sự kiện networking.
-  - **[International House Tampere](https://internationalhouse.tampere.fi)**: Dành riêng cho doanh nhân quốc tế. Hỗ trợ xử lý giấy tờ, định hướng dịch vụ khởi nghiệp và có cả tư vấn online cho các team đang ở ngoài Phần Lan.
-- **Nếu bạn ở vùng Helsinki:**
-  - **[NewCo Helsinki / Business Helsinki](https://newcohelsinki.fi)**: Nơi cung cấp dịch vụ tư vấn kinh doanh miễn phí từ thành phố Helsinki, nổi bật với các dịch vụ *soft-landing* giúp founder quốc tế hạ cánh và hòa nhập mượt mà vào thị trường.
+- Mục việc làm của Oikotie hiện không còn, bạn bỏ qua và dùng Duunitori hoặc Työmarkkinatori.
+- Địa chỉ te-palvelut.fi nay chuyển sang [cổng Työmarkkinatori](https://tyomarkkinatori.fi/).
+- Địa chỉ workinfinland.fi đổi sang [Work in Finland bản tiếng Anh](https://www.workinfinland.com/en/).
+- Trang newcohelsinki.fi nay dẫn về [cổng khởi nghiệp của thành phố Helsinki](https://www.hel.fi/en/business-and-work/start-a-business).
+- Địa chỉ valvira.fi nay đổi thành [cổng cơ quan cấp phép LVV](https://lvv.fi/en), dùng khi bạn cần tra giấy phép hành nghề hoặc kinh doanh.
 
-Bạn đã thử sử dụng kênh nào trong danh sách trên chưa? Hãy chia sẻ bài viết này cho bạn bè đang ở Phần Lan nhé
+*Kiểm tra lần cuối: 26/12/2026.* Thông tin trong bài chỉ mang tính tham khảo; các quy định về cư trú, trợ cấp hay điều kiện kinh doanh bạn nên kiểm tra và hỏi trực tiếp Migri, Business Finland hoặc dịch vụ việc làm tại địa phương.

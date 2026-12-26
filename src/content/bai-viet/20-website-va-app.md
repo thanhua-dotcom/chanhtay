@@ -1,114 +1,62 @@
 ---
-title: "20+ website và app không thể thiếu khi sống ở Phần Lan"
-seoTitle: "20+ website và app không thể thiếu khi sống ở Phần Lan - Chanh Tây"
-description: "Từ giấy tờ nhập cư đến tìm việc, đi chợ hay gọi xe cấp cứu, đây là danh sách đầy đủ các công cụ số mà người Việt định cư tại Phần Lan cần biết.."
+title: "20 website và app hay dùng khi sống ở Phần Lan"
+seoTitle: "20 website và app cần có khi sống ở Phần Lan"
+description: "20 website và app dùng hằng ngày ở Phần Lan, xếp theo việc: giấy tờ, y tế, nhà ở, đi lại, đi chợ, học tiếng, việc làm. Link đã rà lại tháng 12/2026."
 date: 2026-05-06T17:24:16+00:00
-updated: 2026-05-06T17:24:16+00:00
+updated: 2026-12-26T08:00:00+00:00
 tags: [loi-song, tai-lieu]
 cover: /wp-content/uploads/2026/05/app-web.webp
 ---
 
-Không ai đưa cho mình danh sách này khi mới đến Phần Lan.
-
-Những tháng đầu, mình mất khá nhiều thời gian chỉ để tìm ra đúng trang web\
-cần vào cho từng việc — từ đăng ký mã số cá nhân đến tra lịch xe buýt, từ\
-khai thuế đến xin trợ cấp nhà ở. Thông tin thì có, nhưng tản mát.
-
-Bài viết này tổng hợp lại tất cả — phân loại rõ theo từng nhu cầu thực tế.\
-Lưu lại, dùng cả đời ở đây.
-
-> Xem thêm: [Những tài liệu, thủ tục quan trọng](/tag/tai-lieu/)
+Những tháng đầu mới sang Phần Lan, mình mất khá nhiều thời gian chỉ để tìm đúng trang web cần vào cho từng việc, từ làm giấy tờ, tra lịch xe buýt đến tìm chỗ ở. Dưới đây là 20 trang và app hay dùng, xếp theo bảy nhóm việc. Đường dẫn đã rà lại tháng 12/2026.
 
 <!-- mục lục -->
 
-## Giấy tờ & nhập cư
+## Giấy tờ
 
-**[Migri.fi](https://migri.fi) / [EnterFinland.fi](https://enterfinland.fi)** — nộp hồ sơ giấy phép cư trú, gia hạn, theo dõi trạng thái đơn. Lưu ý quan trọng từ tháng 9/2024: hồ sơ xin cư trú *lần đầu* phải nộp từ nước ngoài — không nộp được tại Phần Lan, trừ một số trường hợp đặc biệt.
+Nếu mới đặt chân sang Phần Lan và chưa biết bắt đầu từ đâu, bạn nên đọc trước bài [giấy tờ khi mới đến](/huong-dan-lam-giay-to-thiet-yeu/) rồi mới mở từng cổng dưới đây.
 
-**[DVV.fi](https://dvv.fi)** — đăng ký mã số cá nhân (*henkilötunnus*), đăng ký địa chỉ cư trú, cập nhật thông tin trong hệ thống dân số. Đây là bước **bắt buộc** ngay sau khi có giấy phép cư trú — mọi thứ khác đều phụ thuộc vào bước này.
+1. Cần tra hướng dẫn tổng quan về cuộc sống, quyền lợi và thủ tục ở Phần Lan, bạn mở [trang thông tin InfoFinland](https://www.infofinland.fi/en). Trang có tiếng Anh dễ đọc cùng nhiều thứ tiếng khác, tiện xem trước khi hỏi cơ quan chức năng.
+2. Quy định về giấy phép cư trú và các diện định cư được đăng chính thức trên [trang Sở Di trú Migri](https://migri.fi/en). Bạn vào đây đọc kỹ điều kiện áp dụng cho trường hợp của mình trước khi chuẩn bị hồ sơ.
+3. Đến bước nộp đơn xin cư trú, gia hạn giấy phép hoặc theo dõi tiến độ xét duyệt, bạn dùng [cổng nộp hồ sơ Enter Finland](https://enterfinland.fi/). Toàn bộ quy trình nộp trực tuyến và bổ sung giấy tờ đều thực hiện trên cổng này.
+4. Đăng ký thông tin dân số, mã số cá nhân và cập nhật địa chỉ nơi ở đều làm qua [trang Cơ quan Dân số DVV](https://dvv.fi/en). Nhiều thủ tục hành chính về sau sẽ dựa trên dữ liệu bạn khai tại đây.
+5. Khi bắt đầu đi làm, cần tra thẻ thuế cá nhân hoặc tới kỳ khai thuế hằng năm, bạn truy cập [trang Cơ quan Thuế Vero](https://www.vero.fi/en/). Mọi thông báo thuế và điều chỉnh mức khấu trừ đều xử lý trực tiếp qua trang này.
 
-**[Poliisi.fi](https://poliisi.fi)** — xin hộ chiếu Phần Lan, thẻ ID (nếu đã có quốc tịch), tra thông tin liên quan đến cảnh sát.
+## Y tế
 
-**[InfoFinland.fi](https://infofinland.fi)** — hướng dẫn toàn diện về cuộc sống tại Phần Lan, **có tiếng Việt**. Trang này cực hữu ích cho người mới — đọc trước khi hỏi bất cứ ai.
+6. Đăng ký bảo hiểm xã hội hoặc tìm hiểu các khoản hỗ trợ sinh viên, trợ cấp nhà ở và gia đình thì vào [trang Cơ quan An sinh Xã hội Kela](https://www.kela.fi/main-page). Nếu chưa quen cách hệ thống này vận hành, bạn xem thêm bài [Kela là gì](/kela-la-gi/).
+7. Sau mỗi lần đi khám, bạn mở [cổng hồ sơ y tế Kanta](https://www.kanta.fi/en) để xem lại bệnh án, kết quả xét nghiệm và đơn thuốc điện tử. Lịch sử khám chữa bệnh tại Phần Lan được lưu tập trung ở đây.
 
----
+## Nhà ở
 
-## Y tế & bảo hiểm xã hội
+Tìm nhà online ở Phần Lan khá tiện nhưng **tuyệt đối không chuyển tiền đặt cọc khi chưa xác minh rõ chủ nhà và hợp đồng**. Bạn nên xem qua các [dấu hiệu lừa đảo thuê nhà](/5-dau-hieu-lua-dao-khi-thue-nha-phan-lan/) trước khi liên hệ thuê phòng.
 
-**[Kela.fi](https://kela.fi)** — đăng ký bảo hiểm y tế, xin trợ cấp nhà ở (*asumistuki*), trợ cấp sinh viên, trợ cấp gia đình. Đây là cơ quan bạn sẽ tiếp xúc nhiều nhất trong suốt thời gian sống ở Phần Lan.
+8. Muốn tìm căn hộ hoặc phòng cho thuê trên toàn quốc, bạn lọc theo thành phố và ngân sách trên [trang tìm nhà Vuokraovi](https://www.vuokraovi.com/). Tin đăng trên đây khá đều và dễ so sánh giữa các khu vực.
+9. Cần thêm lựa chọn nhà cho thuê để đối chiếu giá cả, bạn xem tiếp tại [mục thuê nhà của Oikotie](https://asunnot.oikotie.fi/vuokra-asunnot). Trang này hiện chỉ còn mảng nhà ở, còn mục việc làm trước đây không còn nữa.
+10. Dọn vào nhà trống cần mua bàn ghế, xe đạp hay đồ gia dụng giá mềm thì lên [chợ đồ cũ Tori](https://www.tori.fi/). Mua lại đồ dùng rồi trên đây giúp giảm đáng kể khoản chi ban đầu so với mua mới.
 
-**[OmaKanta](https://kanta.fi)** — xem hồ sơ bệnh án, đơn thuốc điện tử, lịch hẹn khám. Cần tài khoản ngân hàng Phần Lan hoặc Mobile ID để đăng nhập.
+## Đi lại
 
-**[THL.fi](https://thl.fi)** — thông tin y tế chính thức từ Viện Y tế Quốc gia: dịch bệnh, tiêm chủng, dinh dưỡng, sức khỏe tâm thần.
+11. Đi tàu liên tỉnh giữa các thành phố ở Phần Lan, bạn tra giờ chạy và đặt vé qua [trang đặt vé tàu VR](https://www.vr.fi/en). Đặt trực tuyến giúp bạn chủ động chọn chuyến và ghế ngồi trước khi ra ga.
+12. Sống hoặc ghé Tampere và vùng lân cận, bạn dùng [hệ thống giao thông Nysse](https://www.nysse.fi/en) để xem lộ trình, giờ xe tới trạm và mua vé đi lại trong vùng.
+13. Di chuyển bằng phương tiện công cộng ở Helsinki và vùng thủ đô thì mở [hệ thống giao thông HSL](https://www.hsl.fi/en). Bạn có thể tra tuyến, xem bản đồ vùng vé và mua vé ngay trên điện thoại.
 
----
+## Đi chợ
 
-## Việc làm & thuế
+14. Muốn xem giá thực phẩm, lên danh sách đi chợ hoặc đặt đồ siêu thị giao tận nơi, bạn dùng [trang đi chợ Foodie](https://www.foodie.fi/). Cách này khá tiện vào những hôm trời xấu hoặc khi cần mua nhiều đồ nặng.
+15. Muốn theo dõi khuyến mãi tuần, tìm gợi ý món ăn hoặc đặt hàng siêu thị online, bạn vào [trang đi chợ K-Ruoka](https://www.k-ruoka.fi/). Bạn có thể xem trước mức giá để chủ động hơn trước khi ra cửa hàng.
 
-> **Cập nhật 2025:** *TE-toimisto* (văn phòng việc làm nhà nước) đã chính thức giải thể từ 1/1/2025. Dịch vụ việc làm hiện do từng thành phố và khu vực phụ trách.
+## Học tiếng
 
-**[Tyomarkkinatori.fi](https://tyomarkkinatori.fi)** — cổng thông tin việc làm chính thức mới thay thế TE-toimisto, đăng ký tìm việc, tra thông tin hỗ trợ nghề nghiệp theo khu vực bạn đang sống.
+16. Tự học tiếng Phần Lan tại nhà cần phần giải thích ngữ pháp rõ ràng bằng tiếng Anh, bạn mở [trang học tiếng Uusikielemme](https://uusikielemme.fi/). Các bài chia theo từng chủ đề cụ thể nên rất dễ tra lại khi quên cấu trúc câu.
+17. Gặp từ lạ trong hợp đồng hay giấy tờ hành chính, bạn tra nhanh trên [từ điển Sanakirja.org](https://www.sanakirja.org/). Trang gọn, tải nhanh và hỗ trợ tra hai chiều giữa tiếng Phần Lan và tiếng Anh.
 
-**[Duunitori.fi](https://duunitori.fi) / [Oikotie.fi](https://tyopaikat.oikotie.fi) / [Indeed.fi](https://fi.indeed.com)** — các trang tuyển dụng lớn nhất Phần Lan. Nên đăng CV lên cả ba để tăng khả năng hiển thị.
+## Việc làm
 
-**[Vero.fi](https://vero.fi)** — khai thuế, tra mức thuế cá nhân (*verokortti*), đăng ký mã số thuế, thủ tục tự kinh doanh. Khai thuế đúng hạn ảnh hưởng trực tiếp đến tiền hoàn thuế của bạn.
+Nếu đang tìm việc hoặc tính chuyện tự làm riêng, bạn có thể xem bản đầy đủ hơn ở bài [website tìm việc và khởi nghiệp](/website-group-tim-viec-khoi-nghiep/).
 
-**[Ukko.fi](https://ukko.fi)** — dành cho freelancer và người làm việc tự do: xuất hóa đơn, khai thuế đơn giản mà không cần lập công ty.
+18. Cần đăng ký tìm việc với hệ thống công hoặc tìm tin tuyển dụng theo địa phương, bạn vào [cổng việc làm Työmarkkinatori](https://tyomarkkinatori.fi/). Đây là cổng nhà nước thay thế cho trang te-palvelut.fi trước đây.
+19. Muốn quét tin tuyển dụng rộng khắp nhiều ngành nghề và công ty trên toàn Phần Lan, bạn tìm trên [trang tuyển dụng Duunitori](https://duunitori.fi/). Trang có sẵn bộ lọc theo thành phố, ngành nghề và hình thức làm việc.
+20. Chưa rành tiếng Phần Lan và muốn tập trung vào các vị trí nhận ứng viên dùng tiếng Anh, bạn xem trên [cổng việc làm Work in Finland](https://www.workinfinland.com/en/). Địa chỉ trang đã chuyển sang đuôi .com nên bạn lưu đúng đường dẫn mới để vào thẳng.
 
----
-
-## Di chuyển
-
-**[Nysse](https://nysse.fi)** — mua vé, tra lịch xe buýt tại Tampere và toàn vùng Pirkanmaa.
-
-**[HSL](https://hsl.fi)** — tương tự nhưng cho Helsinki và vùng thủ đô (*pääkaupunkiseutu*).
-
-**[VR Matkalla](https://vr.fi)** — đặt vé tàu liên tỉnh. Đặt sớm thường rẻ hơn đáng kể so với mua tại ga.
-
-**Wolt / Foodora** — giao đồ ăn. Wolt hiện có mặt ở hầu hết thành phố lớn tại Phần Lan; Foodora mạnh hơn ở một số khu vực nhỏ hơn.
-
----
-
-## Mua sắm & tiết kiệm
-
-**[Tori.fi](https://tori.fi)** — mua bán đồ cũ trực tuyến lớn nhất Phần Lan: đồ điện tử, nội thất, xe đạp, xe hơi. Mới đến Phần Lan, mua đồ trên đây tiết kiệm hơn rất nhiều so với mua mới.
-
-**Facebook Marketplace** — mua bán đồ tại địa phương, tìm phòng trọ, đồ gia dụng. Tìm theo thành phố để thấy kết quả gần nhất.
-
-**[K-ruoka](https://k-ruoka.fi) / [Foodie.fi](https://foodie.fi)** — tích điểm mua sắm, xem khuyến mãi tuần, đặt hàng online giao tận nhà. Đăng ký thẻ khách hàng càng sớm càng tốt — điểm tích lũy có thể đổi thành tiền giảm giá.
-
----
-
-## Học tiếng Phần Lan & hội nhập
-
-**[uusikielemme.fi](https://uusikielemme.fi)** — học tiếng Phần Lan hoàn toàn miễn phí, đầy đủ ngữ pháp từ A1 đến B2, phù hợp mọi trình độ.
-
-**[Sanakirja.org](https://sanakirja.org)** — từ điển Phần Lan–Anh–Phần Lan. Tra từ nhanh khi đọc văn bản hành chính hoặc hợp đồng.
-
-**[Opintopolku.fi](https://opintopolku.fi)** — đăng ký học nghề, học đại học, tìm các khóa đào tạo chính thức.
-
-**Kotoutumiskoulutus** — khóa hội nhập miễn phí dành cho người nhập cư, thường bao gồm tiếng Phần Lan, hiểu biết về xã hội và hỗ trợ tìm việc. Hỏi văn phòng dịch vụ việc làm địa phương để đăng ký. \[fact-check: điều kiện đăng ký có thể thay đổi theo khu vực và tình trạng cư trú\]
-
----
-
-## An toàn & hỗ trợ khẩn cấp
-
-**112 Suomi** (app) — **cài ngay khi mới đến**. Gọi khẩn cấp và tự động gửi vị trí GPS đến cảnh sát, cứu hỏa hoặc cấp cứu. Không cần biết địa chỉ cụ thể, app tự định vị cho bạn.
-
-**[Riku.fi](https://riku.fi)** — hỗ trợ nạn nhân bạo lực gia đình hoặc tội phạm, có dịch vụ phiên dịch. Miễn phí và bảo mật.
-
-**[Suomisport.fi](https://suomisport.fi)** — tìm câu lạc bộ thể thao và hoạt động cộng đồng theo địa phương. Tham gia một câu lạc bộ là một trong những cách nhanh nhất để quen người Phần Lan thực sự.
-
----
-
-## Tóm tắt nhanh
-
-Nếu bạn mới đến và chỉ có thể nhớ vài trang quan trọng nhất:
-
-- **DVV.fi** — đăng ký *henkilötunnus* trước tiên
-- **Kela.fi** — đăng ký bảo hiểm và các trợ cấp
-- **Vero.fi** — khai thuế đúng hạn
-- **InfoFinland.fi** — tra cứu bất kỳ thắc mắc nào về cuộc sống ở đây
-- **112 Suomi** — cài vào điện thoại ngay hôm nay
-
-Nếu bạn biết thêm trang nào hữu ích mà chưa có trong danh sách — để lại dưới phần bình luận nhé.
+*Kiểm tra lần cuối: 26/12/2026.* Nội dung trên chỉ mang tính tham khảo, khi làm thủ tục liên quan đến cư trú, thuế, trợ cấp hoặc sức khỏe bạn nên hỏi và xác nhận trực tiếp tại cơ quan chính thức tương ứng của Phần Lan hoặc trang InfoFinland.
