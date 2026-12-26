@@ -3,7 +3,6 @@ import Ghim from './Ghim.astro';
 import The from './The.astro';
 import PhanTrang from './PhanTrang.astro';
 import { laGhim, type BaiViet } from '../lib/bai-viet';
-import { TAG_GHIM } from '../lib/site';
 interface Props { /** Dành cho Google và trình đọc màn hình. */ tieuDe: string; goc: string; so: number; tong: number; bai: BaiViet[] }
 const { tieuDe, goc, so, tong, bai } = Astro.props;
 // Một bài dẫn và 5 bài nhỏ; bài ghim dư ra thì xuống lưới bên dưới
@@ -12,9 +11,8 @@ const con = bai.filter((b) => !ghim.includes(b));
 ---
 <section class="wr">
 <h1 class="an">{tieuDe}</h1>
-{ghim.length > 0 && <Fragment><div class="pm"><h2 class="sf">Giấy tờ và thủ tục</h2><a href={`/tag/${TAG_GHIM}/`}>Xem tất cả thủ tục</a></div>
-<Ghim bai={ghim} /></Fragment>}
-<div class="pm"><h2 class="sf">Bài mới</h2></div>
+{ghim.length > 0 && <Fragment><h2 class="an">Giấy tờ và thủ tục</h2><Ghim bai={ghim} /></Fragment>}
+<h2 class="pm sf">Bài mới</h2>
 <div class="cs ls">{con.map((b) => <The bai={b} chiTiet />)}</div>
 <PhanTrang {goc} {so} {tong} />
 </section>
