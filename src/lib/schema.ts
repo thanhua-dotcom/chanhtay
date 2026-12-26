@@ -11,8 +11,8 @@ const nen = [
 ];
 export const TAC_GIA = {
   '@type': 'Person', '@id': `${SITE}/author/admin/`, name: 'Thanh (Chanh Tây)', url: `${SITE}/author/admin/`,
-  description: 'Các bài viết của Thanh (Chanh Tây) về du học, định cư, việc làm và cuộc sống ở Phần Lan, viết từ trải nghiệm thực tế tại Tampere.',
-  sameAs: [SITE],
+  description: 'Các bài viết của Thanh (Chanh Tây) về du học, định cư, việc làm và cuộc sống ở Phần Lan, viết từ trải nghiệm thực tế.',
+  sameAs: [SITE, 'https://www.linkedin.com/in/thanhhv-fin/'],
 };
 
 interface Trang { loai: string; url: string; ten: string; anh?: ThongTinAnh; date?: Date; updated?: Date; them?: Record<string, unknown> }

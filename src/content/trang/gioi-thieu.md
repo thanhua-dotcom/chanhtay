@@ -1,18 +1,18 @@
 ---
 title: "Giới thiệu Chanh Tây"
-seoTitle: "Giới thiệu Chanh Tây: Thanh ở Tampere, Phần Lan"
-description: "Chanh Tây là trang của Thanh, người Việt sống cùng gia đình ở Tampere, viết về du học, việc làm, giấy tờ ở Phần Lan và làm phần mềm dàn trang in Trimto."
+seoTitle: "Giới thiệu Chanh Tây: Thanh ở Rantasalmi, Phần Lan"
+description: "Chanh Tây là trang của Thanh, người Việt sống cùng gia đình ở Phần Lan, viết về du học, việc làm, giấy tờ bên này và làm phần mềm dàn trang in Trimto."
 date: 2026-04-26T16:25:24+00:00
 updated: 2026-12-26T11:00:00+00:00
 ---
 
-Chào bạn, mình là **Thanh**. Mình sống cùng gia đình ở Tampere, Phần Lan. **Chanh Tây** (chanhtay.top) là nơi mình viết lại chuyện du học, việc làm, giấy tờ và đời sống ở đây cho người Việt sắp sang hoặc mới sang.
+Chào bạn, mình là **Thanh**. Mình đang sống cùng gia đình ở Rantasalmi, Phần Lan, trước đó ở Tampere. **Chanh Tây** (chanhtay.top) là nơi mình viết lại chuyện du học, việc làm, giấy tờ và đời sống ở đây cho người Việt sắp sang hoặc mới sang.
 
 ## Mình là ai
 
-Mình thuộc thế hệ 8x, học Công nghệ Hóa Thực phẩm ở Đại học Bách Khoa Hà Nội, nhưng lại gắn với nghề in. Mình có hơn 15 năm làm in ở Việt Nam, bắt đầu từ in lụa thủ công, sau này vận hành Xưởng In Nhất Tín.
+Mình thuộc thế hệ 8x, học Công nghệ Hóa Thực phẩm ở Đại học Bách Khoa Hà Nội, nhưng lại gắn với nghề in. Mình có hơn 15 năm làm in ở Việt Nam, bắt đầu từ in lụa thủ công, từng vận hành Xưởng In Nhất Tín.
 
-Trước khi sang Bắc Âu, mình cũng đã sống và làm việc 6 năm ở Ukraine.
+Mình cũng có 6 năm sống và làm việc ở Ukraine, sau đó quay về Việt Nam làm tiếp nghề in rồi mới sang Phần Lan. Quá trình làm việc của mình có trên [LinkedIn](https://www.linkedin.com/in/thanhhv-fin/).
 
 ## Vì sao có Chanh Tây
 
