@@ -24,6 +24,8 @@ Trường hợp mới sang và chưa biết tiếng Phần Lan, bạn đọc th�
 
 ## Nhóm Facebook và cách kiểm tra tin tuyển dụng
 
+![Người cầm kính lúp soi dấu hỏi trên màn hình laptop](/wp-content/uploads/2026/12/kiem-tra-tin-tuyen-dung.webp "Ảnh minh họa tạo bằng AI")
+
 Nhiều đầu mối việc làm nhỏ lẻ thường xuất hiện trong nhóm cộng đồng trước khi lên web. Bạn có thể vào [nhóm Facebook VSAF](https://www.facebook.com/groups/vsaf.org) khi muốn tìm việc qua cộng đồng người Việt ở Phần Lan hoặc hỏi kinh nghiệm phỏng vấn; nhóm này yêu cầu đăng nhập tài khoản Facebook mới xem được bài viết.
 
 Tin đăng trên Facebook không ai kiểm duyệt thay bạn. Trước khi gửi thông tin cá nhân hay nhận việc, bạn nên gõ tên công ty hoặc mã số lên [cổng tra cứu doanh nghiệp YTJ](https://tietopalvelu.ytj.fi/) để xác nhận đơn vị đó tồn tại hợp pháp. **Không trả phí để được nhận việc** dưới bất kỳ hình thức nào.

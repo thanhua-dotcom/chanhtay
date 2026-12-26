@@ -37,6 +37,8 @@ Trong trường hợp chưa chắc mình có hợp bộ sách này hay không, b
 
 ## Tự học bằng Suomen mestari được không
 
+![Người đeo tai nghe, ngồi học một mình bên bàn bếp với sách và vở, ngoài cửa sổ tuyết rơi](/wp-content/uploads/2026/12/tu-hoc-tieng-phan-lan.webp "Ảnh minh họa tạo bằng AI")
+
 Tự học với Suomen mestari được, miễn là bạn chấp nhận hai điểm khó ngay từ đầu. Thứ nhất, bản sách in viết toàn bộ bằng tiếng Phần, không có giải thích bằng tiếng Anh hay tiếng Việt kèm theo. Riêng bản số của quyển 1 có phiên bản tiếng Anh, ngoài ra nhà xuất bản có đáp án và bảng từ vựng nhiều thứ tiếng để người tự học dò bài.
 
 Thứ hai, nhiều bài tập trong sách được thiết kế cho lớp học nên cần người thứ hai để đối thoại cùng. Nếu bạn chỉ ngồi làm một mình ở nhà, phần luyện nói sẽ bị hụt khá nhiều.

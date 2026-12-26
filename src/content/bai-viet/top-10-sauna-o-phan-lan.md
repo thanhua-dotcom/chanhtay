@@ -31,6 +31,8 @@ Giá dưới đây mình lấy từ trang chính thức của từng sauna hoặ
 
 ## Chọn nhanh theo nhu cầu
 
+![Quần bơi và khăn tắm treo trên hai móc cạnh nhau ngoài cửa phòng sauna gỗ](/wp-content/uploads/2026/12/do-boi-hay-khan-tam.webp "Có chỗ bắt buộc đồ bơi, có chỗ chỉ cho quấn khăn. Ảnh minh họa tạo bằng AI")
+
 - Lần đầu thử, ngại cởi đồ: Löyly, Allas Pool ở Helsinki hoặc khu sauna khói tại Kuusijärvi ở Vantaa.
 - Muốn đi sauna đốt củi lâu đời, giá mềm: Kotiharju ở Helsinki hoặc Rajaportti ở Tampere.
 - Đi vào mùa đông, thích trải nghiệm đi bộ ra đảo hoặc bơi hố băng: Uunisaari ở Helsinki, Kaupinoja ở Tampere.
