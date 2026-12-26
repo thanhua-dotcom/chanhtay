@@ -1,163 +1,65 @@
 ---
-title: "Mua đất nông nghiệp ở Phần Lan: Quy trình từ A-Z"
-seoTitle: "Mua Đất Nông Nghiệp ở Phần Lan: Quy Trình từ A-Z - Chanh Tây"
-description: "Quy trình thực tế từng bước mua đất nông nghiệp tại Phần Lan : 3 nền tảng tìm đất, cách kiểm tra quy hoạch kaava, và toàn bộ thủ tục sang tên"
+title: "Mua đất nông nghiệp ở Phần Lan: giấy phép, thuế và các bước"
+seoTitle: "Mua đất nông nghiệp ở Phần Lan: giấy phép, thuế, chi phí"
+description: "Người không có quốc tịch EU mua ruộng ở Phần Lan phải xin phép Bộ Quốc phòng, kể cả có thẻ vĩnh viễn. Các bước, thuế 3% và bảng chi phí cho lô 5 ha."
 date: 2026-06-06T07:19:33+00:00
-updated: 2026-06-06T07:19:33+00:00
+updated: 2026-12-26T08:00:00+00:00
 tags: [loi-song]
 cover: /wp-content/uploads/2026/06/canh-dong-phan-lan.webp
 guid: https://chanhtay.top/?p=34
 ---
 
-Ở Phần Lan, đất nông nghiệp giao dịch công khai trên cùng hệ thống pháp lý như mọi loại bất động sản khác. Không có vùng xám, không cần quan hệ đặc biệt. Nhưng quy trình không giống mua căn hộ, và với người mang quốc tịch ngoài EEA, có một bước bắt buộc với Bộ Quốc phòng phải xử lý trước hoặc ngay sau khi ký hợp đồng. Bài này đi qua từng bước: từ tìm đất, kiểm tra quy hoạch, đến sang tên chính thức trong hệ thống địa chính quốc gia.
-
-> Xem thêm: [Cơ hội mua nhà phát mãi tại Phần Lan](/nha-phat-mai-phan-lan/)
+Người không mang quốc tịch EU/ETA muốn mua đất nông nghiệp ở Phần Lan đều phải xin giấy phép từ Bộ Quốc phòng, **kể cả khi bạn đã có thẻ cư trú vĩnh viễn**. Hạn nộp đơn muộn nhất là **2 tháng** sau ngày ký hợp đồng, thuế chuyển nhượng cho bất động sản có đất là **3%** giá mua, và bạn phải đăng ký quyền sở hữu trong vòng **6 tháng**. Mình tổng hợp lại toàn bộ quy trình và chi phí dưới đây từ các nguồn chính thức để bạn dễ chuẩn bị trước khi xuống tiền.
 
 <!-- mục lục -->
 
-> **Thuật ngữ cần biết:** “Đất nông nghiệp” trong bài chỉ **pelto** (ruộng canh tác). Đây là loại phổ biến nhất trên thị trường mua bán tư nhân. Mua **maatila** (trang trại kèm công trình xây dựng) hoặc **metsä** (đất rừng) có thêm yếu tố định giá và pháp lý riêng.
+## Xin giấy phép Bộ Quốc phòng
 
-## 3 Nền tảng tìm đất nông nghiệp tại Phần Lan
+Nếu bạn không có quốc tịch EU/ETA, bước đầu tiên cần tính tới khi mua đất canh tác (pelto) hay bất kỳ bất động sản có đất nào (kiinteistö) là giấy phép của Bộ Quốc phòng theo [Luật về giấy phép mua bất động sản 470/2019 trên Finlex](https://www.finlex.fi/fi/lainsaadanto/2019/470). Nhiều người hay nhầm có thẻ cư trú vĩnh viễn là được miễn, nhưng quy định này xét theo quốc tịch chứ không xét theo loại thẻ cư trú.
+
+Bạn chỉ được miễn giấy phép khi rơi vào một trong các trường hợp: có thêm quốc tịch EU/ETA, mua chung với vợ, chồng hoặc bạn đời mang quốc tịch EU/ETA, hoặc mua lại từ bố mẹ, con hay vợ chồng. Riêng công dân Nga và Belarus thuộc diện bị cấm mua bất động sản có đất, trừ một số ngoại lệ theo luật.
+
+Bạn có thể nộp đơn qua cổng trực tuyến của Bộ, gửi email hoặc gửi bưu điện theo [trang hướng dẫn xin phép mua bất động sản của Bộ Quốc phòng Phần Lan](https://defmin.fi/luvat-ja-asiointi/kiinteistonostajien-luvat), trên đó có sẵn biểu mẫu tiếng Anh. Lệ phí xử lý là **210 EUR** cho mỗi mã đất nếu thanh toán trực tuyến, hoặc **280 EUR** nếu chọn nhận hoá đơn, và **khoản phí này không được hoàn lại**.
+
+Bạn được phép nộp đơn trước khi mua hoặc muộn nhất **2 tháng** sau ngày ký hợp đồng, nhưng nên làm trước để tránh rủi ro. **Nếu mua xong rồi mới bị từ chối giấy phép, bạn buộc phải bán lại mảnh đất trong vòng 6 tháng** kể từ ngày quyết định có hiệu lực, quá hạn nhà nước sẽ đưa ra đấu giá. Trường hợp không đồng ý với quyết định từ chối, bạn có quyền kháng cáo lên toà hành chính.
+
+## Tìm đất và tham khảo giá
 
 ![Người dân có thể tìm tiếm thông tin mua bán đất trên mạng](/wp-content/uploads/2026/06/thong-tin-mua-ban-tren-mang.webp "Người dân có thể tìm tiếm thông tin mua bán đất trên mạng")
 
-### 1. Etuovi.com
+Đất nông nghiệp ở Phần Lan được rao bán công khai trên hai trang bất động sản lớn là etuovi.com và oikotie.fi, nơi bạn có thể lọc theo diện tích, khu vực và loại đất. Thỉnh thoảng đất nông nghiệp cũng xuất hiện trên sàn đấu giá huutokaupat.com khi tài sản bị mang ra phát mãi; nếu định theo dõi kênh này, bạn nên đọc thêm bài [mua nhà phát mãi ở Phần Lan](/nha-phat-mai-phan-lan/) để nắm trước cách vận hành và rủi ro của đấu giá.
 
-Etuovi là cổng bất động sản lớn nhất Phần Lan và điểm khởi đầu hợp lý nhất. Vào mục **Maatilat ja metsätilat** hoặc tìm theo từ khoá **pelto** để lọc đất canh tác.
+Về mặt bằng giá, theo [bài thống kê thị trường đất năm 2025 của tạp chí Taloustaito](https://www.taloustaito.fi/Rahat/2026/metsa-kavi-kaupaksi-ja-kallistui--pellon-hinta-kaantyi-laskuun-2025/), giá trung vị ruộng canh tác toàn quốc khoảng **8.600 EUR/ha**, giảm 5% trên tổng số 807 giao dịch. Giá chênh lệch rất mạnh giữa các vùng: Varsinais-Suomi ở mức khoảng **12.000 EUR/ha**, trong khi Kainuu chỉ khoảng **2.300 EUR/ha** nhưng cả năm cũng chỉ có 8 giao dịch.
 
-Mỗi listing thường có: diện tích (hehtaari — ha), loại đất (pelto / metsä / sekakiinteistö), mã địa chính (kiinteistötunnus), tình trạng hợp đồng thuê hiện có, và mức giá yêu cầu. Nhiều lô đất bán kèm **vuokrasopimus** (hợp đồng thuê) đang còn hiệu lực — người mua tiếp quản vai trò chủ đất, bên thuê tiếp tục canh tác và trả tiền thuê hàng năm.
-
-**Giá tham khảo 2025 (nguồn: Maanmittauslaitos):** Median toàn quốc khoảng 8.600 EUR/ha. Rẻ nhất ở Lapland ~2.900 EUR/ha. Đắt nhất ở Varsinais-Suomi ~12.100 EUR/ha. Bốn tỉnh (Varsinais-Suomi, Satakunta, Pohjanmaa, Uusimaa) đã vượt ngưỡng 10.000 EUR/ha.
-
-🔗 [etuovi.com](https://www.etuovi.com)
-
-### 2. Oikotie.fi
-
-Oikotie thuộc tập đoàn Sanoma, là nền tảng bất động sản lớn thứ hai. Vào mục **Kiinteistöt → Maatilat** để xem danh sách tương ứng.
-
-Oikotie thường có nhiều listing do chủ tư nhân tự đăng (ei välittäjää — không qua môi giới), đôi khi giá thực tế hơn. Bộ lọc theo diện tích, tỉnh, và loại đất tương đương Etuovi.
-
-🔗 [oikotie.fi](https://asunnot.oikotie.fi/myytavat-metsatilat-ja-maatilat)
-
-### 3. Huutokaupat.com
-
-Đây là nền tảng đấu giá phát mãi do Ulosottolaitos (Cơ quan Thi hành án) vận hành. Đất nông nghiệp xuất hiện ở đây khi chủ cũ mất khả năng trả nợ và tài sản bị tịch biên. Giá khởi điểm thường thấp hơn thị trường tự do.
-
-Cần lưu ý: mua qua huutokaupat.com không đi kèm bảo hành tình trạng pháp lý như giao dịch thông thường. Các nghĩa vụ đang đăng ký trên đất (kiinnitys, panttioikeus) phải kiểm tra kỹ trước khi đặt giá.
-
-🔗 [huutokaupat.com](https://www.huutokaupat.com)
-
-## Kiểm tra thông tin và quy hoạch
+## Kiểm tra hợp đồng thuê và quy hoạch
 
 ![Cần kiểm tra trước quy hoạch trước khi mua](/wp-content/uploads/2026/06/kiem-tra-quy-hoach.webp "Cần kiểm tra trước quy hoạch trước khi mua")
 
-### Tra mã địa chính
+Trước khi chốt giá, bạn cần kiểm tra xem mảnh đất có đang gắn với hợp đồng cho thuê canh tác (vuokrasopimus) hay không. Nếu đất đang có người thuê, bạn phải nắm rõ thời hạn còn lại và điều khoản hợp đồng để biết khi nào mình mới được tự canh tác hoặc sử dụng đất theo kế hoạch riêng.
 
-Mỗi lô đất ở Phần Lan có mã **kiinteistötunnus** gồm 14 chữ số. Dùng mã này để tra trên Maanmittauslaitos:
+Song song đó, bạn nên kiểm tra quy hoạch (kaava) của lô đất vì nó quyết định đất chỉ được dùng làm nông nghiệp hay có thể xin phép xây dựng thêm công trình. Thay vì tự đoán qua tin rao bán, cách chắc chắn nhất là liên hệ trực tiếp phòng quy hoạch của xã hoặc thành phố nơi có đất để hỏi rõ tình trạng hiện tại của lô đất đó.
 
-- **Kiinteistötietopalvelu**: xem ranh giới, diện tích chính xác, lịch sử sở hữu, và các quyền đang đăng ký trên đất (kiinnitys, erityiset oikeudet)
-- **Karttapaikka**: xem ranh giới thực địa trên bản đồ, loại đất, địa hình
+## Ký hợp đồng, nộp thuế và đăng ký sở hữu
 
-🔗 [maanmittauslaitos.fi](https://www.maanmittauslaitos.fi)
+Khi đã thống nhất điều kiện với bên bán, hai bên tiến hành ký hợp đồng mua bán (kauppakirja) theo một trong hai cách. Nếu ký hợp đồng giấy trực tiếp, giao dịch cần có mặt người chứng thực mua bán bất động sản (kaupanvahvistaja) với mức phí **143 EUR** cộng chi phí đi lại theo [trang thông tin về chứng thực giao dịch của thành phố Helsinki](https://www.hel.fi/fi/kaupunkiymparisto-ja-liikenne/tontit-ja-rakentamisen-luvat/tonttiasioiden-hoitaminen/kiinteistonmuodostus-ja-kaupanvahvistus/kaupanvahvistus). Nếu hai bên giao dịch trực tuyến qua Property Transaction Service của Maanmittauslaitos, bạn không cần thuê người chứng thực và cũng không phải nộp đơn đăng ký sở hữu riêng sau đó.
 
-### Đọc bản quy hoạch (kaava)
+Sau khi ký, bạn cần khai và nộp thuế chuyển nhượng (varainsiirtovero) ở mức **3%** giá mua theo [trang hướng dẫn thuế chuyển nhượng của Cơ quan Thuế Phần Lan](https://www.vero.fi/en/individuals/property/transfer-tax/). **Thuế phải được khai và nộp trước khi xin đăng ký quyền sở hữu**, theo đúng quy trình tại [hướng dẫn nộp thuế khi mua bất động sản có đất trên Vero](https://www.vero.fi/en/individuals/property/transfer-tax/buying_real_propert/). Nếu hai vợ chồng mua chung một lô đất, mỗi người phải tự khai phần thuế của mình riêng.
 
-Quy hoạch quyết định bạn được làm gì trên mảnh đất ngoài việc canh tác. Ba cấp chính:
+Bước cuối là nộp đơn đăng ký quyền sở hữu (lainhuuto) cho cơ quan địa chính trong vòng **6 tháng** kể từ ngày ký hợp đồng, lệ phí là **172 EUR**. Bạn có thể xem chi tiết cách nộp tại [trang đăng ký quyền sở hữu bất động sản của Maanmittauslaitos](https://www.maanmittauslaitos.fi/en/real-property/property-owners/apply-registration-property-ownership).
 
-**Yleiskaava** (quy hoạch tổng thể): Đất ghi ký hiệu **M** (maatalousalue) là thuần đất canh tác, hạn chế xây dựng. Ghi **AT** hoặc **AO** thì khu vực đó đã được định hướng cho nhà ở nông thôn.
+## Bảng ước tính chi phí cho lô đất 5 ha
 
-**Asemakaava** (quy hoạch chi tiết): Chủ yếu áp dụng khu đô thị. Nếu lô đất nằm trong vùng có asemakaava, mục đích sử dụng đất có thể đã được chỉ định khác hoàn toàn.
+Để dễ hình dung số tiền thực tế ngoài giá đất, dưới đây là bảng tính mẫu cho một lô ruộng 5 ha theo mức giá trung vị năm 2025 (**8.600 EUR/ha**), giả sử bạn ký giấy qua người chứng thực và trả phí giấy phép trực tuyến.
 
-**Rantakaava** (quy hoạch ven bờ): Áp dụng cho đất tiếp giáp hồ hoặc biển, thường có hạn chế xây dựng riêng.
-
-Để tra kaava của lô đất cụ thể, liên hệ **phòng kế hoạch đô thị (kaavoitusosasto)** của địa phương nơi đất tọa lạc.
-
-> **Checklist trước khi ký bất cứ thứ gì**
->
-> ☐ Loại đất trong hệ thống địa chính là gì? (Pelto / Metsä / Tontti?)\
-> ☐ Có hợp đồng thuê (vuokrasopimus) đang chạy không? Thời hạn còn bao lâu?\
-> ☐ Có khoản kiinnitys hay nghĩa vụ nào đang đăng ký trên đất không?\
-> ☐ Đất có nằm trong vùng bảo tồn hoặc hạn chế canh tác không?\
-> ☐ Ký hiệu quy hoạch trong yleiskaava là gì?
-
-## Quy trình mua và sang tên
-
-### Bước 0 — Xin phép Bộ Quốc phòng (bắt buộc với người ngoài EEA)
-
-Theo Laki eräiden kiinteistönhankintojen luvanvaraisuudesta (470/2019, cập nhật 2023, sửa đổi gần nhất 15.7.2025), công dân ngoài EU/EEA — bao gồm người Việt mang quốc tịch Việt Nam thuần tuý — phải **xin phép từ Bộ Quốc phòng Phần Lan (puolustusministeriö)** khi mua kiinteistö (bất kỳ loại bất động sản nào, kể cả đất nông nghiệp).
-
-**Thời hạn nộp đơn:** Trước khi ký kauppakirja hoặc **trong vòng 2 tháng sau khi ký**. Nên xin trước khi ký để tránh rủi ro bị từ chối sau khi giao dịch đã xảy ra. Nếu bị từ chối, người mua phải bán lại đất trong vòng 1 năm.
-
-**Lưu ý quan trọng:** Việc chưa có quyết định từ Bộ Quốc phòng không ngăn cản việc ký kauppakirja hoặc nộp lainhuutohakemus — lainhuuto vẫn được cấp trong thời gian chờ. Nhưng nếu cuối cùng bị từ chối, nghĩa vụ bán lại vẫn phát sinh.
-
-**Ngoại lệ không cần xin phép:**
-
-- Đã có quốc tịch Phần Lan hoặc quốc tịch EU/EEA
-- Đã có **pysyvä EU-oleskelulupa** (EU long-term residence permit) do Phần Lan cấp
-- Quốc tịch Nga và Belarus hiện bị cấm hoàn toàn (không được xét duyệt kể từ 15.7.2025)
-
-**Cách nộp đơn:** Gửi email tới **[kirjaamo@defmin.fi](mailto:kirjaamo@defmin.fi)** hoặc bưu điện tới Puolustusministeriö, PL 31, 00131 Helsinki. Mẫu đơn có trên website Bộ Quốc phòng. Đơn cần ghi rõ thông tin các bên, kiinteistötunnus của lô đất, và mục đích sử dụng dự kiến.
-
-**Liên hệ tư vấn trước:** [ulkomaalaisomistus@defmin.fi](mailto:ulkomaalaisomistus@defmin.fi) hoặc 0295 140 090 (thứ Hai đến thứ Sáu 10:00–14:00, hỗ trợ tiếng Anh).
-
-🔗 [defmin.fi — Lupa kiinteistökauppoihin](https://www.defmin.fi/ajankohtaista/eu-_ja_eta-alueiden_ulkopuolisten_ostajien_lupa_kiinteistokauppoihin)
-
-### Bước 1 — Ký esisopimus (không bắt buộc)
-
-Khi đã thống nhất giá, hai bên có thể ký **esisopimus** (hợp đồng sơ bộ) để giữ chỗ. Hợp đồng này cần có mặt **julkinen kaupanvahvistaja** (công chứng viên bất động sản) mới có đầy đủ hiệu lực pháp lý. Tiền đặt cọc thông thường khoảng 10% giá trị giao dịch.
-
-### Bước 2 — Ký kauppakirja chính thức
-
-**Kauppakirja** là hợp đồng mua bán bất động sản chính thức. Bắt buộc phải ký trực tiếp trước **julkinen kaupanvahvistaja** — không thể ký online, không thể gửi qua bưu điện.
-
-Hợp đồng phải ghi rõ: kiinteistötunnus, giá bán, thời điểm bàn giao, điều kiện thanh toán, và toàn bộ ràng buộc pháp lý đang tồn tại trên đất. Nếu người mua là công dân ngoài EEA, kauppakirja cũng cần có ghi chú về nghĩa vụ xin phép Bộ Quốc phòng.
-
-Tìm julkinen kaupanvahvistaja qua các ngân hàng lớn (OP, Nordea, S-Pankki đều cung cấp dịch vụ này) hoặc tra trên cổng thông tin Bộ Tư pháp Phần Lan.
-
-🔗 [oikeusministerio.fi](https://oikeusministerio.fi)
-
-### Bước 3 — Đóng varainsiirtovero (thuế chuyển nhượng)
-
-Thuế chuyển nhượng bất động sản kiinteistö tại Phần Lan là **3%** tính trên giá mua (áp dụng từ ngày 12.10.2023, thấp hơn mức 4% trước đó). Để so sánh, mua căn hộ dạng asunto-osakeyhtiö chỉ là 1,5%.
-
-**Thời hạn:** Phải nộp trước khi Maanmittauslaitos xử lý hồ sơ lainhuutohakemus, và **không muộn hơn 6 tháng** kể từ ngày ký kauppakirja.
-
-Nộp và thanh toán qua cổng **OmaVero** trên vero.fi.
-
-\[INTERNAL LINK: “thuế và phí khi mua bất động sản Phần Lan” → /tai-lieu/thue-phi-mua-nha-phan-lan\]
-
-🔗 [vero.fi — OmaVero](https://www.vero.fi)
-
-### Bước 4 — Nộp lainhuutohakemus (đăng ký sang tên)
-
-**Lainhuutohakemus** là đơn đăng ký quyền sở hữu chính thức vào hệ thống địa chính quốc gia. Phải nộp trong vòng **6 tháng** kể từ ngày ký kauppakirja. Nộp trễ phát sinh phí phạt tăng dần theo từng 6 tháng (tối đa 100% giá trị thuế).
-
-Nộp online qua cổng dịch vụ Maanmittauslaitos. **Phí xử lý: 172 EUR** (áp dụng từ 1.11.2024).
-
-🔗 [maanmittauslaitos.fi/asioi-verkossa](https://www.maanmittauslaitos.fi/asioi-verkossa)
-
-## Lưu ý riêng cho người Việt
-
-### Hợp đồng thuê đất kế thừa sang chủ mới
-
-Nếu lô đất đang có vuokrasopimus, hợp đồng đó được kế thừa tự động sang chủ mới theo luật Phần Lan. Không thể đơn phương chấm dứt trước kỳ hạn trừ khi có lý do pháp lý rõ ràng. Đây vừa là lợi thế (dòng thu nhập ngay), vừa là ràng buộc quan trọng nếu bạn có kế hoạch tự canh tác.
-
-### Trợ cấp nông nghiệp EU không tự động theo đất
-
-Sở hữu pelto không đồng nghĩa với việc nhận **maataloustuki** (trợ cấp nông nghiệp EU). Trợ cấp này gắn với người trực tiếp canh tác (viljelijä) và yêu cầu đăng ký riêng với cơ quan nông nghiệp. Trong mô hình mua đất cho thuê, bên thuê là người nhận trợ cấp, bạn nhận tiền thuê đất hàng năm.
-
-### Không xây dựng trước khi có quyết định từ Bộ Quốc phòng
-
-Nếu thuộc diện phải xin phép, tuyệt đối không khởi công xây dựng hay cải tạo bất cứ công trình nào trên đất trước khi có quyết định chấp thuận. Nếu bị từ chối, nhà nước chỉ hoàn lại chi phí thiết yếu của giao dịch — không bồi thường các khoản đầu tư tự chọn trên đất.
-
-## Tổng hợp chi phí ước tính
-
-| Khoản mục | Mức phí | Thời hạn |
+| Khoản mục | Chi phí | Lưu ý |
 | --- | --- | --- |
-| Varainsiirtovero (thuế chuyển nhượng) | **3%** giá mua | Trước lainhuuto, tối đa 6 tháng |
-| Phí lainhuutohakemus | **172 EUR** | Trong vòng 6 tháng |
-| Phí julkinen kaupanvahvistaja | ~120–200 EUR | Ngày ký hợp đồng |
-| Phí môi giới LKV | Thường do bên bán trả |  |
-| Lupa puolustusministeriöltä (nếu áp dụng) | Miễn phí | Trước hoặc trong 2 tháng sau ký |
+| Giá mua đất (5 ha x 8.600 EUR) | 43.000 EUR | Tính theo giá trung vị toàn quốc năm 2025 |
+| Thuế chuyển nhượng (3%) | 1.290 EUR | Khai và nộp trước khi đăng ký sở hữu |
+| Lệ phí đăng ký sở hữu (lainhuuto) | 172 EUR | Hạn nộp trong 6 tháng kể từ ngày ký |
+| Phí người chứng thực (kaupanvahvistaja) | 143 EUR | Chưa gồm tiền đi lại; không tốn nếu ký trực tuyến |
+| Phí giấy phép Bộ Quốc phòng | 210 EUR | Mức trả trực tuyến (280 EUR nếu nhận hoá đơn) |
+| Tổng thuế và phí giao dịch | 1.815 EUR | Tính cho 1 mã đất, chưa gồm tiền đi lại của người chứng thực |
 
-Mua đất nông nghiệp ở Phần Lan là giao dịch khả thi; nhưng với người Việt ngoài EEA, bước xin phép Bộ Quốc phòng cần xử lý chủ động từ đầu, không nên để sau. Nắm rõ tình trạng pháp lý cá nhân, kiểm tra kỹ quy hoạch và các nghĩa vụ gắn với lô đất trước khi ký là ba nguyên tắc không thể bỏ qua.
+Nếu khu đất 5 ha bạn mua tách thành nhiều mã đất khác nhau, lệ phí xin phép **210 EUR** sẽ nhân lên theo từng mã đất. Ngược lại, nếu ký trực tuyến qua dịch vụ của Maanmittauslaitos, bạn bớt được khoản **143 EUR** và tiền đi lại cho người chứng thực.
+
+*Kiểm tra lần cuối: 26/12/2026.* Thông tin trong bài chỉ mang tính tham khảo; trước khi đặt cọc hoặc ký hợp đồng, bạn nên xác nhận lại quy định trực tiếp với Bộ Quốc phòng Phần Lan, Cơ quan Thuế (Vero), Maanmittauslaitos và phòng quy hoạch của xã hoặc thành phố nơi có đất.

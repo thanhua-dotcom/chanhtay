@@ -1,149 +1,63 @@
 ---
-title: "Nhà phát mãi Phần Lan: Cơ hội và rủi ro cần biết"
-seoTitle: "Nhà Phát Mãi Phần Lan: Cơ Hội và Rủi Ro Cần Biết!"
-description: "Nhà phát mãi tại Phần Lan rẻ hơn thị trường, nhưng đi kèm những rủi ro mà không ai in vào hợp đồng. Đọc trước khi xuống tiền"
+title: "Mua nhà phát mãi ở Phần Lan: rẻ hơn nhưng dễ mất gì?"
+seoTitle: "Mua nhà phát mãi ở Phần Lan: rủi ro và việc cần kiểm tra"
+description: "Nhà phát mãi ở Phần Lan hợp với người có sẵn tiền và chịu đọc hồ sơ. Ba rủi ro lớn, thuế phải trả, quyền khiếu nại và việc cần làm trước khi trả giá."
 date: 2026-05-12T16:52:26+00:00
-updated: 2026-05-12T16:52:26+00:00
+updated: 2026-12-26T08:00:00+00:00
 tags: [loi-song]
 cover: /wp-content/uploads/2026/05/Danh-sach-nha-phat-mai.webp
 guid: https://chanhtay.top/?p=28
 ---
 
-Có một kênh ít người Việt để ý: **nhà phát mãi qua đấu giá thi hành án**.\
-Rẻ hơn? Đôi khi đúng. Nhưng đi kèm những điều không in trong hợp đồng — và không có đường quay lại sau khi trả tiền xong.
+Mua nhà phát mãi (nhà thi hành án) ở Phần Lan có thể rẻ hơn mặt bằng chung, hợp với người có sẵn tiền mặt, quen đọc hồ sơ nhà đất và chấp nhận rủi ro sửa chữa. Kênh này không hợp với người mua nhà lần đầu cần sự chắc chắn hoặc phụ thuộc hoàn toàn vào vay ngân hàng. Đổi lại mức giá dễ chịu hơn, bạn phải đối mặt với ba rủi ro lớn: nợ chung của tòa nhà, khó xem kỹ hiện trạng và áp lực chuẩn bị tiền trong thời hạn ngắn.
 
-> Xem thêm: [Nên mua nhà hay thuê nhà Phần Lan?](/mua-hay-thue-nha-o-phan-lan/)
+Nếu bạn vẫn đang cân nhắc chuyện mua nhà hay ở thuê nói chung, có thể đọc thêm [bài so sánh mua hay thuê nhà ở Phần Lan](/mua-hay-thue-nha-o-phan-lan/) trước khi tính tới nhà đấu giá.
 
 <!-- mục lục -->
 
-## Nhà Phát Mãi Hoạt Động Như Thế Nào Tại Phần Lan
+## Nhà thi hành án bán thế nào, được gì và mất gì
 
-Khi một người không trả được nợ — vay ngân hàng, nợ thuế, nợ taloyhtiö — cơ quan thi hành án **Ulosottolaitos** có quyền tịch biên tài sản để thu hồi nợ. Quá trình này gọi là **ulosotto**
+Theo [Luật Thi hành án Ulosottokaari trên Finlex](https://www.finlex.fi/fi/lainsaadanto/2007/705) (chương 4 mục 24), khi con nợ mất khả năng trả, cơ quan thi hành án Ulosottolaitos sẽ tịch biên theo thứ tự: tiền và lương trước, rồi tới động sản khác, bất động sản, cuối cùng mới đến tài sản người nợ cần làm chỗ ở thường xuyên hoặc kiếm sống. Nhà ở vì vậy thường là tài sản bị đem bán sau cùng, dù thứ tự này có thể thay đổi trong một số trường hợp.
+
+Tài sản được rao công khai trên [mục nhà thi hành án của Huutokaupat.com](https://huutokaupat.com/ilmoittaja/ulosotto). Ngày 26/12/2026, trang này có 148 tin đủ loại từ đồ đạc, xe cộ tới nhà ở; chẳng hạn một căn 1 phòng 30 m2 ở trung tâm Kuopio đang dừng ở mức **17.500 EUR**, nhưng đây chưa phải giá chốt và chưa nêu phần nợ chung của tòa nhà.
 
 ![tài liệu bán nhà](/wp-content/uploads/2026/05/tai-lieu-ban-nha.webp "Ảnh tài liệu bán nhà")
 
-Điều ít người biết: **nhà ở thực tế là tài sản bị tịch biên cuối cùng**.Trước đó, Ulosottolaitos sẽ bán xe, thuyền, và các tài sản động sản khác. Chỉ khi không còn phương án nào khác, căn nhà đang ở mới bị đưa ra bán. Điều này phản ánh một nguyên tắc bảo vệ con nợ khá mạnh trong luật Phần Lan.
+Điểm được lớn nhất là giá khởi điểm đôi khi thấp hơn thị trường và quy trình có cơ quan nhà nước giám sát. Bù lại, bạn mất khá nhiều sự chủ động so với mua nhà thường. Theo [điều kiện đấu giá chung của Ulosottolaitos](https://ulosottolaitos.fi/ulosoton-yleiset-huutokauppaehdot/), mức giá thấp rõ rệt so với giá địa phương sẽ không được chấp nhận dù bạn là người trả cao nhất. Nếu chủ cũ vẫn còn ở trong nhà sau khi bán, bạn phải yêu cầu chấp hành viên đứng ra buộc họ dọn đi.
 
-Khi phải bán nhà, tài sản được đưa lên đấu giá công khai — chủ yếu qua nền tảng **[huutokaupat.com](https://huutokaupat.com/ilmoittaja/ulosotto)**,trang đấu giá chính thức do Ulosottolaitos sử dụng. Một số trường hợp có thể được giao cho môi giới bất động sản thay vì đấu giá trực tuyến.
+Về thuế, mua nhà thi hành án vẫn đóng thuế chuyển nhượng (varainsiirtovero) như giao dịch thông thường. Theo [hướng dẫn thuế chuyển nhượng của Vero](https://www.vero.fi/en/individuals/property/transfer-tax/), mức thuế là **1,5%** cho căn hộ chung cư và **3%** cho nhà có đất; chính sách miễn thuế cho người mua nhà lần đầu đã kết thúc từ **1/1/2024**.
 
-Thời gian đấu giá thường kéo dài **2–4 tuần**. Mỗi lần có bid mới trong 3 phút cuối, thời hạn tự động gia hạn thêm 3 phút — tránh tình trạng “sniping” vào phút chót.
+## Ba rủi ro lớn khi xuống tiền
 
-> **Lưu ý quan trọng:** Sau khi đấu giá kết thúc, nhân viên thi hành án sẽ **quyết định riêng** có chấp nhận mức giá cao nhất hay không. Việc thắng đấu giá không đồng nghĩa giao dịch chắc chắn thành công. Xem thêm điều khoản chính thức tại: **[ulosottolaitos.fi](https://www.ulosottolaitos.fi/ulosoton-yleiset-huutokauppaehdot/)**.
-
-> **📌 Bối cảnh thị trường:** Giá nhà Phần Lan đã giảm\
-> hơn 10% so với đỉnh năm 2022 — mức giảm lớn nhất kể từ cuộc khủng\
-> hoảng kinh tế đầu thập niên 1990 — sau chu kỳ lãi suất tăng mạnh.\
-> Trong bối cảnh đó, nhà phát mãi xuất hiện nhiều hơn và có thể thấp\
-> hơn định giá thị trường ở một số trường hợp cụ thể.
->
-> *Nguồn: [Bank of Finland Bulletin, 2024](https://www.bofbulletin.fi/en/2024/2/finland-s-housing-market-has-very-swiftly-come-to-a-standstill/)*
-
-## Cơ Hội Thực Sự Của Nhà Phát Mãi
-
-**Giá khởi điểm có thể thấp hơn thị trường.**\
-Mức giá đặt cọc ban đầu trên huutokaupat.com nhiều khi thấp hơn định giá thực tế — tùy khu vực, loại tài sản và mức độ cạnh tranh từng phiên. Không có con số cố định, vì giá cuối phụ thuộc hoàn toàn vào số lượng người tham gia đấu giá.
-
-![khách hàng ký mua nhà](/wp-content/uploads/2026/05/ky-tai-lieu-mua-nha.webp "Ảnh khách hàng ký mua nhà")
-
-**Quy trình minh bạch, có giám sát pháp lý.**\
-Toàn bộ quá trình do Ulosottolaitos giám sát theo **[Ulosottokaari — Bộ luật thi hành án Phần Lan](https://finlex.fi/fi/laki/ajantasa/2007/20070705)**.\
-Tài liệu bán hàng (sales brochure) được đính kèm công khai, bao gồm thông tin diện tích, tình trạng nhà, và các khoản liên quan.
-
-**Ít cạnh tranh hơn so với thị trường tự do.**\
-Đa số người mua nhà thông thường không biết đến kênh này, hoặc ngại quy trình. Điều đó tạo khoảng trống cho người chuẩn bị kỹ.
-
----
-
-## Những Rủi Ro cần biết
-
-### 1. Nợ Taloyhtiö — Người Mua Có Thể Phải Gánh
-
-Tại Phần Lan, mua căn hộ trong chung cư (asunto-osake) là mua **cổ phần** của tòa nhà, không phải căn hộ thuần túy. Khi chủ cũ có vastikerästit (nợ phí quản lý chưa trả), người mua mới có thể phải chịu trách nhiệm — nhưng **không phải vô hạn**.
+Rủi ro đầu tiên là nợ chung của tòa nhà (yhtiölaina). Khi mua căn hộ chung cư, bạn mua cổ phần công ty nhà ở và nhận luôn phần nợ chung chia theo cổ phần đó. Giá trả trong phiên đấu thường chưa gồm khoản này, nên bạn phải nhìn vào giá không nợ (velaton hinta) trên giấy xác nhận của ban quản lý (isännöitsijäntodistus) để biết số tiền thật phải gánh. Riêng tiền phí quản lý (vastike) chủ cũ chưa đóng, cơ quan thi hành án sẽ thông báo trước và người mua không phải chịu khoản nào ngoài danh sách đã báo. Điểm này khác với mua căn hộ thường theo [Luật Công ty nhà ở trên Finlex](https://www.finlex.fi/fi/lainsaadanto/2009/1599), nơi người mua mới chịu tối đa bằng phí của tháng chuyển nhượng cộng **5 tháng trước đó**.
 
 ![người đứng xem 1 căn hộ phát mãi](/wp-content/uploads/2026/05/nguoi-dung-xem-can-ho-phat-mai.webp "Ảnh người đứng xem 1 căn hộ phát mãi")
 
-Theo Luật Asunto-osakeyhtiölaki, trách nhiệm của người mua mới được giới hạn ở mức tối đa bằng tổng phí quản lý của **tháng chuyển nhượng cộng 5 tháng trước đó** — tức tối đa khoảng 6 tháng vastike.
-
-Tuy nhiên, taloyhtiö còn có thể có các khoản **yhtiölaina** (vay tập thể cho sửa chữa lớn như thay ống nước, cải tạo mặt ngoài) mà người mua mới kế thừa theo cổ phần. Khoản này không hiển thị trong giá đấu giá mà nằm trong **velaton hinta** (giá không nợ) của tài liệu bán hàng.
-
-**→ Luôn kiểm tra mục velaton hinta và isännöitsijäntodistus trước khi đặt giá.**
-
-Đọc thêm về isännöitsijäntodistus:\
-**[Yle — Isännöitsijäntodistus paljastaa asunnon velat](https://yle.fi/aihe/artikkeli/2020/03/15/isannoitsijantodistus-paljastaa-asunnon-velat-ja-korjaustarpeen)**
-
-### 2. Không Được Xem Nhà — Hoặc Xem Rất Hạn Chế
-
-Trong nhiều trường hợp phát mãi, chủ nhà cũ vẫn đang ở trong nhà hoặc nhà đang bị khóa. Việc tổ chức xem nhà phụ thuộc hoàn toàn vào Ulosottolaitos. Nếu không có ai đăng ký xem trước hạn chót, lịch xem sẽ không được tổ chức.
+Rủi ro thứ hai là khó xem kỹ nhà. Do chủ cũ có thể vẫn đang sinh sống bên trong hoặc nhà bị khóa, lịch mở cửa phụ thuộc vào cơ quan thi hành án và thường hạn chế hơn mua qua môi giới. Đặt giá chỉ dựa vào ảnh chụp và vài trang mô tả rất dễ hụt, nhất là với nhà cũ cần sửa lớn.
 
 ![Một tòa chung cư cũ tại Phần Lan](/wp-content/uploads/2026/05/toa-chung-cu-cu-phan-lan.webp "Một tòa chung cư cũ tại Phần Lan")
 
-Nếu không có lịch xem nhà chính thức, bạn đặt giá dựa trên ảnh và mô tả trong tài liệu bán hàng — không hơn. Đây là rủi ro thực sự, đặc biệt với nhà cũ hoặc đã bỏ không lâu ngày.
-
-### 3. Không Có Quyền Khiếu Nại Lỗi Ẩn Sau Khi Mua
-
-Mua nhà qua ulosotto không được bảo vệ bởi Asuntokauppalaki (Luật giao dịch nhà ở thông thường). Giao dịch tuân theo **Ulosottokaari**, trong đó Ulosottolaitos không chịu trách nhiệm về tình trạng tài sản.
-
-Phát hiện mái dột, hệ thống điện hỏng, hay nền móng có vấn đề sau khi nhận nhà — bạn tự chịu. Nguyên tắc là: **người mua chịu trách nhiệm kiểm tra trước khi đấu giá.**
-
-### 4. Thuế Chuyển Nhượng Không Được Miễn
-
-Khi mua nhà qua đấu giá phát mãi, bạn vẫn phải nộp **varainsiirtovero** (thuế chuyển nhượng):
-
-- **2%** trên velaton hinta với asunto-osake (căn hộ chung cư)
-- **3%** trên giá trị bất động sản với omakotitalo (nhà riêng/đất)
-
-Người mua nhà lần đầu (ensiasunnon ostaja) vẫn có thể được miễn nếu đáp ứng các điều kiện theo quy định của **[Verohallinto](https://www.vero.fi/henkiloasiakkaat/omaisuus/varainsiirtovero/)**.
-
-### 5. Giá Đấu Có Thể Leo Thang Bất Ngờ
-
-Nhà phát mãi ở vị trí tốt thường thu hút nhiều người đấu giá. Cơ chế gia hạn 3 phút khiến phiên đấu giá có thể kéo dài nhiều giờ, và giá cuối đôi khi chỉ thấp hơn thị trường một chút.
-
-Đặt **giới hạn giá tối đa từ trước** và không phá vỡ giới hạn đó — đây là nguyên tắc căn bản khi tham gia bất kỳ phiên đấu giá nào.
-
-> **⚠️ Ràng buộc pháp lý:** Mọi bid đặt ra đều\
-> **có giá trị pháp lý bắt buộc**. Nếu thắng đấu giá\
-> mà không thanh toán, bạn có thể phải bồi thường chênh lệch giữa\
-> giá bạn đấu và giá bán lại thấp hơn ở phiên tiếp theo — theo\
-> Điều 25, Chương 5 của Ulosottokaari.
-
-## Ngân Hàng Có Cho Vay Mua Nhà Phát Mãi Không?
-
-Câu trả lời là **có thể — nhưng phức tạp hơn**.
-
-Ngân hàng Phần Lan thường yêu cầu thẩm định tài sản trước khi duyệt vay. Với nhà phát mãi, thời gian đấu giá ngắn và việc xem nhà bị hạn chế khiến quy trình thẩm định khó thực hiện kịp tiến độ.
+Rủi ro thứ ba là tiền phải sẵn. Theo [thông báo trần vay mua nhà của Finanssivalvonta](https://www.sttinfo.fi/announcement/72171669?publisherId=69817444), từ **30/6/2026** mức vay tối đa là **95%** giá trị tài sản cho mọi người mua, nhưng ngân hàng vẫn có quyền cho vay ít hơn hoặc từ chối nếu không thẩm định kịp nhà đấu giá. Ulosottolaitos có thể cho hạn thanh toán **tối đa 6 tuần** kèm tiền đặt cọc và tính lãi; quyền sở hữu chỉ sang tên khi bạn trả đủ tiền, còn giấy bán được cấp khi giao dịch có hiệu lực. **Nếu trúng đấu giá mà không thanh toán, tài sản sẽ đem đấu giá lại và bạn phải bù phần chênh lệch thấp hơn cùng chi phí tổ chức lại** theo Luật Thi hành án (chương 5 mục 25).
 
 ![Sảnh 1 ngân hàng Phần lan](/wp-content/uploads/2026/05/chi-nhanh-ngan-hang-phan-lan.webp "Sảnh 1 ngân hàng Phần lan")
 
-Thực tế phổ biến hơn: người mua nhà đấu giá **dùng tiền mặt**, hoặc đã có hạn mức vay được duyệt sẵn (pre-approved). Nếu cần vay ngân hàng, hãy liên hệ trước để biết họ có chấp nhận tài sản phát mãi làm tài sản đảm bảo hay không.
+## Hiểu lầm hay gặp: mua rồi không được khiếu nại
 
-Tỷ lệ vay tối đa hiện tại tại Phần Lan (từ tháng 9/2025):\
-**90% giá trị tài sản** với người mua thông thường,\
-**95%** cho người mua nhà lần đầu.
+Nhiều người nghe nói mua nhà thi hành án là chấp nhận hỏng đâu chịu đó, không có quyền khiếu nại. Thực tế thì nhà đúng là bán theo hiện trạng, nhưng nói người mua hoàn toàn mất quyền khiếu nại là chưa chính xác.
 
-Nguồn: **[Expat Finland — Home Loans in Finland](https://www.expat-finland.com/housing/home_loans_in_finland.html)**
+Theo [điều kiện đấu giá chung của Ulosottolaitos](https://ulosottolaitos.fi/ulosoton-yleiset-huutokauppaehdot/), bạn vẫn có thể đòi giảm giá hoặc hủy giao dịch nếu thông tin quan trọng bị cung cấp sai hay thiếu, hoặc tình trạng tài sản tệ hơn đáng kể mức có thể chờ đợi. Khó ở chỗ thủ tục không gọn như mua thường vì bạn phải kháng cáo việc bán lên tòa án. Quyền này chỉ cứu được bạn khi sai lệch nghiêm trọng, nên vẫn phải tự kiểm tra trước khi trả giá.
 
----
+## Giấy phép Bộ Quốc phòng khi mua nhà có đất
 
-## Checklist Trước Khi Tham Gia Đấu Giá
+Nếu bạn nhắm tới nhà riêng có đất (kiinteistö) và không có quốc tịch EU/ETA, bạn bắt buộc phải xin phép theo [hướng dẫn cấp phép của Bộ Quốc phòng Phần Lan](https://defmin.fi/luvat-ja-asiointi/kiinteistonostajien-luvat), kể cả khi đã có thẻ cư trú vĩnh viễn. Hồ sơ cần nộp trước khi mua hoặc muộn nhất **2 tháng** sau đó, lệ phí **210 EUR** cho mỗi mã đất khi trả trực tuyến (**280 EUR** nếu nhận hóa đơn) và không hoàn lại. Bạn được miễn phép nếu mua cổ phần căn hộ chung cư, mua nhà trên đất thuê, hoặc mua chung với vợ, chồng hay bạn đời có quốc tịch EU/ETA. Trường hợp bị từ chối, **bạn phải bán lại trong 6 tháng** kể từ khi quyết định có hiệu lực, quá hạn nhà nước sẽ đưa ra đấu giá; phần thủ tục xin phép chi tiết mình có viết riêng trong [bài về mua đất và giấy phép Bộ Quốc phòng](/mua-dat-nong-nghiep-o-phan-lan/).
 
-- **Đọc kỹ sales brochure** — đặc biệt mục velaton hinta và thông tin nợ taloyhtiö (yhtiölaina)
-- **Kiểm tra isännöitsijäntodistus** — giấy xác nhận từ ban quản lý tòa nhà, nêu rõ phí tồn đọng và kế hoạch sửa chữa lớn.\
-  Lưu ý: giấy này có hiệu lực **tối đa 3 tháng** kể từ ngày cấp
-- **Đăng ký xem nhà** nếu có lịch — không bỏ qua dù bất tiện
-- **Xác định giá trần** trước khi vào phiên và không đấu vượt qua đó
-- **Tính cả varainsiirtovero** (2% hoặc 3%) vào tổng chi phí thực tế
-- **Chuẩn bị tài chính sẵn** — thanh toán thường được yêu cầu trong vài ngày sau khi đấu giá kết thúc và được chấp thuận
-- **Tham khảo luật sư hoặc kiinteistöasiantuntija** (chuyên gia bất động sản) nếu đây là khoản đầu tư lớn
+## Việc cần làm trước khi trả giá
 
----
+![khách hàng ký mua nhà](/wp-content/uploads/2026/05/ky-tai-lieu-mua-nha.webp "Ảnh khách hàng ký mua nhà")
 
-## Phát Mãi Có Phù Hợp Với Bạn Không?
+- Đọc kỹ hồ sơ bán và giấy isännöitsijäntodistus: cộng giá dự kiến trả với phần nợ chung (yhtiölaina) để ra tổng tiền thật, đồng thời xem rõ danh sách phí quản lý tồn đọng do cơ quan thi hành án công bố.
+- Tính đủ các khoản ngoài giá trúng: thuế chuyển nhượng (**1,5%** với căn hộ, **3%** với nhà có đất), phí đăng ký sở hữu lainhuuto **172 EUR** theo [hướng dẫn đăng ký sở hữu của Maanmittauslaitos](https://www.maanmittauslaitos.fi/en/real-property/property-owners/apply-registration-property-ownership) nếu mua nhà có đất, cùng phí xin phép Bộ Quốc phòng nếu thuộc diện phải xin.
+- Hỏi trước ngân hàng nếu cần vay để chắc chắn họ chấp nhận tài sản thi hành án làm bảo đảm và giải ngân kịp hạn **tối đa 6 tuần**.
+- Chốt mức giá trần trước khi tham gia và dừng đúng giới hạn đó; nếu thông tin nhà mù mờ hoặc không kiểm tra được hiện trạng nhà cũ, bỏ qua vẫn an toàn hơn.
 
-Nhà phát mãi **không dành cho người mua nhà lần đầu** muốn an toàn tuyệt đối. Nó phù hợp hơn với người:
-
-- Đã có kinh nghiệm mua bất động sản tại Phần Lan
-- Có nguồn tài chính linh hoạt, không phụ thuộc hoàn toàn vào vay ngân hàng
-- Sẵn sàng chấp nhận rủi ro về tình trạng thực tế của nhà
-- Có thời gian theo dõi thường xuyên trên huutokaupat.com
-
-Nếu bạn kiên nhẫn, chuẩn bị kỹ và không bị cuốn vào cảm xúc đấu giá — đây là một trong những cách hiếm hoi để tiếp cận bất động sản Phần Lan với mức giá khác biệt so với thị trường tự do.
+*Kiểm tra lần cuối: 26/12/2026.* Nội dung trong bài chỉ mang tính tham khảo; trước khi đặt giá, bạn nên đối chiếu trực tiếp quy định mới nhất từ Ulosottolaitos, cơ quan thuế Vero, Bộ Quốc phòng Phần Lan hoặc hỏi luật sư bất động sản.
