@@ -1,13 +1,5 @@
-import { getCollection } from 'astro:content';
-import { moiNhat, tatCa } from '../lib/bai-viet';
-import { sitemapIndex } from '../lib/sitemap';
-export async function GET() {
-  const bai = moiNhat(await tatCa());
-  const trang = new Date(Math.max(+bai, ...(await getCollection('trang')).map((t) => +(t.data.updated ?? t.data.date))));
-  return sitemapIndex([
-    { loc: '/post-sitemap.xml', lastmod: bai },
-    { loc: '/page-sitemap.xml', lastmod: trang },
-    { loc: '/post_tag-sitemap.xml', lastmod: bai },
-    { loc: '/author-sitemap.xml', lastmod: bai },
-  ]);
-}
+import { sitemap, urlBai, urlChuDe, urlTacGia, urlTrang } from '../lib/sitemap';
+
+/** Mọi trang nằm thẳng trong một file: khi còn là chỉ mục, Google chỉ đọc 2 trên 4 sơ đồ con và bỏ sót toàn bộ bài viết.
+ *  Giữ tên file cũ vì địa chỉ này đã gửi cho Google. Các file *-sitemap.xml vẫn mở được. */
+export const GET = async () => sitemap((await Promise.all([urlTrang(), urlBai(), urlChuDe(), urlTacGia()])).flat());

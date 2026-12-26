@@ -118,7 +118,7 @@
 								This KML file contains <xsl:value-of select="count(kml:kml/kml:Document/kml:Folder/kml:Placemark)"/> Locations.
 							</p>
 							<p class="expl">
-								<a href="https://chanhtay.top/sitemap_index.xml">← Chỉ mục Sơ đồ trang web</a>							</p>
+								<a href="https://chanhtay.top/sitemap_index.xml">← Toàn bộ sơ đồ trang web</a>							</p>
 							<table id="sitemap" cellpadding="3">
 								<thead>
 									<tr>
@@ -167,7 +167,7 @@
 							<h1>Sơ đồ trang web XML</h1>
 
 															<p>
-									Sơ đồ trang web XML này được tạo bởi <a href="https://rankmath.com/" target="_blank">Plugin Rank Math WordPress SEO</a>. Đó là những gì công cụ tìm kiếm như Google sử dụng để thu thập dữ liệu và thu thập dữ liệu lại các bài viết/trang/sản phẩm/hình ảnh/lưu trữ trên trang web của bạn.								</p>
+									Danh sách các trang của Chanh Tây để Google và các công cụ tìm kiếm khác đọc.								</p>
 							
 							<p>
 								Tìm hiểu thêm về <a href="http://sitemaps.org" target="_blank">Sơ đồ trang web XML</a>.							</p>
@@ -213,7 +213,7 @@
 									Sơ đồ trang web XML này chứa <strong><xsl:value-of select="count(sitemap:urlset/sitemap:url)"/></strong> URL.								</p>
 
 								<p class="expl">
-									<a href="https://chanhtay.top/sitemap_index.xml">← Chỉ mục Sơ đồ trang web</a>								</p>
+									<a href="https://chanhtay.top/sitemap_index.xml">← Toàn bộ sơ đồ trang web</a>								</p>
 
 								<table id="sitemap" cellpadding="3">
 
