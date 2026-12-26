@@ -42,7 +42,9 @@ export async function hoanThien(html: string) {
 
   html = html
     .replace(/<table>[\s\S]*?<\/table>/g, (t) => `<div class="bg" tabindex="0" role="region" aria-label="Bảng">${t}</div>`)
-    .replace(/<a href="(https:\/\/(?:s\.)?shopee\.[^"]+)"/g, '<a href="$1" rel="sponsored nofollow noopener"');
+    .replace(/<a href="(https:\/\/(?:s\.)?shopee\.[^"]+)"/g, '<a href="$1" rel="sponsored nofollow noopener"')
+    // Trimto là dự án của chủ site: mở tab mới, dofollow, gắn mã để theo dõi khách từ Chanh Tây
+    .replace(/<a href="(https:\/\/trimto\.net\/[^"?#]*)"/g, '<a href="$1?utm_source=chanhtay&amp;utm_medium=referral" target="_blank" rel="noopener"');
 
   return { html, muc };
 }
