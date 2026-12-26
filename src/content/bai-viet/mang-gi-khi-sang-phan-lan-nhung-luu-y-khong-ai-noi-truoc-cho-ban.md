@@ -1,229 +1,72 @@
 ---
-title: "Mang gì khi sang Phần Lan? Những lưu ý không ai nói trước cho bạn"
-seoTitle: "Mang gì khi sang Phần Lan? Lưu ý cần biết trước - Chanh Tây"
-description: "Mang gì khi sang Phần Lan? Đồ điện tử, nồi cơm điện, quần áo giữ nhiệt, thực phẩm được phép mang qua hải quan EU và giấy tờ cần chuẩn bị trước khi đi."
+title: "Mang gì khi sang Phần Lan: đồ nên mang, đồ hải quan cấm"
+seoTitle: "Mang gì khi sang Phần Lan: nên mang, bị cấm - Chanh Tây"
+description: "Sang Phần Lan được mang gì, cấm gì: thịt, sữa bị cấm, trứng tối đa 2 kg, đồ mới mua quá 430 euro phải đóng thuế. Kèm thuốc, đồ điện, quần áo và giấy tờ."
 date: 2026-05-08T02:02:39+00:00
-updated: 2026-05-08T02:02:39+00:00
+updated: 2026-12-26T08:00:00+00:00
 tags: [du-hoc-dinh-cu]
 cover: /wp-content/uploads/2026/05/chuan-bi-hanh-ly-ky-gui.webp
 video: https://www.youtube.com/shorts/GOQctCL83gc
 ---
 
-Ở Phần Lan mới biết, iPhone 17 Pro Max ở Việt Nam giá 38 triệu — sang đây không dưới 44 triệu. Chênh 6 triệu chỉ một chiếc điện thoại. Laptop, tai nghe, phụ kiện công nghệ cũng đắt theo tỷ lệ tương tự.\
-Nếu bạn sắp sang Phần Lan hoặc Bắc Âu, bài này tóm lại những thứ tôi ước có người nói với mình trước khi đóng vali. Tập trung vào phần thực tế: **mua gì ở Việt Nam, mang gì trong hành lý ký gửi, và những thứ hải quan cấm mang qua biên giới**.
+Bay từ ngoài EU sang Phần Lan, bạn chỉ được miễn thuế tối đa **430 EUR** mỗi người cho đồ mua hoặc được tặng mang theo đường hàng không. Với thực phẩm, hải quan cấm thịt, sữa và phần lớn rau củ quả tươi nếu không có giấy kiểm dịch. Bài này gom quy định của hải quan và Cục Thực phẩm để bạn biết món nào nên mang từ Việt Nam, món nào dễ bị giữ ở sân bay và món nào sang đây mua cho nhẹ vali.
 
 <!-- mục lục -->
 
-## Đồ điện tử — đừng tiết kiệm chỗ
+## Mức miễn thuế 430 EUR và đồ điện tử
 
-Đây là khoản tiết kiệm lớn nhất nếu tính theo trọng lượng vali.
+Theo [trang hướng dẫn nhập cảnh của Hải quan Phần Lan (Tulli)](https://tulli.fi/en/individuals/travelling/arriving-in-finland), hành khách bay từ ngoài EU được mang đồ mua hoặc được tặng với tổng giá trị miễn thuế không quá **430 EUR** mỗi người, tính cả đồ bạn đã mở ra dùng ở nước ngoài. Nếu một món có giá vượt **430 EUR**, bạn **phải đi cửa đỏ và đóng thuế cho toàn bộ giá trị món đó**, không phải chỉ phần chênh lệch. Vì vậy, bạn nhớ giữ hóa đơn mua hàng.
 
-Điện thoại, laptop, tai nghe, sạc, phụ kiện — **mang full giáp**. Hàng điện tử ở Phần Lan đắt hơn Việt Nam đáng kể, đặc biệt là sản phẩm Apple và phụ kiện cao cấp. Bộ tai nghe chống ồn, củ sạc nhanh, dây cáp chất lượng — tất cả nên mua ở Việt Nam.
+Du học sinh học toàn thời gian có luật riêng: đồ cá nhân **đã dùng** phục vụ việc học, như máy tính, được miễn thuế; quần áo thì mới cũng được. Đồ mang từ ngoài EU phải khai báo và trình thẻ cư trú hoặc giấy nhập học, theo [trang dành cho du học sinh của Tulli](https://tulli.fi/en/individuals/moving/goods-imported-by-a-student-arriving-in-finland). Người chuyển sang ở lâu dài thì hỏi Tulli về miễn thuế đồ chuyển nhà trước khi bay.
 
-Laptop và điện thoại chạy được bình thường ở Phần Lan, chỉ cần đổi SIM. Adapter laptop hiện đại đều tự chuyển 100–240V nên không cần đổi nguồn.
+Ở Phần Lan mới biết, hồi tháng 5/2026 mình thấy iPhone 17 Pro Max ở Việt Nam giá 38 triệu, sang đây không dưới 44 triệu. Nhiều bạn vì thế muốn mua sẵn điện thoại hoặc laptop mới trước khi đi, nhưng đồ mới mua rất dễ chạm trần **430 EUR** khi qua cửa hải quan. Bạn nên tính trước phần thuế có thể phát sinh thay vì mặc định mang theo là rẻ hơn.
 
-**Sạc dự phòng** đặc biệt cần thiết trong những tháng đầu khi bạn di chuyển nhiều để làm thủ tục — DVV, cảnh sát, ngân hàng. Pin điện thoại hết giữa đường khi đang chờ lịch hẹn không phải tình huống thoải mái.
+Riêng củ sạc nhanh, dây cáp, tai nghe hay pin sạc dự phòng thì gọn nhẹ, đáng chuẩn bị sẵn. Những tháng đầu mới sang, bạn phải đi lại nhiều để làm thủ tục ở DVV, cảnh sát, ngân hàng, hết pin giữa đường khi chờ lịch hẹn khá bất tiện. Lưu ý là pin sạc dự phòng **bắt buộc để hành lý xách tay, không ký gửi**. Bạn có thể tham khảo mẫu tại [trang sản phẩm sạc dự phòng trên Shopee (link tiếp thị)](https://s.shopee.vn/1qYgRh8kRt).
 
-> 🔋 **[Xem Sạc dự phòng giá tốt](https://s.shopee.vn/1qYgRh8kRt)**
+## Thực phẩm được mang, bị giới hạn và bị cấm
 
----
+Quy định thực phẩm từ ngoài EU vào Phần Lan khá chặt và nằm trên [trang hướng dẫn mang thực phẩm cá nhân của Cục Thực phẩm Phần Lan (Ruokavirasto)](https://www.ruokavirasto.fi/en/foodstuffs/instructions-for-consumers/bringing-food-for-private-use/). Nhiều người hay nghĩ cứ đồ khô và có nhãn mác thương mại là qua được, hoặc tưởng trứng bị cấm hoàn toàn. Thực tế, nhãn gốc từ nhà sản xuất chỉ giúp hải quan đọc thành phần nhanh hơn, chứ không làm món bị cấm trở thành hợp lệ.
 
-## Đồ điện gia dụng và ổ cắm — chú ý chuẩn châu Âu
+| Nhóm | Thực phẩm áp dụng | Giới hạn và lưu ý |
+| --- | --- | --- |
+| Được phép | Cà phê, trà, gia vị khô, rau khô, các loại hạt, bột, đồ hộp rau quả, đồ ăn chế biến không chứa thịt và sữa | Đọc kỹ bảng thành phần với bột canh, hạt nêm; có chiết xuất thịt hoặc sữa thì bỏ lại |
+| Có giới hạn | Cá, tôm, mực tươi hoặc chế biến | Tổng tối đa 20 kg mỗi người |
+| Có giới hạn | Trứng, mật ong và sản phẩm động vật khác (không phải thịt, sữa) | Tổng tối đa 2 kg mỗi người |
+| Có giới hạn | Sữa công thức, đồ ăn em bé, thực phẩm y tế đặc biệt | Tổng tối đa 2 kg mỗi người |
+| Bị cấm | Thịt và sản phẩm có thịt (ruốc, giò, lạp xưởng, xúc xích, mì hoặc phở gói có gói thịt); sữa và sản phẩm từ sữa | Cấm mang từ ngoài EU cho mục đích cá nhân |
+| Bị cấm | Rau, trái cây, củ tươi; hạt giống để trồng | Cấm nếu không có giấy kiểm dịch thực vật; ngoại lệ được mang gồm dứa, chuối, sầu riêng, dừa, chà là |
 
-Đây là chỗ nhiều người mới sang bị lúng túng.
+Mì gói, phở gói muốn mang thì kiểm tra kỹ xem bên trong có gói thịt thật hay không. Các loại nước mắm, tương ớt, dầu hào đóng chai cần để trong hành lý ký gửi, vặn chặt nắp và bọc nhiều lớp túi kín để tránh vỡ hoặc ám mùi quần áo.
 
-Phần Lan dùng **ổ cắm tròn chuẩn châu Âu (Type F)** — phích cắm dẹt kiểu Việt Nam hay kiểu Mỹ **không cắm vừa**. Cách đơn giản nhất: mang theo **ổ cắm kéo dài (extension) loại Việt Nam** sang đây — bạn cắm nó vào ổ tròn của Phần Lan qua adapter, rồi cắm các thiết bị Việt Nam vào ổ kéo dài như bình thường.
+## Ổ cắm, bóng đèn và nồi cơm điện
 
-Mua trước khi đi:
+Phần Lan dùng điện 230 V, tần số 50 Hz và ổ cắm tròn hai chân chuẩn Type F. Thiết bị ở Việt Nam có phích tròn hai chân kiểu châu Âu sẽ cắm thẳng được, còn phích dẹt phải dùng đầu chuyển. Đồ điện ghi thông số 220-240 V, 50 Hz đều chạy bình thường ở đây.
 
-- **Ổ cắm đa năng chuẩn EU** có cổng USB-A và USB-C tích hợp — mang 2–3 bộ vì căn hộ ở đây thường ít ổ điện hơn bạn tưởng
-- **Adapter chuyển từ phích dẹt sang phích tròn EU** — vài cái phòng khi cần
-- **Ổ cắm kéo dài Việt Nam** — để dùng được phích dẹt của các thiết bị mang theo
+Nếu mang ổ cắm kéo dài từ Việt Nam, bạn cần chọn loại chịu tải đúng với thiết bị sẽ cắm. Với đồ công suất lớn như nồi cơm, ấm siêu tốc, **tuyệt đối không cắm qua đầu chuyển rẻ tiền** vì rất dễ nóng chảy và mất an toàn điện.
 
-### Bóng đèn
+Căn hộ cho thuê ở Phần Lan thường bàn giao phòng trống, không lắp sẵn bóng đèn. Đui đèn xoáy E27 khá phổ biến, nhưng bạn nên kiểm tra lại đui đèn ở nhà mới trước khi mua số lượng nhiều. Nếu cần xem trước loại đui này, bạn có thể ghé [trang bóng đèn LED đui E27 trên Shopee (link tiếp thị)](https://s.shopee.vn/LjsfDmQUm).
 
-Đây là thứ ít người nghĩ đến nhưng tiết kiệm được kha khá. Căn hộ ở Phần Lan thường **không có bóng đèn sẵn** — chủ nhà bàn giao phòng trống, bạn tự trang bị.
+Nồi cơm điện cũng là món nhiều người Việt chọn mang vì nồi bán ở Phần Lan hay nấu không hợp gạo và thói quen ăn cơm ở nhà. Khi mua, bạn nhớ kiểm tra tem máy ghi rõ 220-240 V, 50 Hz. Có thể xem tham khảo tại [trang nồi cơm điện 220-240 V trên Shopee (link tiếp thị)](https://s.shopee.vn/8fP1hkgMBJ).
 
-Bóng LED chuẩn **E27** (đui xoáy châu Âu) ở Phần Lan giá 5–15€/bóng. Ở Việt Nam cùng loại chỉ 30.000–80.000 đồng. Mang **4–6 bóng** đủ cho phòng ngủ, phòng khách, bếp, nhà vệ sinh.
+## Quần áo, thuốc men và giấy tờ
 
-> 💡 **[Xem bóng đèn LED chuẩn EU](https://s.shopee.vn/LjsfDmQUm)**
+Quần áo ở Phần Lan không thiếu chỗ mua: muốn tiết kiệm thì ghé các cửa hàng đồ cũ như *kirpputori* hay *UFF*, hoặc tìm trong nhóm cộng đồng. Bạn chỉ cần mang vừa đủ mặc thời gian đầu. Sai lầm hay gặp nhất của người mới sang là nhớ mang áo khoác ấm nhưng lại quên quần giữ nhiệt (*thermal underwear* hay *long johns*), tất len dày và áo giữ nhiệt mặc sát người. Riêng áo khoác mùa đông chống gió tuyết và boots đi tuyết, bạn nên sang đây thử trực tiếp rồi mua cho đúng cỡ và hợp thời tiết.
 
----
+Đồ gia dụng cồng kềnh như bát đũa, nồi xoong, chăn gối, khăn tắm không cần khuân từ nhà. Sang Phần Lan, bạn dễ mua mới ở IKEA, Tokmanni, Prisma hoặc săn đồ cũ giá rẻ trên *kirpputori* và *Tori.fi*.
 
-## Nồi cơm điện — đáng mang nhất
+Về thuốc men, [quy định mang thuốc của Hải quan Phần Lan (Tulli)](https://tulli.fi/en/restrictions/medicines/travel) cho mang từ ngoài EU lượng thuốc tự dùng không quá **3 tháng**. Thuốc kê đơn phải có đơn, để nguyên hộp trong hành lý xách tay. Thuốc mua tự do ở Việt Nam vẫn có thể cần đơn ở Phần Lan, nên kiểm trước. Bạn **không nên mang kháng sinh dự phòng** vì ở Phần Lan kháng sinh chỉ bán theo đơn, tự ý uống có hại cho sức khỏe; khi ốm cần tư vấn y tế, bạn gọi **116 117**. Các loại vitamin, thực phẩm chức năng và mỹ phẩm bán rất sẵn tại nhà thuốc (*apteekki*) và siêu thị, không cần mang nặng vali.
 
-Người Việt nấu cơm hàng ngày, nhưng nồi cơm bán ở Phần Lan đa phần không nấu được cơm Việt Nam đúng kiểu — gạo, độ ẩm, chương trình nấu đều khác. Cơm bị nhão hoặc khô không vừa ý.
+Với giấy tờ, bạn chuẩn bị bản gốc, scan lưu sẵn trên điện thoại hoặc đám mây để phòng thất lạc. Giấy khai sinh và giấy đăng ký kết hôn cần làm hợp pháp hóa và dịch thuật từ Việt Nam; quy trình chi tiết và các bước làm giấy tờ sau khi tới nơi mình đã viết trong [bài hướng dẫn làm giấy tờ thiết yếu khi mới sang Phần Lan](/huong-dan-lam-giay-to-thiet-yeu/).
 
-Nồi cơm điện Việt Nam mang sang nấu **ngon và chuẩn hơn** — và rẻ hơn rõ rệt. Một chiếc nồi tốt 500.000–800.000 đồng ở Việt Nam, ở Phần Lan loại tương đương giá 60–120€.
+## Danh sách ngắn trước khi đóng vali
 
-**Lưu ý chọn nồi:** nhãn phải ghi rõ **“220–240V / 50Hz”**. Hầu hết nồi sản xuất gần đây đều tương thích chuẩn này, nhưng kiểm tra trước khi mua. Tránh mang nồi cũ chỉ ghi 220V mà không ghi tần số.
-
-> 🍚 **[Xem nồi cơm điện tương thích 220–240V](https://s.shopee.vn/8fP1hkgMBJ)**
-
----
-
-## Thực phẩm — luật hải quan EU rất chặt
-
-Đây là phần nhiều người mất đồ ngay tại sân bay vì không biết quy định.
-
-### Nguyên tắc cơ bản
-
-**Chỉ mang được đồ khô.** Đồ tươi sống, đông lạnh, ướt đều không qua được hải quan EU.
-
-**Tất cả phải có nhãn mác thương mại** — bao bì gốc từ nhà sản xuất với thông tin sản phẩm, nguồn gốc, hạn sử dụng. Một số người đóng gói đồ tự làm rồi dán nhãn tự in để qua mắt — đây là cách **rủi ro**, hải quan có quyền giữ và phạt nếu phát hiện.
-
-### Cấm tuyệt đối
-
-EU cấm mang từ ngoài khối những thứ sau cho mục đích cá nhân:
-
-- **Thịt và sản phẩm từ thịt** — kể cả thịt khô, ruốc, xúc xích, giò chả
-- **Trứng và sản phẩm từ trứng**
-- **Sữa và sản phẩm từ sữa** — kể cả sữa bột, phô mai
-- **Hạt giống** — mọi loại hạt có thể nảy mầm
-
-Quy định này nhằm ngăn dịch bệnh động vật và sinh vật ngoại lai. **Hải quan Phần Lan kiểm soát nghiêm**, đặc biệt với hành khách từ châu Á.
-
-### An toàn để mang
-
-Những thứ đóng gói thương mại, hoàn toàn khô, không chứa thịt/trứng/sữa thường qua được:
-
-- Mì gói, phở gói, bún gói, miến
-- Nước mắm, tương ớt, dầu hào, tương đậu — chai thủy tinh đậy kín, bọc kỹ
-- Hạt nêm, bột ngọt, muối ớt, các loại gia vị bột khô
-- Trà, cà phê, bánh kẹo đóng gói
-- Tôm khô, mực khô — tuy thuộc thủy sản nhưng thường được phép, để hành lý ký gửi và khai báo nếu được hỏi
-
-Đóng vào túi zip hoặc hộp nhựa kín, bọc thêm túi ni lông để tránh mùi và rò rỉ. Chất lỏng và bán lỏng phải để hành lý ký gửi — không mang lên cabin.
-
----
-
-## Quần áo — đừng quên quần giữ nhiệt
-
-Quần áo ở Phần Lan rất đa dạng và phù hợp khí hậu — có tiền mua mới, ít tiền mua đồ cũ tại các cửa hàng *kirpputori* hay *UFF*, không có thì xin trong các nhóm cộng đồng cũng được. Vì vậy **không cần mang nhiều**.
-
-Mang đủ dùng 1–2 tuần đầu là đủ, sau đó bổ sung tại đây.
-
-### Sai lầm phổ biến nhất
-
-Ai cũng nhớ mang **áo khoác ấm**. Nhưng phần lớn người mới sang **quên mang quần giữ nhiệt** — và đây là sai lầm lớn.
-
-Mùa đông Phần Lan, mặc một lớp quần ngoài không đủ. Nhiệt độ -15°C đến -25°C khiến chân tê cứng sau 10 phút đi bộ. **Giữ ấm khúc dưới quan trọng hơn khúc trên** — vì máu lưu thông yếu ở chân, lạnh chân ảnh hưởng cả cơ thể.
-
-Mang theo:
-
-- **Quần giữ nhiệt** (*thermal underwear*, hay còn gọi là *long johns*) — ít nhất 2–3 chiếc, mặc bên trong quần thường
-- **Tất len dày** — 5–7 đôi, loại cao đến bắp chân
-- **Đồ lót giữ nhiệt áo dài tay** mặc bên trong
-
-### Mua tại Phần Lan
-
-- **Áo khoác mùa đông** chống gió chống tuyết — nên mua ở đây vì cần thử và chọn đúng kiểu cho khí hậu
-- **Boots đi tuyết** — bắt buộc thử trước, size không nên đoán
-- **Đồ thể thao mùa đông** — Decathlon có giá hợp lý
-
----
-
-## Thuốc và mỹ phẩm — không cần mang nhiều
-
-Đây là phần nhiều người mang quá nhiều một cách không cần thiết.
-
-**Phần Lan là thiên đường của vitamin, thực phẩm chức năng và mỹ phẩm.** Hệ thống nhà thuốc *(apteekki)* và siêu thị bán đầy đủ vitamin D, omega-3, magie, kẽm, collagen — chất lượng cao và giá hợp lý so với mặt bằng châu Âu. Không cần khuân vác từ Việt Nam.
-
-Mỹ phẩm cũng phong phú — từ thương hiệu Bắc Âu giá phải chăng đến hàng cao cấp châu Âu.
-
-### Nên mang
-
-- **Thuốc kê đơn cá nhân** đủ dùng 3 tháng đầu — trong khi bạn chưa có bác sĩ gia đình và chưa quen hệ thống y tế. Mang theo **đơn thuốc dịch sang tiếng Anh** để bác sĩ Phần Lan tham khảo
-- **Một ít kháng sinh phổ thông** — Phần Lan bán kháng sinh **chỉ theo đơn**, không mua tự do được như ở Việt Nam. Có sẵn vài liều phòng khi cảm nặng đột xuất là hợp lý
-- **Thuốc cảm cúm, hạ sốt, tiêu hoá** — dùng quen sẽ tiện hơn loại lạ trong tuần đầu
-- **Dầu gió, cao sao vàng** — vừa dùng được vừa làm quà nhỏ tiện
-- **Kem chống nắng** — mùa hè Phần Lan ngày dài 18–20 tiếng, tia UV cao bất ngờ
-
-Kem dưỡng ẩm cũng cần — không khí Phần Lan khô, đặc biệt mùa đông có lò sưởi trung tâm — nhưng có thể mua tại đây dễ dàng.
-
----
-
-## Đồ gia dụng linh tinh — mua tại Phần Lan
-
-Bát đũa, cốc chén, nồi xoong, dao thớt, khăn tắm, chăn gối — **không nên mang từ Việt Nam**, quá cồng kềnh và nặng.
-
-Tại Phần Lan có hai lựa chọn rẻ:
-
-- **Mua mới giá rẻ** ở IKEA, Tokmanni, Prisma — đầy đủ và không quá đắt
-- **Mua đồ cũ** ở *kirpputori* (chợ đồ cũ), nhóm *Tori.fi*, hoặc các nhóm Facebook địa phương — rất rẻ, đôi khi miễn phí
-
-Nhiều người Phần Lan thanh lý đồ gia dụng còn dùng tốt khi chuyển nhà — chỉ cần để ý là tìm được giá hời.
-
----
-
-## Giấy tờ — chuẩn bị kỹ trước khi đi
-
-Phần giấy tờ tùy thuộc loại visa và mục đích, nhưng có nguyên tắc chung áp dụng cho mọi trường hợp:
-
-- **Công chứng và dịch thuật trước khi rời Việt Nam** — làm tại Phần Lan vừa khó vừa tốn kém
-- Bản gốc **và** ít nhất 3 bản sao công chứng của: hộ chiếu, bằng đại học, học bạ, giấy khai sinh, giấy đăng ký kết hôn (nếu có)
-- **10–15 ảnh thẻ nền trắng** chuẩn hộ chiếu — dùng được cho nhiều thủ tục
-- **Scan toàn bộ giấy tờ** lưu trên Google Drive hoặc email — phòng mất bản gốc
-
-Sau khi đến Phần Lan, các bước tiếp theo: [Từ DVV đến Cảnh Sát: Làm Giấy Tờ Định Cư Phần Lan](/huong-dan-lam-giay-to-thiet-yeu/)
-
----
-
-## Tóm tắt — checklist trước khi đóng vali
-
-**Đồ điện tử (mang đầy đủ):**
-
-- Điện thoại, laptop, tai nghe, sạc, cáp
-- Sạc dự phòng
-- Adapter và ổ cắm chuyển đổi
-
-**Đồ điện gia dụng:**
-
-- Ổ cắm đa năng EU + ổ cắm kéo dài VN
-- Bóng đèn LED E27(4–6 bóng)
-- Nồi cơm điện 220–240V
-
-**Thực phẩm khô (có nhãn mác):**
-
-- Mì gói, phở gói
-- Nước mắm, tương ớt, gia vị bột
-- Tránh tuyệt đối: thịt, trứng, sữa, hạt giống
-
-**Quần áo:**
-
-- Quần giữ nhiệt (2–3 chiếc) — đừng quên!
-- Tất len dày (5–7 đôi)
-- Đồ lót giữ nhiệt áo dài tay
-- Đồ mặc 1–2 tuần đầu
-
-**Thuốc và mỹ phẩm (mang ít):**
-
-- Thuốc kê đơn cá nhân (3 tháng + đơn dịch)
-- Vài liều kháng sinh
-- Thuốc cảm, hạ sốt, tiêu hoá
-- Dầu gió, kem chống nắng
-
-**Giấy tờ:**
-
-- Hộ chiếu + 3 bản sao công chứng
-- Bằng cấp đã dịch thuật
-- 10–15 ảnh thẻ nền trắng
-- Scan lưu cloud
-
-**Không cần mang:**
-
-- Bát đũa, nồi xoong, chăn gối, khăn tắm
-- Vitamin, thực phẩm chức năng, mỹ phẩm
-- Quần áo mùa đông ngoài cùng (áo khoác, boots)
-- Sách in, đồ điện cũ không rõ điện áp
-
----
-
-> Đọc tiếp:\*
-
-- *[Từ DVV đến Cảnh Sát — Làm Giấy Tờ Định Cư](/huong-dan-lam-giay-to-thiet-yeu/)*
-- *[Làm Thẻ Kela — Bảo Hiểm Y Tế Quốc Gia](/lam-the-kela-o-phan-lan/)*
+- Hành lý xách tay: hộ chiếu, hồ sơ gốc đã hợp pháp hóa và dịch thuật, hóa đơn đồ điện tử mới mua, thuốc dùng tối đa **3 tháng** kèm đơn thuốc, pin sạc dự phòng.
+- Đồ điện: đầu chuyển phích cắm sang Type F, ổ kéo dài đúng tải, nồi cơm điện 220-240 V, 50 Hz (nếu cần), bóng đèn E27 sau khi đã hỏi kỹ đui nhà mới.
+- Thực phẩm và quần áo: gia vị khô không chứa thịt sữa, cá tôm mực khô dưới **20 kg**, quần áo mặc thời gian đầu kèm quần giữ nhiệt và tất len dày.
+- Để sang Phần Lan mua: áo khoác tuyết, boots đi tuyết, bát đũa, chăn gối, vitamin và mỹ phẩm.
 
 ## Xem thêm video
 
 <iframe class="video" src="https://www.youtube-nocookie.com/embed/GOQctCL83gc" title="YouTube Shorts" loading="lazy" allowfullscreen></iframe>
+
+*Kiểm tra lần cuối: 26/12/2026.* Thông tin trong bài chỉ mang tính tham khảo; quy định hải quan và nhập cảnh có thể thay đổi, bạn nên kiểm tra trực tiếp với Hải quan Phần Lan (Tulli) hoặc Cục Thực phẩm Phần Lan (Ruokavirasto) trước ngày bay.
