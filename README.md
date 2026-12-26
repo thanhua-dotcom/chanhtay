@@ -13,6 +13,8 @@ npm install
 npm run dev      # xem thử tại http://localhost:4321
 npm run build    # tạo thư mục dist/
 npm test         # kiểm tra link cũ, link nội bộ, ảnh, thẻ SEO trong dist/
+npm run lint     # ESLint
+npm run typecheck # kiểm tra kiểu (astro check)
 ```
 
 ## Cấu trúc

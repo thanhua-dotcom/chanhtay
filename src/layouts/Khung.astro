@@ -67,6 +67,8 @@ const day = tuyetDoi(url);
 <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${GA4}`}></script>
 <script is:inline define:vars={{ GA4 }}>
 window.dataLayer = window.dataLayer || [];
+// gtag.js đòi đúng đối tượng arguments, không phải mảng
+// eslint-disable-next-line prefer-rest-params
 function gtag() { dataLayer.push(arguments); }
 // Chỉ đếm lượt xem trên site thật, bỏ qua bản xem thử và máy cá nhân
 if (/(^|\.)chanhtay\.top$/.test(location.hostname)) { gtag('js', new Date()); gtag('config', GA4); }

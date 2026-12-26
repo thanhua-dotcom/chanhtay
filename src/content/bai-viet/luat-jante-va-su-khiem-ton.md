@@ -25,7 +25,7 @@ Mười “điều luật” trong truyện, quy về một ý:
 
 Nghe có vẻ cực đoan. Nhưng đây là điều thú vị: suốt gần 100 năm qua, người dân Bắc Âu dùng chính khái niệm này để tự mô tả văn hóa của mình — không phải như một lời khen, cũng không hẳn là lời chê.
 
-> **Nguồn tham khảo:** [Store Norske Leksikon — Janteloven](https://snl.no/janteloven) (bách khoa toàn thư Na Uy) | [Wikipedia EN — Law of Jante](https://en.wikipedia.org/wiki/Law_of_Jante)
+> **Nguồn tham khảo:** [Store Norske Leksikon — Janteloven](https://snl.no/Janteloven) (bách khoa toàn thư Na Uy) | [Wikipedia EN — Law of Jante](https://en.wikipedia.org/wiki/Law_of_Jante)
 
 ## Nguồn gốc Luật Jante
 

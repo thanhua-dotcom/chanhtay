@@ -37,7 +37,7 @@ Oikotie thuộc tập đoàn Sanoma, là nền tảng bất động sản lớn 
 
 Oikotie thường có nhiều listing do chủ tư nhân tự đăng (ei välittäjää — không qua môi giới), đôi khi giá thực tế hơn. Bộ lọc theo diện tích, tỉnh, và loại đất tương đương Etuovi.
 
-🔗 [oikotie.fi](https://asunnot.oikotie.fi/myytavat-kiinteistot)
+🔗 [oikotie.fi](https://asunnot.oikotie.fi/myytavat-metsatilat-ja-maatilat)
 
 ### 3. Huutokaupat.com
 
@@ -134,7 +134,7 @@ Nộp và thanh toán qua cổng **OmaVero** trên vero.fi.
 
 Nộp online qua cổng dịch vụ Maanmittauslaitos. **Phí xử lý: 172 EUR** (áp dụng từ 1.11.2024).
 
-🔗 [asiointipalvelu.maanmittauslaitos.fi](https://asiointipalvelu.maanmittauslaitos.fi)
+🔗 [maanmittauslaitos.fi/asioi-verkossa](https://www.maanmittauslaitos.fi/asioi-verkossa)
 
 ## Lưu ý riêng cho người Việt
 

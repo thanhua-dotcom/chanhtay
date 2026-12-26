@@ -11,7 +11,7 @@ const doc = (f) => readFileSync(f, 'utf8');
 const luat = doc(join(DIST, '_redirects')).split('\n').map((d) => d.trim()).filter((d) => d && !d.startsWith('#')).map((d) => {
   const [tu, den] = d.split(/\s+/);
   const mau = tu.replace(/[.+?^${}()|[\]\\]/g, '\\$&').replace('*', '(?<splat>.*)').replace(/:(\w+)/g, '(?<$1>[^/]+)');
-  return { re: new RegExp(`^${mau}$`), den };
+  return { tu, re: new RegExp(`^${mau}$`), den };
 });
 const file = (p) => {
   const f = join(DIST, decodeURIComponent(p));
@@ -37,6 +37,14 @@ for (const [tu, den] of cu) {
   const kq = toi(tu);
   if (!kq) loi.push(`Link cũ hỏng: ${tu}`);
   else if (kq !== den && toi(den) !== kq) loi.push(`Link cũ ${tu} tới ${kq}, cần tới ${den}`);
+}
+
+// Nguồn chuyển hướng có "/" ở cuối thì dạng không "/" cũng phải chạy (trang thật đã được Cloudflare tự thêm "/")
+for (const { tu } of luat) {
+  if (tu === '/' || !tu.endsWith('/')) continue;
+  const co = tu.replace(/:\w+/g, '2'), khong = co.slice(0, -1);
+  const laTrang = existsSync(join(DIST, khong, 'index.html'));
+  if (!laTrang && (!toi(khong) || toi(khong) !== toi(co))) loi.push(`Chuyển hướng thiếu dạng không có "/": ${khong}`);
 }
 
 // 2. Từng trang

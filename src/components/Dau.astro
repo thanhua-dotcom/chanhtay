@@ -49,7 +49,7 @@ async function tim() {
   kq.replaceChildren(...khop.slice(0, 6).map((b) => Object.assign(document.createElement('a'), { href: b.u, textContent: b.t })));
   tt.textContent = khop.length ? `Tìm thấy ${khop.length} bài` : 'Chưa có bài nào khớp';
 }
-nutTim.addEventListener('click', () => moTim(hop.hidden));
+nutTim.addEventListener('click', () => moTim(!!hop.hidden));
 q.addEventListener('input', tim);
 document.addEventListener('keydown', (e) => {
   if (e.key === 'Escape' && !hop.hidden) { moTim(false); nutTim.focus(); }

@@ -39,7 +39,7 @@ Kela hỗ trợ **320 ngày làm việc** nghỉ thai sản và nuôi con, chia 
 
 **Mới từ 1/4/2026:** Trợ cấp thai sản dạng gói quà một lần (maternity grant) tăng lên **210€** (trước đó là 170€), áp dụng cho các trường hợp sinh dự kiến từ 1/4/2026 trở đi.
 
-🔗 Tính toán mức trợ cấp: [kela.fi/parental-allowance](https://www.kela.fi/web/en/parental-allowance)
+🔗 Tính toán mức trợ cấp: [laskurit.kela.fi](https://laskurit.kela.fi/daily-allowances-for-parents-calculator)
 
 ## Trợ Cấp Nhà Ở (Yleinen Asumistuki)
 

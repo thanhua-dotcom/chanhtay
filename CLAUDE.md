@@ -6,7 +6,7 @@ Trả lời chủ site bằng tiếng Việt. Repo này công khai: không commi
 
 - Không đổi hoặc xóa đường link đã xuất bản. Nếu bắt buộc phải đổi, thêm dòng vào `public/_redirects`.
 - Ảnh giữ địa chỉ `/wp-content/uploads/NĂM/THÁNG/ten-anh.webp`. Ảnh mới cũng đặt theo cách này.
-- Trước khi push: `npm run build && npm test`, cả hai phải qua.
+- Trước khi push: `npm run build && npm test && npm run lint && npm run typecheck`, tất cả phải qua.
 - Đổi giao diện: cho chủ site xem trước rồi mới đưa lên `main`.
 - Trang chủ `/` chính là danh sách bài, mới nhất đứng đầu. `/bai-viet/` chuyển 301 về `/`; các trang sau vẫn là `/bai-viet/page/2/`...
 - Menu trên cùng: Tất cả, 5 chủ đề, Về mình. Tự lấy tên chủ đề từ `src/lib/site.ts`. Trang `/du-an/` vẫn mở được bằng link, nhưng mục "Dự án" ở cuối trang đang tạm tắt (`src/components/Chan.astro`).
